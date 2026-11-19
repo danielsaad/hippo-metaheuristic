@@ -104,15 +104,15 @@ main(int argc, char **argv) {
         .scan<'i', size_t>();
     parser.add_argument("--gwo")
         .help("number of GWO optimizers to create")
-        .default_value(size_t{1})
+        .default_value(size_t{0})
         .scan<'i', size_t>();
     parser.add_argument("--ho")
         .help("number of HO optimizers to create")
-        .default_value(size_t{1})
+        .default_value(size_t{0})
         .scan<'i', size_t>();
     parser.add_argument("--woa")
         .help("number of WOA optimizers to create")
-        .default_value(size_t{1})
+        .default_value(size_t{0})
         .scan<'i', size_t>();
     parser.add_argument("--gwo-iterations")
         .help("maximum iterations for each GWO optimizer")

@@ -3,7 +3,35 @@
 #include <cstdint>
 #include <iostream>
 #include <numbers>
+#include <numeric>
 #include <stdexcept>
+#include <type_traits>
+
+namespace {
+template <typename T>
+T uniform_draw(random_gen::Rng &rng, T lower, T upper) {
+    using Distribution = std::conditional_t<std::is_integral_v<T>, std::uniform_int_distribution<T>,
+                                            std::uniform_real_distribution<T>>;
+    auto distribution = Distribution(lower, upper);
+    return rng.rnd(distribution);
+}
+
+template <typename T>
+std::vector<T> uniform_vector(random_gen::Rng &rng, size_t size, T lower, T upper) {
+    using Distribution = std::conditional_t<std::is_integral_v<T>, std::uniform_int_distribution<T>,
+                                            std::uniform_real_distribution<T>>;
+    auto distribution = Distribution(lower, upper);
+    return rng.vector<T>(size, distribution);
+}
+
+std::vector<int> random_permutation(random_gen::Rng &rng, uint32_t size, int count) {
+    std::vector<int> permutation(size);
+    std::iota(permutation.begin(), permutation.end(), 0);
+    rng.shuffle(permutation);
+    permutation.resize(count);
+    return permutation;
+}
+} // namespace
 
 HippoOptimizer::HippoOptimizer(uint32_t n_hippo, uint32_t max_iterations,
                                std::unique_ptr<ProblemBase> objective_function)
@@ -93,9 +121,9 @@ HippoOptimizer::configure() {
 void
 HippoOptimizer::initialize() {
     population = vector<vector<double>>(n_hippo, vector<double>(n_dimensions_));
-    auto uniform_gen = UniformDist<double>(0, 1);
+    auto uniform_distribution = std::uniform_real_distribution<double>(0, 1);
     for (uint32_t j = 0; j < n_dimensions_; j++) {
-        auto rand_column = uniform_gen.generate_uniform_dist_matrix(n_hippo, 1);
+        auto rand_column = rng_.matrix<double>(n_hippo, 1, uniform_distribution);
         for (uint32_t i = 0; i < n_hippo; i++) {
             population[i][j] =
                 lowerbound_vector[j] + rand_column[i][0] * (upperbound_vector[j] - lowerbound_vector[j]);
@@ -121,11 +149,11 @@ HippoOptimizer::explore(uint32_t best_idx, uint32_t iteration) {
     vector<vector<double>> population_p2(n_hippo, vector<double>(n_dimensions_));
 
     for (uint32_t i = 0; i < n_hippo / 2; i++) {
-        auto r1 = UniformDist<int>(1, 2).generate();
-        auto r2 = UniformDist<int>(1, 2).generate();
-        auto ip1 = UniformDist<int>(0, 1).generate_uniform_dist_vector(2);
-        auto rand_group_n = UniformDist<int>(1, n_hippo).generate();
-        auto rand_group = RandomPermutation(n_hippo).generate(rand_group_n);
+        auto r1 = uniform_draw<int>(rng_, 1, 2);
+        auto r2 = uniform_draw<int>(rng_, 1, 2);
+        auto ip1 = uniform_vector<int>(rng_, 2, 0, 1);
+        auto rand_group_n = uniform_draw<int>(rng_, 1, static_cast<int>(n_hippo));
+        auto rand_group = random_permutation(rng_, n_hippo, rand_group_n);
 
         // Mean of random group
         vector<double> mean(n_dimensions_, 0.0);
@@ -141,30 +169,30 @@ HippoOptimizer::explore(uint32_t best_idx, uint32_t iteration) {
         }
         vector<vector<double>> alfa_matrix(5);
         // Alfa 1
-        alfa_matrix[0] = UniformDist<double>(0, 1).generate_uniform_dist_vector(n_dimensions_);
+        alfa_matrix[0] = uniform_vector<double>(rng_, n_dimensions_, 0, 1);
         std::transform(alfa_matrix[0].begin(), alfa_matrix[0].end(), alfa_matrix[0].begin(),
                        [r2, ip1](double x) { return r2 * x + (1 - ip1[0]); });
 
         // Alfa 2
-        alfa_matrix[1] = UniformDist<double>(0, 1).generate_uniform_dist_vector(n_dimensions_);
+        alfa_matrix[1] = uniform_vector<double>(rng_, n_dimensions_, 0, 1);
         std::transform(alfa_matrix[1].begin(), alfa_matrix[1].end(), alfa_matrix[1].begin(),
                        [](double x) { return x * 2 - 1; });
 
         // Alfa 3
-        alfa_matrix[2] = UniformDist<double>(0, 1).generate_uniform_dist_vector(n_dimensions_);
+        alfa_matrix[2] = uniform_vector<double>(rng_, n_dimensions_, 0, 1);
 
         // Alfa 4
-        alfa_matrix[3] = UniformDist<double>(0, 1).generate_uniform_dist_vector(n_dimensions_);
+        alfa_matrix[3] = uniform_vector<double>(rng_, n_dimensions_, 0, 1);
         std::transform(alfa_matrix[3].begin(), alfa_matrix[3].end(), alfa_matrix[3].begin(),
                        [r1, ip1](double x) { return r1 * x + (1 - ip1[1]); });
 
         // Alfa 5
-        alfa_matrix[4] = vector<double>(n_dimensions_, UniformDist<double>(0, 1).generate());
+        alfa_matrix[4] = vector<double>(n_dimensions_, uniform_draw<double>(rng_, 0, 1));
 
-        auto &alfa_a = alfa_matrix[UniformDist<int>(0, 4).generate()];
-        auto &alfa_b = alfa_matrix[UniformDist<int>(0, 4).generate()];
+        auto &alfa_a = alfa_matrix[uniform_draw<int>(rng_, 0, 4)];
+        auto &alfa_b = alfa_matrix[uniform_draw<int>(rng_, 0, 4)];
 
-        double r = UniformDist<double>(0, 1).generate();
+        double r = uniform_draw<double>(rng_, 0, 1);
         for (size_t j = 0; j < population_p1[i].size(); j++) {
             population_p1[i][j] = population[i][j] + r * (dominant_hippo[j] - r1 * population[i][j]);
         }
@@ -175,12 +203,12 @@ HippoOptimizer::explore(uint32_t best_idx, uint32_t iteration) {
             for (size_t j = 0; j < population_p2[i].size(); j++) {
                 population_p2[i][j] = population[i][j] + alfa_a[j] * (dominant_hippo[j] - r2 * mean[j]);
             }
-        } else if (UniformDist<double>(0, 1).generate() < 0.5) {
+        } else if (uniform_draw<double>(rng_, 0, 1) < 0.5) {
             for (size_t j = 0; j < population_p2[i].size(); j++) {
                 population_p2[i][j] = population[i][j] + alfa_b[j] * (mean[j] - dominant_hippo[j]);
             }
         } else {
-            double res = (upperbound_ - lowerbound_) * UniformDist<double>(0, 1).generate() + lowerbound_;
+            double res = (upperbound_ - lowerbound_) * uniform_draw<double>(rng_, 0, 1) + lowerbound_;
             for (size_t j = 0; j < population_p2[i].size(); j++) {
                 population_p2[i][j] = res;
             }
@@ -213,7 +241,7 @@ void
 HippoOptimizer::defend() {
     for (size_t i = n_hippo / 2; i < n_hippo; i++) {
         vector<double> predator(n_dimensions_);
-        double r = UniformDist<double>(0, 1).generate();
+        double r = uniform_draw<double>(rng_, 0, 1);
         for (auto &p : predator) {
             p = lowerbound_ + r * (upperbound_ - lowerbound_);
         }
@@ -222,13 +250,12 @@ HippoOptimizer::defend() {
         for (size_t j = 0; j < distance_to_leader.size(); j++) {
             distance_to_leader[j] = std::abs(predator[j] - population[i][j]);
         }
-        auto b = UniformDist<double>(2, std::nextafter(4, std::numeric_limits<double>::max())).generate();
-        auto c = UniformDist<double>(1, std::nextafter(1.5, std::numeric_limits<double>::max())).generate();
-        auto d = UniformDist<double>(2, std::nextafter(3, std::numeric_limits<double>::max())).generate();
-        auto l = UniformDist<double>(-2 * std::numbers::pi,
-                                     std::nextafter(2 * std::numbers::pi, std::numeric_limits<double>::max()))
-                     .generate();
-        auto rl = levy(n_hippo, n_dimensions_, 1.5);
+        auto b = uniform_draw<double>(rng_, 2, std::nextafter(4, std::numeric_limits<double>::max()));
+        auto c = uniform_draw<double>(rng_, 1, std::nextafter(1.5, std::numeric_limits<double>::max()));
+        auto d = uniform_draw<double>(rng_, 2, std::nextafter(3, std::numeric_limits<double>::max()));
+        auto l = uniform_draw<double>(rng_, -2 * std::numbers::pi,
+                                     std::nextafter(2 * std::numbers::pi, std::numeric_limits<double>::max()));
+        auto rl = levy(n_hippo, n_dimensions_, 1.5, rng_);
         std::for_each(rl.begin(), rl.end(), [](std::vector<double> &v) {
             std::for_each(v.begin(), v.end(), [](double &x) { x *= 0.05; });
         });
@@ -239,7 +266,7 @@ HippoOptimizer::defend() {
                     rl[i][j] * predator[j] + (b / (c - d * std::cos(l))) * (1 / distance_to_leader[j]);
             }
         } else {
-            auto r = UniformDist<double>(0, 1).generate_uniform_dist_vector(n_dimensions_);
+            auto r = uniform_vector<double>(rng_, n_dimensions_, 0, 1);
             for (size_t j = 0; j < population_p3[i].size(); j++) {
                 population_p3[i][j] = rl[i][j] * predator[j] +
                                       (b / (c - d * std::cos(l))) * (1 / (2 * distance_to_leader[j] + r[j]));
@@ -262,18 +289,19 @@ HippoOptimizer::escape(uint32_t iteration) {
         vector<double> lo_local(n_dimensions_, lowerbound_ / iteration);
         vector<double> hi_local(n_dimensions_, upperbound_ / iteration);
         vector<vector<double>> alfa_matrix(3, vector<double>(n_dimensions_));
-        alfa_matrix[0] = UniformDist<double>(0, 1).generate_uniform_dist_vector(n_dimensions_);
+        alfa_matrix[0] = uniform_vector<double>(rng_, n_dimensions_, 0, 1);
         std::transform(alfa_matrix[0].begin(), alfa_matrix[0].end(), alfa_matrix[0].begin(),
                        [](double x) { return 2 * x - 1; });
-        double r = UniformDist<double>(0, 1).generate();
+        double r = uniform_draw<double>(rng_, 0, 1);
         alfa_matrix[2] = vector<double>(n_dimensions_, r);
-        r = NormalDist(0, 1).generate();
+        auto normal_distribution = std::normal_distribution<double>(0, 1);
+        r = rng_.rnd(normal_distribution);
         alfa_matrix[1] = vector<double>(n_dimensions_, r);
-        uint32_t idx = UniformDist<int>(0, 2).generate();
+        uint32_t idx = uniform_draw<int>(rng_, 0, 2);
         auto &d = alfa_matrix[idx];
         vector<double> population_p4(n_dimensions_);
         for (size_t j = 0; j < population_p4.size(); j++) {
-            double r = UniformDist<double>(0, 1).generate();
+            double r = uniform_draw<double>(rng_, 0, 1);
             population_p4[j] = population[i][j] + r * (lo_local[j] + d[j] * (hi_local[j] - lo_local[j]));
             population_p4[j] = std::min(std::max(population_p4[j], lowerbound_), upperbound_);
         }

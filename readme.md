@@ -3,7 +3,7 @@
 ## Cloning
 
 ```bash
-git clone --recursive https://github.com/danielsaad.com/hippo-metaheuristic
+git clone --recursive git@github.com:danielsaad/hippo-metaheuristic.git
 ```
 
 

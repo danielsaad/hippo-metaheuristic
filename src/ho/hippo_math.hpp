@@ -4,10 +4,11 @@
 
 #include <cstdlib>
 #include <vector>
+#include "random/random_gen.hpp"
 
 using vvd = std::vector<std::vector<double>>;
 
-vvd levy(size_t n, size_t m, double beta);
+vvd levy(size_t n, size_t m, double beta, random_gen::Rng &rng);
 
 vvd filter(const vvd &population, const std::vector<int> &idx);
 

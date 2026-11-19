@@ -6,7 +6,7 @@
 #include "core/optimizer_factory.hpp"
 #include "ho/function.hpp"
 #include "ho/hippo_math.hpp"
-#include "ho/hippo_random.hpp"
+#include "random/random_gen.hpp"
 #include <algorithm>
 #include <cstdint>
 #include <iostream>
@@ -48,6 +48,7 @@ class HippoOptimizer : public OptimizerBase {
     vector<double> lowerbound_vector;  // solution's lowerbound
     vector<double> upperbound_vector;  // solution's upperbound
     vector<vector<double>> population; // population of hippos
+    random_gen::Rng rng_;
 
     void
     configure();

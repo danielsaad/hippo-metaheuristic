@@ -1,5 +1,4 @@
 #include "ho/hippo_math.hpp"
-#include "ho/hippo_random.hpp"
 #include <cmath>
 #include <numbers>
 #include <random>
@@ -15,16 +14,16 @@ using std::numbers::pi;
  * @param beta
  * @return vvd matrix of levy steps
  */
-vvd levy(size_t n, size_t m, double beta) {
+vvd levy(size_t n, size_t m, double beta, random_gen::Rng &rng) {
 
     double num = tgamma(1 + beta) * sin(pi * beta / 2);
     double den = tgamma((1 + beta) / 2) * beta * pow(2, (beta - 1) / 2);
     double sigma_u = pow(num / den, 1 / beta);
 
-    NormalDist nd_sdev(0, sigma_u);
-    NormalDist nd;
-    auto u_matrix = nd_sdev.generate_normal_dist_matrix(n, m);
-    auto v_matrix = nd.generate_normal_dist_matrix(n, m);
+    auto u_dist = std::normal_distribution<double>(0, sigma_u);
+    auto v_dist = std::normal_distribution<double>(0, 1);
+    auto u_matrix = rng.matrix<double>(n, m, u_dist);
+    auto v_matrix = rng.matrix<double>(n, m, v_dist);
     vvd z_matrix(n, std::vector<double>(m));
 
     for (size_t i = 0; i < n; i++) {

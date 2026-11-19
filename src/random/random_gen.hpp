@@ -3,7 +3,9 @@
 #define RANDOM_GEN_H
 
 #include <algorithm>
+#include <cstdint>
 #include <random>
+#include <vector>
 
 namespace random_gen {
 
@@ -30,6 +32,11 @@ class Rng {
     template <typename Dist>
     auto rnd(Dist &dist) {
         return dist(rng);
+    }
+
+    template <typename T>
+    void shuffle(std::vector<T> &values) {
+        std::shuffle(values.begin(), values.end(), rng);
     }
 
     /**
