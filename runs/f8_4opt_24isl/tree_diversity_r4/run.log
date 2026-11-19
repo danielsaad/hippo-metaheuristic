@@ -1,0 +1,3739 @@
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized SHADE with 30 agents, max iterations: 1250 on a 10-dimensional problem
+Initialized SHADE with 30 agents, max iterations: 1250 on a 10-dimensional problem
+Initialized SHADE with 30 agents, max iterations: 1250 on a 10-dimensional problem
+Initialized SHADE with 30 agents, max iterations: 1250 on a 10-dimensional problem
+Initialized SHADE with 30 agents, max iterations: 1250 on a 10-dimensional problem
+Initialized SHADE with 30 agents, max iterations: 1250 on a 10-dimensional problem
+Generation 0 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.660151715641348 optimizer 4
+Thread 1 fitness -8.003346049307817 optimizer 3
+Thread 2 fitness -8.331236877110133 optimizer 3
+Thread 3 fitness -8.967217302696456 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.038918566036331 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.660151715641348 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.27312603197107 optimizer 1
+Thread 10 fitness -6.415076281059542 optimizer 1
+Thread 11 fitness -9.298515843896364 optimizer 3
+Thread 12 fitness -6.546233239481789 optimizer 2
+Thread 13 fitness -5.560283249616245 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -7.58573199492821 optimizer 1
+Thread 16 fitness -6.111181801506129 optimizer 1
+Thread 17 fitness -6.863993888370608 optimizer 2
+Thread 18 fitness -5.484281481825553 optimizer 2
+Thread 19 fitness -6.472018593454677 optimizer 1
+Thread 20 fitness -8.723627650977622 optimizer 3
+Thread 21 fitness -6.924090779930958 optimizer 3
+Thread 22 fitness -5.626609487679012 optimizer 2
+Thread 23 fitness -5.5414311689909646 optimizer 2
+Generation 1 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.003777299956685 optimizer 3
+Thread 2 fitness -8.332684049641852 optimizer 3
+Thread 3 fitness -8.967766350983036 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.691334001628285 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.338009056954789 optimizer 1
+Thread 10 fitness -6.46104027980331 optimizer 1
+Thread 11 fitness -9.300721181540053 optimizer 3
+Thread 12 fitness -7.574952068677978 optimizer 2
+Thread 13 fitness -7.782614128272359 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -7.695503515625032 optimizer 1
+Thread 16 fitness -6.988003477786488 optimizer 1
+Thread 17 fitness -7.7109916278035 optimizer 2
+Thread 18 fitness -6.372619949117917 optimizer 2
+Thread 19 fitness -6.644781068486503 optimizer 1
+Thread 20 fitness -8.724375647568628 optimizer 3
+Thread 21 fitness -6.924525625387079 optimizer 3
+Thread 22 fitness -5.7566826540165135 optimizer 2
+Thread 23 fitness -5.542002279067221 optimizer 2
+Generation 2 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.004018159022964 optimizer 3
+Thread 2 fitness -8.333293590342826 optimizer 3
+Thread 3 fitness -8.96828522144167 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.788427289898687 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.350167883839715 optimizer 1
+Thread 10 fitness -6.474777928595192 optimizer 1
+Thread 11 fitness -9.302039064703896 optimizer 3
+Thread 12 fitness -7.622306962517471 optimizer 2
+Thread 13 fitness -8.104177784211103 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -7.850767161902805 optimizer 1
+Thread 16 fitness -7.051504673248406 optimizer 1
+Thread 17 fitness -7.739104634883965 optimizer 2
+Thread 18 fitness -6.456640584950302 optimizer 2
+Thread 19 fitness -6.668037346179763 optimizer 1
+Thread 20 fitness -8.724458483353201 optimizer 3
+Thread 21 fitness -6.92462458206737 optimizer 3
+Thread 22 fitness -5.7760777104548335 optimizer 2
+Thread 23 fitness -5.542301574125102 optimizer 2
+Generation 3 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.00407158337925 optimizer 3
+Thread 2 fitness -8.3334227876733 optimizer 3
+Thread 3 fitness -8.96828522144167 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.8173249656055255 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.356093575588334 optimizer 1
+Thread 10 fitness -6.50841677087853 optimizer 1
+Thread 11 fitness -9.302039064703896 optimizer 3
+Thread 12 fitness -7.624243347254291 optimizer 2
+Thread 13 fitness -8.142248176789481 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -8.155584111789237 optimizer 1
+Thread 16 fitness -7.058597002000197 optimizer 1
+Thread 17 fitness -7.748579663935285 optimizer 2
+Thread 18 fitness -6.571020328249204 optimizer 2
+Thread 19 fitness -6.680658806326027 optimizer 1
+Thread 20 fitness -8.724615125506995 optimizer 3
+Thread 21 fitness -6.924648789634541 optimizer 3
+Thread 22 fitness -6.44113734375475 optimizer 2
+Thread 23 fitness -5.542465022704587 optimizer 2
+Generation 4 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.004073485803383 optimizer 3
+Thread 2 fitness -8.333573945704483 optimizer 3
+Thread 3 fitness -8.968319909509457 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.824509433585237 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.36222172885765 optimizer 1
+Thread 10 fitness -6.519432613987272 optimizer 1
+Thread 11 fitness -9.302039064703896 optimizer 3
+Thread 12 fitness -7.62750261605087 optimizer 2
+Thread 13 fitness -8.156575731130808 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -8.217627266907241 optimizer 1
+Thread 16 fitness -7.058605859428063 optimizer 1
+Thread 17 fitness -7.7586601783398805 optimizer 2
+Thread 18 fitness -7.151039090357644 optimizer 2
+Thread 19 fitness -6.683690429570303 optimizer 1
+Thread 20 fitness -8.724986184068138 optimizer 3
+Thread 21 fitness -6.924648789634541 optimizer 3
+Thread 22 fitness -6.458627887615812 optimizer 2
+Thread 23 fitness -5.542475813364601 optimizer 2
+Generation 5 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.004073485803383 optimizer 3
+Thread 2 fitness -8.333959982002684 optimizer 3
+Thread 3 fitness -8.968577058911421 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.829008117584018 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.367725630082836 optimizer 1
+Thread 10 fitness -6.520601176553708 optimizer 1
+Thread 11 fitness -9.302102541622517 optimizer 3
+Thread 12 fitness -7.627948274686734 optimizer 2
+Thread 13 fitness -8.966949369318 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -8.499432626542749 optimizer 1
+Thread 16 fitness -7.059311804044913 optimizer 1
+Thread 17 fitness -7.7595758639645735 optimizer 2
+Thread 18 fitness -7.273154661068331 optimizer 2
+Thread 19 fitness -6.692058788370976 optimizer 1
+Thread 20 fitness -8.725372468617783 optimizer 3
+Thread 21 fitness -6.9247195778217785 optimizer 3
+Thread 22 fitness -6.459262972953946 optimizer 2
+Thread 23 fitness -5.5424825863164 optimizer 2
+Generation 6 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.004159333689433 optimizer 3
+Thread 2 fitness -8.333959982002684 optimizer 3
+Thread 3 fitness -8.968601738716506 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.829008212584854 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.368536445366265 optimizer 1
+Thread 10 fitness -6.521256597360051 optimizer 1
+Thread 11 fitness -9.302112325430842 optimizer 3
+Thread 12 fitness -7.628306419565533 optimizer 2
+Thread 13 fitness -9.132556062350474 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -8.520778447912102 optimizer 1
+Thread 16 fitness -7.062652794126889 optimizer 1
+Thread 17 fitness -7.760476140802516 optimizer 2
+Thread 18 fitness -7.353906911878678 optimizer 2
+Thread 19 fitness -6.697662361940695 optimizer 1
+Thread 20 fitness -8.72546274188311 optimizer 3
+Thread 21 fitness -6.9247195778217785 optimizer 3
+Thread 22 fitness -6.463371829118954 optimizer 2
+Thread 23 fitness -5.542484555842802 optimizer 2
+Generation 7 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.004159333689433 optimizer 3
+Thread 2 fitness -8.3342198864586 optimizer 3
+Thread 3 fitness -8.968646902501694 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.834573030207928 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.375084139038583 optimizer 1
+Thread 10 fitness -6.521256661822586 optimizer 1
+Thread 11 fitness -9.302177021020446 optimizer 3
+Thread 12 fitness -7.628780083821438 optimizer 2
+Thread 13 fitness -9.136797659033693 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -8.52681997526888 optimizer 1
+Thread 16 fitness -7.063558290820834 optimizer 1
+Thread 17 fitness -7.761578639435742 optimizer 2
+Thread 18 fitness -7.35633155024172 optimizer 2
+Thread 19 fitness -6.6983341071372395 optimizer 1
+Thread 20 fitness -8.725463480295025 optimizer 3
+Thread 21 fitness -6.9247195778217785 optimizer 3
+Thread 22 fitness -6.463641066663933 optimizer 2
+Thread 23 fitness -5.542489809085367 optimizer 2
+Generation 8 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.004185147040056 optimizer 3
+Thread 2 fitness -8.3342198864586 optimizer 3
+Thread 3 fitness -8.969076795163865 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.836586215177298 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.375251145376144 optimizer 1
+Thread 10 fitness -6.521256661822587 optimizer 1
+Thread 11 fitness -9.302234160441817 optimizer 3
+Thread 12 fitness -7.628953329006349 optimizer 2
+Thread 13 fitness -9.143528757358743 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -8.528441185204974 optimizer 1
+Thread 16 fitness -7.064928378932371 optimizer 1
+Thread 17 fitness -7.761733089000037 optimizer 2
+Thread 18 fitness -7.356651665586882 optimizer 2
+Thread 19 fitness -6.707480824420402 optimizer 1
+Thread 20 fitness -8.725463480295025 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -6.465586042039321 optimizer 2
+Thread 23 fitness -6.470756246274017 optimizer 2
+Generation 9 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.004185147040056 optimizer 3
+Thread 2 fitness -8.3342198864586 optimizer 3
+Thread 3 fitness -8.969076795163865 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.837168907124484 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.375251147210658 optimizer 1
+Thread 10 fitness -6.521256661822587 optimizer 1
+Thread 11 fitness -9.302234160441817 optimizer 3
+Thread 12 fitness -7.629184932002923 optimizer 2
+Thread 13 fitness -9.145180724167135 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -8.542446019716653 optimizer 1
+Thread 16 fitness -7.065775812936281 optimizer 1
+Thread 17 fitness -7.761768531764135 optimizer 2
+Thread 18 fitness -7.357072493807865 optimizer 2
+Thread 19 fitness -6.722001255071827 optimizer 1
+Thread 20 fitness -8.7255384224199 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -6.4672008920393065 optimizer 2
+Thread 23 fitness -6.479797747499409 optimizer 2
+Generation 10 of 100 with migration rate 10 and reconfiguration rate 10
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running SHADE with 30 agents, max iterations: 1250
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 4
+Thread 1 fitness -8.004185147040056 optimizer 3
+Thread 2 fitness -8.3342198864586 optimizer 3
+Thread 3 fitness -8.969076795163865 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 4
+Thread 5 fitness -7.839626897080322 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 4
+Thread 7 fitness -9.66015171564135 optimizer 4
+Thread 8 fitness -9.618388904300419 optimizer 4
+Thread 9 fitness -8.375595840151746 optimizer 1
+Thread 10 fitness -6.52154158408905 optimizer 1
+Thread 11 fitness -9.302234160441817 optimizer 3
+Thread 12 fitness -8.408713299213654 optimizer 2
+Thread 13 fitness -9.148123284479643 optimizer 2
+Thread 14 fitness -9.65524056784771 optimizer 4
+Thread 15 fitness -8.544093571057736 optimizer 1
+Thread 16 fitness -7.065775822840857 optimizer 1
+Thread 17 fitness -7.761788426123021 optimizer 2
+Thread 18 fitness -7.357195031663864 optimizer 2
+Thread 19 fitness -6.722368280726877 optimizer 1
+Thread 20 fitness -8.725566941780958 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -6.467472766732245 optimizer 2
+Thread 23 fitness -6.480682212590809 optimizer 2
+Most diverse island 10 (diversity 1.9897281831502651) with optimizer type 1
+Island 0 reconfigured from optimizer type 4 with new optimizer type 1
+Island 1 not reconfigured: type 3
+Island 2 not reconfigured: type 3
+Island 3 not reconfigured: type 3
+Island 4 reconfigured from optimizer type 4 with new optimizer type 1
+Island 5 not reconfigured: type 1
+Island 6 reconfigured from optimizer type 4 with new optimizer type 1
+Island 7 reconfigured from optimizer type 4 with new optimizer type 1
+Island 8 reconfigured from optimizer type 4 with new optimizer type 1
+Island 9 not reconfigured: type 1
+Island 10 not reconfigured: type 1
+Island 11 not reconfigured: type 3
+Island 12 not reconfigured: type 2
+Island 13 not reconfigured: type 2
+Island 14 reconfigured from optimizer type 4 with new optimizer type 1
+Island 15 not reconfigured: type 1
+Island 16 not reconfigured: type 1
+Island 17 not reconfigured: type 2
+Island 18 not reconfigured: type 2
+Island 19 not reconfigured: type 1
+Island 20 not reconfigured: type 3
+Island 21 not reconfigured: type 3
+Island 22 not reconfigured: type 2
+Island 23 not reconfigured: type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 11 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302186937409507 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.419231131517007 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.388327012839538 optimizer 1
+Thread 20 fitness -8.725566941780958 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -6.529332844412481 optimizer 2
+Thread 23 fitness -9.302403132674588 optimizer 2
+Generation 12 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302190563767224 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.423131076527481 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.39132156116176 optimizer 1
+Thread 20 fitness -8.725566941780958 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -6.5312193005488375 optimizer 2
+Thread 23 fitness -9.302432911444589 optimizer 2
+Generation 13 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.3021905644375 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.4237749000922 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.393796298325858 optimizer 1
+Thread 20 fitness -8.725566941780958 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -6.532074096189142 optimizer 2
+Thread 23 fitness -9.302447696368636 optimizer 2
+Generation 14 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302190612462825 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.424655947421144 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.40810282054854 optimizer 1
+Thread 20 fitness -8.725566941780958 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -6.532191444214065 optimizer 2
+Thread 23 fitness -9.302457181365822 optimizer 2
+Generation 15 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302190612471486 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.424947853388765 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.455170825430447 optimizer 1
+Thread 20 fitness -8.725566941780958 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -7.419978066761707 optimizer 2
+Thread 23 fitness -9.302466440834644 optimizer 2
+Generation 16 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302190612471488 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.425164188977691 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.462758964191066 optimizer 1
+Thread 20 fitness -8.725740239900444 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -7.427546343386622 optimizer 2
+Thread 23 fitness -9.302471203677028 optimizer 2
+Generation 17 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302217930856525 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.425309248807583 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.481111548502213 optimizer 1
+Thread 20 fitness -8.725740239900444 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -7.428051163980727 optimizer 2
+Thread 23 fitness -9.302476507749265 optimizer 2
+Generation 18 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302217947743376 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.425326619719785 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.48583485709752 optimizer 1
+Thread 20 fitness -8.725740239900444 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -7.428156636739858 optimizer 2
+Thread 23 fitness -9.302479627651786 optimizer 2
+Generation 19 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302217947743378 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302341061675026 optimizer 3
+Thread 12 fitness -8.425466585876588 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.488286229149953 optimizer 1
+Thread 20 fitness -8.725740239900444 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -7.6137024803463875 optimizer 2
+Thread 23 fitness -9.302479681738317 optimizer 2
+Generation 20 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 3
+Thread 2 fitness -9.66015171564135 optimizer 3
+Thread 3 fitness -9.66015171564135 optimizer 3
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.302217947743378 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302357914291381 optimizer 3
+Thread 12 fitness -8.425558391392226 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 2
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 2
+Thread 18 fitness -9.618388904300419 optimizer 2
+Thread 19 fitness -8.488790108170347 optimizer 1
+Thread 20 fitness -8.725740239900444 optimizer 3
+Thread 21 fitness -6.9247874307617625 optimizer 3
+Thread 22 fitness -7.6211404284750595 optimizer 2
+Thread 23 fitness -9.30248028828988 optimizer 2
+Most diverse island 19 (diversity 1.4423142064442258) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 3 with new optimizer type 1
+Island 2 reconfigured from optimizer type 3 with new optimizer type 1
+Island 3 reconfigured from optimizer type 3 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 not reconfigured: type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 not reconfigured: type 3
+Island 12 not reconfigured: type 2
+Island 13 reconfigured from optimizer type 2 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 2 with new optimizer type 1
+Island 18 reconfigured from optimizer type 2 with new optimizer type 1
+Island 19 not reconfigured: type 1
+Island 20 reconfigured from optimizer type 3 with new optimizer type 1
+Island 21 reconfigured from optimizer type 3 with new optimizer type 1
+Island 22 not reconfigured: type 2
+Island 23 not reconfigured: type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 21 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.302364179480332 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.302480411162229 optimizer 2
+Generation 22 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.302382500100414 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.302481571755278 optimizer 2
+Generation 23 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.302389857354981 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.30248174292043 optimizer 2
+Generation 24 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.30243422662411 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.302481787306563 optimizer 2
+Generation 25 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.30244100573064 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.30248182877659 optimizer 2
+Generation 26 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.302443820731202 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.302481952080266 optimizer 2
+Generation 27 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.302444663064044 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.302482017332032 optimizer 2
+Generation 28 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.302447398766112 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.302482153160412 optimizer 2
+Generation 29 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.302455223193137 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.302482164371105 optimizer 2
+Generation 30 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.658866056090574 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.618388904300419 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.302480288289876 optimizer 3
+Thread 12 fitness -9.302463440275265 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 2
+Thread 23 fitness -9.30248225047817 optimizer 2
+Most diverse island 19 (diversity 1.3295727273974787) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 1 with new optimizer type 1
+Island 2 reconfigured from optimizer type 1 with new optimizer type 1
+Island 3 reconfigured from optimizer type 1 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 reconfigured from optimizer type 1 with new optimizer type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 reconfigured from optimizer type 3 with new optimizer type 1
+Island 12 not reconfigured: type 2
+Island 13 reconfigured from optimizer type 1 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 1 with new optimizer type 1
+Island 18 reconfigured from optimizer type 1 with new optimizer type 1
+Island 19 reconfigured from optimizer type 1 with new optimizer type 1
+Island 20 reconfigured from optimizer type 1 with new optimizer type 1
+Island 21 reconfigured from optimizer type 1 with new optimizer type 1
+Island 22 reconfigured from optimizer type 2 with new optimizer type 1
+Island 23 not reconfigured: type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 31 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.659588161938682 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.302482318188387 optimizer 2
+Generation 32 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.659989963228176 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.30248236881993 optimizer 2
+Generation 33 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.66012386188577 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.302482615949005 optimizer 2
+Generation 34 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.660136929523714 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.302482707175153 optimizer 2
+Generation 35 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.660142699325846 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.302482725530053 optimizer 2
+Generation 36 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.660146111640078 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.302482807061022 optimizer 2
+Generation 37 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.660149530977462 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.30248283860974 optimizer 2
+Generation 38 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.660149725824006 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.302482844433037 optimizer 2
+Generation 39 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.66014992150591 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.302482860147645 optimizer 2
+Generation 40 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.658866056090574 optimizer 1
+Thread 12 fitness -9.660151193773661 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.618388904300419 optimizer 1
+Thread 18 fitness -9.618388904300419 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.302482865757904 optimizer 2
+Most diverse island 19 (diversity 1.2088725394609283) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 1 with new optimizer type 1
+Island 2 reconfigured from optimizer type 1 with new optimizer type 1
+Island 3 reconfigured from optimizer type 1 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 reconfigured from optimizer type 1 with new optimizer type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 reconfigured from optimizer type 1 with new optimizer type 1
+Island 12 not reconfigured: type 2
+Island 13 reconfigured from optimizer type 1 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 1 with new optimizer type 1
+Island 18 reconfigured from optimizer type 1 with new optimizer type 1
+Island 19 reconfigured from optimizer type 1 with new optimizer type 1
+Island 20 reconfigured from optimizer type 1 with new optimizer type 1
+Island 21 reconfigured from optimizer type 1 with new optimizer type 1
+Island 22 reconfigured from optimizer type 1 with new optimizer type 1
+Island 23 reconfigured from optimizer type 2 with new optimizer type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 41 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 42 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 43 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 44 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 45 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 46 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 47 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 48 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 49 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.658866056090574 optimizer 1
+Generation 50 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 2
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.65894767076904 optimizer 1
+Most diverse island 19 (diversity 1.1055281162627708) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 1 with new optimizer type 1
+Island 2 reconfigured from optimizer type 1 with new optimizer type 1
+Island 3 reconfigured from optimizer type 1 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 reconfigured from optimizer type 1 with new optimizer type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 reconfigured from optimizer type 1 with new optimizer type 1
+Island 12 reconfigured from optimizer type 2 with new optimizer type 1
+Island 13 reconfigured from optimizer type 1 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 1 with new optimizer type 1
+Island 18 reconfigured from optimizer type 1 with new optimizer type 1
+Island 19 reconfigured from optimizer type 1 with new optimizer type 1
+Island 20 reconfigured from optimizer type 1 with new optimizer type 1
+Island 21 reconfigured from optimizer type 1 with new optimizer type 1
+Island 22 reconfigured from optimizer type 1 with new optimizer type 1
+Island 23 not reconfigured: type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 51 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 52 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 53 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 54 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 55 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 56 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 57 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 58 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 59 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 60 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Most diverse island 19 (diversity 0.9695457872359945) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 1 with new optimizer type 1
+Island 2 reconfigured from optimizer type 1 with new optimizer type 1
+Island 3 reconfigured from optimizer type 1 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 reconfigured from optimizer type 1 with new optimizer type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 reconfigured from optimizer type 1 with new optimizer type 1
+Island 12 reconfigured from optimizer type 1 with new optimizer type 1
+Island 13 reconfigured from optimizer type 1 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 1 with new optimizer type 1
+Island 18 reconfigured from optimizer type 1 with new optimizer type 1
+Island 19 reconfigured from optimizer type 1 with new optimizer type 1
+Island 20 reconfigured from optimizer type 1 with new optimizer type 1
+Island 21 reconfigured from optimizer type 1 with new optimizer type 1
+Island 22 reconfigured from optimizer type 1 with new optimizer type 1
+Island 23 reconfigured from optimizer type 1 with new optimizer type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 61 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 62 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 63 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 64 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 65 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 66 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 67 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 68 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 69 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 70 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Most diverse island 19 (diversity 0.8465233387517722) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 1 with new optimizer type 1
+Island 2 reconfigured from optimizer type 1 with new optimizer type 1
+Island 3 reconfigured from optimizer type 1 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 reconfigured from optimizer type 1 with new optimizer type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 reconfigured from optimizer type 1 with new optimizer type 1
+Island 12 reconfigured from optimizer type 1 with new optimizer type 1
+Island 13 reconfigured from optimizer type 1 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 1 with new optimizer type 1
+Island 18 reconfigured from optimizer type 1 with new optimizer type 1
+Island 19 reconfigured from optimizer type 1 with new optimizer type 1
+Island 20 reconfigured from optimizer type 1 with new optimizer type 1
+Island 21 reconfigured from optimizer type 1 with new optimizer type 1
+Island 22 reconfigured from optimizer type 1 with new optimizer type 1
+Island 23 reconfigured from optimizer type 1 with new optimizer type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 71 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 72 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 73 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 74 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 75 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 76 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 77 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 78 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 79 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 80 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Most diverse island 20 (diversity 0.6271774301900047) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 1 with new optimizer type 1
+Island 2 reconfigured from optimizer type 1 with new optimizer type 1
+Island 3 reconfigured from optimizer type 1 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 reconfigured from optimizer type 1 with new optimizer type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 reconfigured from optimizer type 1 with new optimizer type 1
+Island 12 reconfigured from optimizer type 1 with new optimizer type 1
+Island 13 reconfigured from optimizer type 1 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 1 with new optimizer type 1
+Island 18 reconfigured from optimizer type 1 with new optimizer type 1
+Island 19 reconfigured from optimizer type 1 with new optimizer type 1
+Island 20 reconfigured from optimizer type 1 with new optimizer type 1
+Island 21 reconfigured from optimizer type 1 with new optimizer type 1
+Island 22 reconfigured from optimizer type 1 with new optimizer type 1
+Island 23 reconfigured from optimizer type 1 with new optimizer type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 81 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 82 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 83 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 84 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 85 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 86 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 87 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 88 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 89 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 90 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Most diverse island 20 (diversity 0.5250271857757076) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 1 with new optimizer type 1
+Island 2 reconfigured from optimizer type 1 with new optimizer type 1
+Island 3 reconfigured from optimizer type 1 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 reconfigured from optimizer type 1 with new optimizer type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 reconfigured from optimizer type 1 with new optimizer type 1
+Island 12 reconfigured from optimizer type 1 with new optimizer type 1
+Island 13 reconfigured from optimizer type 1 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 1 with new optimizer type 1
+Island 18 reconfigured from optimizer type 1 with new optimizer type 1
+Island 19 reconfigured from optimizer type 1 with new optimizer type 1
+Island 20 reconfigured from optimizer type 1 with new optimizer type 1
+Island 21 reconfigured from optimizer type 1 with new optimizer type 1
+Island 22 reconfigured from optimizer type 1 with new optimizer type 1
+Island 23 reconfigured from optimizer type 1 with new optimizer type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool
+Generation 91 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 92 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 93 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 94 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 95 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 96 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 97 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 98 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 99 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Generation 100 of 100 with migration rate 10 and reconfiguration rate 10
+Thread 0 fitness -9.66015171564135 optimizer 1
+Thread 1 fitness -9.66015171564135 optimizer 1
+Thread 2 fitness -9.66015171564135 optimizer 1
+Thread 3 fitness -9.66015171564135 optimizer 1
+Thread 4 fitness -9.66015171564135 optimizer 1
+Thread 5 fitness -9.66015171564135 optimizer 1
+Thread 6 fitness -9.66015171564135 optimizer 1
+Thread 7 fitness -9.66015171564135 optimizer 1
+Thread 8 fitness -9.66015171564135 optimizer 1
+Thread 9 fitness -9.66015171564135 optimizer 1
+Thread 10 fitness -9.66015171564135 optimizer 1
+Thread 11 fitness -9.66015171564135 optimizer 1
+Thread 12 fitness -9.66015171564135 optimizer 1
+Thread 13 fitness -9.66015171564135 optimizer 1
+Thread 14 fitness -9.66015171564135 optimizer 1
+Thread 15 fitness -9.66015171564135 optimizer 1
+Thread 16 fitness -9.66015171564135 optimizer 1
+Thread 17 fitness -9.66015171564135 optimizer 1
+Thread 18 fitness -9.66015171564135 optimizer 1
+Thread 19 fitness -9.66015171564135 optimizer 1
+Thread 20 fitness -9.66015171564135 optimizer 1
+Thread 21 fitness -9.66015171564135 optimizer 1
+Thread 22 fitness -9.66015171564135 optimizer 1
+Thread 23 fitness -9.66015171564135 optimizer 1
+Most diverse island 17 (diversity 0.4178513028035852) with optimizer type 1
+Island 0 reconfigured from optimizer type 1 with new optimizer type 1
+Island 1 reconfigured from optimizer type 1 with new optimizer type 1
+Island 2 reconfigured from optimizer type 1 with new optimizer type 1
+Island 3 reconfigured from optimizer type 1 with new optimizer type 1
+Island 4 reconfigured from optimizer type 1 with new optimizer type 1
+Island 5 reconfigured from optimizer type 1 with new optimizer type 1
+Island 6 reconfigured from optimizer type 1 with new optimizer type 1
+Island 7 reconfigured from optimizer type 1 with new optimizer type 1
+Island 8 reconfigured from optimizer type 1 with new optimizer type 1
+Island 9 reconfigured from optimizer type 1 with new optimizer type 1
+Island 10 reconfigured from optimizer type 1 with new optimizer type 1
+Island 11 reconfigured from optimizer type 1 with new optimizer type 1
+Island 12 reconfigured from optimizer type 1 with new optimizer type 1
+Island 13 reconfigured from optimizer type 1 with new optimizer type 1
+Island 14 reconfigured from optimizer type 1 with new optimizer type 1
+Island 15 reconfigured from optimizer type 1 with new optimizer type 1
+Island 16 reconfigured from optimizer type 1 with new optimizer type 1
+Island 17 reconfigured from optimizer type 1 with new optimizer type 1
+Island 18 reconfigured from optimizer type 1 with new optimizer type 1
+Island 19 reconfigured from optimizer type 1 with new optimizer type 1
+Island 20 reconfigured from optimizer type 1 with new optimizer type 1
+Island 21 reconfigured from optimizer type 1 with new optimizer type 1
+Island 22 reconfigured from optimizer type 1 with new optimizer type 1
+Island 23 reconfigured from optimizer type 1 with new optimizer type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 11 pool
+Puting individuals from 5 into 12 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 13 pool
+Puting individuals from 6 into 14 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 15 pool
+Puting individuals from 7 into 16 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 17 pool
+Puting individuals from 8 into 18 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 19 pool
+Puting individuals from 9 into 20 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 21 pool
+Puting individuals from 10 into 22 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 23 pool
+Extracting individuals from island 12
+Puting individuals from 12 into 5 pool
+Extracting individuals from island 13
+Puting individuals from 13 into 6 pool
+Extracting individuals from island 14
+Puting individuals from 14 into 6 pool
+Extracting individuals from island 15
+Puting individuals from 15 into 7 pool
+Extracting individuals from island 16
+Puting individuals from 16 into 7 pool
+Extracting individuals from island 17
+Puting individuals from 17 into 8 pool
+Extracting individuals from island 18
+Puting individuals from 18 into 8 pool
+Extracting individuals from island 19
+Puting individuals from 19 into 9 pool
+Extracting individuals from island 20
+Puting individuals from 20 into 9 pool
+Extracting individuals from island 21
+Puting individuals from 21 into 10 pool
+Extracting individuals from island 22
+Puting individuals from 22 into 10 pool
+Extracting individuals from island 23
+Puting individuals from 23 into 11 pool

@@ -3,6 +3,9 @@
 
 // Choice of reconfiguration
 #include "reconfiguration_choice_best.hpp"
+#include "reconfiguration_choice_diversity.hpp"
+#include "reconfiguration_choice_random.hpp"
+#include "reconfiguration_choice_worst.hpp"
 #include "reconfiguration_choice_policy.hpp"
 
 // Reconfiguration of the islands

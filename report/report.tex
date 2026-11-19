@@ -1,0 +1,660 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{authblk}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[round,sort&compress]{natbib}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[section]{placeins}
+\usepackage[hidelinks]{hyperref}
+
+% Optimizer colors (colour-blind-safe categorical palette); every heat-map cell also carries the
+% optimizer's initial letter, so identity never depends on colour alone.
+\definecolor{cHO}{HTML}{2A78D6}
+\definecolor{cGWO}{HTML}{EB6834}
+\definecolor{cWOA}{HTML}{1BAF7A}
+\definecolor{cSHADE}{HTML}{6250D6}
+
+% Items the authors must confirm before circulating the report.
+\newcommand{\confirm}[1]{\textcolor{red}{[#1]}}
+\newcommand{\cli}[1]{\texttt{#1}}
+
+\title{Load-balanced heterogeneous island models with HO, GWO, WOA and SHADE:\\
+  experiments of 19 November 2026}
+
+\author[1]{Mauricio Ayala-Rinc\'on}
+\author[2]{Daniel Saad Nogueira Nunes}
+\author[3]{Thaynara Arielly de Lima}
+\author[4]{Carlos Eduardo da Silva Santos}
+\affil[1]{Departamentos de Ci\^encia da Computa\c{c}\~ao e Matem\'atica, Universidade de Bras\'ilia,
+  Bras\'ilia, Brazil}
+\affil[2]{Instituto Federal de Bras\'ilia, Bras\'ilia, Brazil \confirm{to confirm}}
+\affil[3]{Instituto de Matem\'atica e Estat\'istica, Universidade Federal de Goi\'as, Goi\^ania, Brazil
+  \confirm{to confirm}}
+\affil[4]{\confirm{affiliation to be provided}}
+\date{19 November 2026}
+
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+  We report a day of experiments with a parallel island model that runs the Hippopotamus
+  Optimization algorithm (HO), the Grey Wolf Optimizer (GWO) and the Whale Optimization
+  Algorithm (WOA) on separate islands, with migration and with reconfiguration of stagnated
+  islands. First, the number of iterations each optimizer performs per island generation was
+  calibrated so that all islands take about the same wall-clock time per generation; with HO
+  fixed at 60 iterations, GWO needs about 1000 and WOA about 2100 iterations on Michalewicz,
+  and about 1300 and 8000 on 30-dimensional functions. Second, the stagnation test was made
+  configurable and three new rules for choosing the replacement optimizer were added (worst
+  fitness, highest population diversity, and a random pick among the rules). In every
+  configuration the islands end up running a single optimizer, and which one is decided mainly
+  by the choice rule. Third, after a discussion of candidate optimizers, the Success-History
+  based Adaptive Differential Evolution (SHADE) was implemented as a structurally different
+  fourth optimizer. With SHADE islands present, Michalewicz is solved to its global optimum in
+  the first generation in all 40 runs, so the benchmark no longer discriminates topologies or
+  reconfiguration rules. We close with suggestions for the next round of experiments.
+\end{abstract}
+
+\section{Introduction}
+
+Island models run several sub-populations in parallel and let them exchange individuals
+periodically \citep{alba2002parallelism}. The framework studied here is heterogeneous: each island
+runs one of several population-based optimizers, and an island that stagnates can be
+\emph{reconfigured}, that is, switched to another optimizer while keeping its population. The
+optimizers initially available are HO \citep{amiri2024hippopotamus}, GWO \citep{mirjalili2014grey}
+and WOA \citep{mirjalili2016whale}.
+
+Because each island is executed by its own thread and the islands synchronise at the end of
+every generation, the slowest island sets the pace. The first goal of the day was therefore to
+balance the load, by choosing per-optimizer iteration counts so that every island needs about the
+same time per generation (Section~\ref{sec:calibration}). The remaining sections report the island
+experiments run with these counts (Sections~\ref{sec:exp-ab} and~\ref{sec:exp-c}), the choice and
+implementation of a fourth optimizer (Sections~\ref{sec:candidates} and~\ref{sec:shade}), and our
+comments and suggestions (Section~\ref{sec:discussion}).
+
+\section{The parallel island framework}\label{sec:framework}
+
+The framework is implemented in C++23 in the directory \cli{src/parallel-islands/} and run with
+the command \cli{bin/parallel\_islands}. Figure~\ref{fig:loop} shows one island generation.
+
+\begin{figure}[!htbp]
+  \centering
+  \begin{tikzpicture}[
+      node distance=6mm,
+      box/.style={draw, rounded corners=2pt, align=center, font=\small, minimum height=19mm,
+        text width=3.05cm, fill=gray!6},
+      arr/.style={-{Stealth[length=2mm]}, thick}]
+    \node[box] (run) {\textbf{Run}\\ every island's optimizer for its iteration count, in parallel};
+    \node[box, right=of run] (rec) {\textbf{Record}\\ each island's best fitness and optimizer type};
+    \node[box, right=of rec] (re) {\textbf{Every $R$ gens: reconfigure}\\ choose an optimizer and
+      switch the stagnated islands to it};
+    \node[box, right=of re] (mig) {\textbf{Every $M$ gens: migrate}\\ pool neighbours' populations,
+      select BWR migrants, replace worst};
+    \draw[arr] (run) -- (rec);
+    \draw[arr] (rec) -- (re);
+    \draw[arr] (re) -- (mig);
+    \draw[arr] (mig.south) -- ++(0,-0.45) -| node[pos=0.25, below, font=\scriptsize] {next generation}
+      (run.south);
+  \end{tikzpicture}
+  \caption{One generation of the island runner. $R$ is the reconfiguration interval
+    (\cli{--reconfiguration-rate}) and $M$ the migration interval (\cli{--migration-rate}); both
+    were 10 in all experiments. Reconfiguration and migration are skipped in generations that are
+    not multiples of $R$ and $M$, and in generation 0.}
+  \label{fig:loop}
+\end{figure}
+
+Table~\ref{tab:policies} lists the policies. The rules marked as new were added during the day; the
+rest of the framework was implemented by the authors beforehand (see the disclosure at the end).
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Policies of the island framework and the options that select them.}
+  \label{tab:policies}
+  \small
+  \begin{tabularx}{\textwidth}{@{}l l X@{}}
+    \toprule
+    Policy & Option and values & Behaviour \\
+    \midrule
+    Topology & \cli{--topology graph\,|\,tree} & Complete graph, or binary tree of islands. \\
+    Migrant selection & \cli{--selection bwr} & From the pooled populations of an island's neighbours,
+      take the best, the worst and one random individual. \\
+    Replacement & \cli{--replacement worst} & Migrants overwrite the receiving island's worst
+      individuals. \\
+    Reconfiguration & \cli{--reconfiguration stagnated\,|\,none} & An island is stagnated when its
+      best fitness improved by less than $\tau$ over the last $k$ generations. Stagnated islands
+      receive a fresh copy of the chosen optimizer and keep their population and best solution. \\
+    Stagnation test (new) & \cli{--stg-gen} $k$, \cli{--stg-threshold} $\tau$ & Previously fixed at
+      $k=5$, $\tau=10^{-6}$; these remain the defaults. $k\ge 2$, $\tau\ge 0$. \\
+    Choice rule & \cli{--reconfiguration-choice best} & Optimizer of the island with the best
+      fitness. \\
+    \quad (new) & \cli{worst} & Optimizer of the island with the worst fitness. \\
+    \quad (new) & \cli{diversity} & Optimizer of the island with the highest population diversity,
+      measured as the mean Euclidean distance of the agents to the population centroid. \\
+    \quad (new) & \cli{random} & One of \cli{best}, \cli{worst} or \cli{diversity}, drawn with equal
+      probability at each reconfiguration. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+All experiments used 30 agents per island, 100 generations, migration and reconfiguration every 10
+generations, BWR selection and worst replacement. They ran on an Apple M5 Pro with 15 cores under
+macOS 26.6, with the code compiled by Apple clang 21 at \cli{-O2}. Unless stated otherwise, the
+objective is the 10-dimensional Michalewicz function (benchmark 8 of the repository) on
+$[0,\pi]^{10}$, whose global minimum is approximately $-9.66015$.
+
+\section{Load balancing of the islands}\label{sec:calibration}
+
+\paragraph{Cost of one iteration.} We first timed each optimizer alone on one island, running two
+iteration counts and taking the difference to remove start-up costs (best of three repetitions).
+Table~\ref{tab:sequential} shows that one HO iteration costs about 19 times a GWO iteration and over
+100 times a WOA iteration on 30-dimensional functions. Part of this is algorithmic: HO evaluates the
+objective about three times per agent and iteration, once in each of its three phases, whereas the
+other optimizers evaluate it once. The remaining factor of about 6 per evaluation is overhead of the
+current HO implementation.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Cost of one iteration of each optimizer running alone (30 agents, microseconds), and the
+    GWO and WOA iteration counts that match 60 HO iterations.}
+  \label{tab:sequential}
+  \small
+  \begin{tabular}{@{}l r r r r r@{}}
+    \toprule
+    Function (dimension) & HO & GWO & WOA & GWO iterations & WOA iterations \\
+    \midrule
+    Sphere (30)      & 558.5 & 28.85 & 2.86 & 1161 & 11724 \\
+    Rastrigin (30)   & 569.3 & 30.61 & 4.76 & 1116 & 7175 \\
+    Ackley (30)      & 573.6 & 30.80 & 4.92 & 1117 & 6995 \\
+    Griewank (30)    & 582.4 & 30.84 & 5.14 & 1133 & 6802 \\
+    Rosenbrock (5)   & 158.2 & 4.95  & 1.70 & 1916 & 5595 \\
+    Eggholder (2)    & 100.6 & 2.75  & 2.13 & 2195 & 2838 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Calibration under load.} The time per iteration changes when all islands run together, so
+we calibrated in the real setting: four islands of each optimizer (12 threads) with a copy of the
+code instrumented to record each island's time per generation. Starting from
+Table~\ref{tab:sequential}, the GWO and WOA counts were rescaled twice by the ratio of HO's time to
+theirs and then checked once more. Table~\ref{tab:calibration} gives the result. After calibration
+the islands' times per generation agree within about 5\%, which is the run-to-run noise. The
+topology has no systematic effect, as expected, since it only changes migration.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Iterations per generation that balance GWO and WOA against 60 HO iterations, calibrated
+    with 4 islands of each optimizer running concurrently, and the resulting median time per
+    generation (ms) of the HO / GWO / WOA islands in the final check.}
+  \label{tab:calibration}
+  \small
+  \begin{tabular}{@{}l l r r c@{}}
+    \toprule
+    Function (dimension) & Topology & GWO & WOA & HO / GWO / WOA (ms) \\
+    \midrule
+    Sphere (30)       & graph & 1388 & 13377 & 66.8 / 69.5 / 68.4 \\
+                      & tree  & 1423 & 13895 & 70.7 / 74.0 / 71.6 \\
+    Rastrigin (30)    & graph & 1369 & 8759  & 69.8 / 72.9 / 75.8 \\
+                      & tree  & 1317 & 8289  & 72.2 / 72.3 / 73.4 \\
+    Ackley (30)       & graph & 1260 & 7768  & 70.1 / 69.6 / 70.5 \\
+                      & tree  & 1340 & 8228  & 72.0 / 74.4 / 75.4 \\
+    Griewank (30)     & graph & 1304 & 7365  & 70.0 / 71.3 / 70.3 \\
+                      & tree  & 1305 & 7554  & 77.8 / 74.4 / 72.5 \\
+    Rosenbrock (5)    & graph & 2170 & 7011  & 18.7 / 16.9 / 16.5 \\
+                      & tree  & 2356 & 6636  & 16.6 / 18.2 / 15.6 \\
+    Eggholder (2)     & graph & 2820 & 4295  & 11.3 / 13.1 / 12.3 \\
+                      & tree  & 2569 & 4296  & 13.6 / 12.1 / 13.5 \\
+    Michalewicz (10)  & graph & 996  & 2182  & 28.7 / 27.8 / 28.0 \\
+                      & tree  & 1016 & 2192  & 28.6 / 27.1 / 28.6 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+For the 30-dimensional functions we therefore suggest about 1300 GWO and 8000 WOA iterations
+(13\,500 WOA iterations on Sphere, whose evaluation is so cheap that WOA's own overhead dominates).
+For Michalewicz we used 1000 GWO and 2100 WOA iterations. The ratios depend on the cost of the
+objective function, the number of agents and the machine, so they must be recalibrated when any of
+these change. Under full load each island was about twice as slow as when running alone.
+
+\paragraph{Equal time is not equal effort.} Balancing time makes the search effort very unequal
+(Table~\ref{tab:evaluations}). Per generation on Michalewicz, a WOA island evaluates the objective
+about 12 times as often as an HO island; on 30-dimensional functions the factor is about 45. In
+addition, GWO and WOA derive their exploration--exploitation schedules from their maximum number of
+iterations (for example, WOA's coefficient $a = 2 - 2\,t/T$), and these schedules restart in every
+island generation. A WOA island thus runs a complete long search cycle per generation, while an HO
+island runs a short one. Comparisons of solution quality between optimizers in this setting reflect
+these budgets as much as the algorithms.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Objective evaluations per island generation on Michalewicz with 30 agents and the
+    iteration counts used in the experiments.}
+  \label{tab:evaluations}
+  \small
+  \begin{tabular}{@{}l r r r r@{}}
+    \toprule
+    & HO & GWO & WOA & SHADE \\
+    \midrule
+    Iterations per generation & 60 & 1000 & 2100 & 1250 \\
+    Evaluations per agent and iteration & $\approx 3$ & 1 & 1 & 1 \\
+    Evaluations per generation & $\approx 5\,400$ & 30\,000 & 63\,000 & 37\,500 \\
+    Relative to HO & 1 & 5.6 & 11.7 & 6.9 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Experiments A and B: topology and stagnation threshold}\label{sec:exp-ab}
+
+Both experiments used HO, GWO and WOA with 60, 1000 and 2100 iterations per generation, the
+\cli{stagnated} reconfiguration with $k=5$, and the \cli{best} choice rule. Experiment~A used 12
+islands (4 per optimizer) and $\tau=10^{-6}$; Experiment~B used 24 islands (8 per optimizer) and
+$\tau=10^{-7}$. Each topology was run once. Table~\ref{tab:exp-ab} summarises the runs,
+Figure~\ref{fig:convergence} shows the best fitness over the generations, and
+Figure~\ref{fig:heatmap-b} and Table~\ref{tab:exp-b} show which optimizer each island ran in
+Experiment~B.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Experiments A and B on Michalewicz (one run per topology). ``Changes'' counts the times an
+    island's optimizer type actually changed.}
+  \label{tab:exp-ab}
+  \footnotesize
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{@{}c c c l r r r r r l@{}}
+    \toprule
+    & & & & \multicolumn{3}{c}{Best fitness at generation} & & & \\
+    \cmidrule(lr){5-7}
+    Exp. & Islands & $\tau$ & Topology & 10 & 50 & 100 & Worst island & Changes & At the end \\
+    \midrule
+    \input{tables/exp_ab_summary.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \input{figures/convergence.tex}
+  \caption{Best fitness over all islands per generation. The dotted line is the global optimum
+    ($\approx -9.660$).}
+  \label{fig:convergence}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \input{figures/heatmap_exp_b.tex}
+  \caption{Experiment B: optimizer run by each island every 10 generations (H = HO, G = GWO, W = WOA).
+    Rows are grouped by the island's starting optimizer and labelled with the island index. Best
+    fitness values are in Table~\ref{tab:exp-b}. A change made at the reconfiguration after generation 10 first appears in the
+    generation-20 column.}
+  \label{fig:heatmap-b}
+\end{figure}
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Experiment B: number of HO / GWO / WOA islands and best fitness at every tenth
+    generation.}
+  \label{tab:exp-b}
+  \small
+  \begin{tabular}{@{}r c r c r@{}}
+    \toprule
+    & \multicolumn{2}{c}{Complete graph} & \multicolumn{2}{c}{Binary tree} \\
+    \cmidrule(lr){2-3}\cmidrule(l){4-5}
+    Generation & HO/GWO/WOA & Best & HO/GWO/WOA & Best \\
+    \midrule
+    \input{tables/exp_b_checkpoints.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Comments.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item In Experiment~A the tree reached $-9.424$ and the graph $-8.433$. In the graph all
+    reconfigured islands moved to WOA, all 12 islands ran WOA from generation 41, and they finished
+    within $2\times10^{-5}$ of each other: diversity was lost. In the tree the preferred optimizer
+    changed during the run (several islands moved to HO at generation 40 and back to WOA at
+    generation 50) and four HO islands remained at the end.
+  \item In Experiment~B the order was reversed: the graph reached $-9.6552$, close to the optimum,
+    and the tree stopped at $-9.3074$ from generation 40 on. Single runs therefore cannot rank the
+    topologies; the thread schedule and the random seeds differ between runs.
+  \item In both topologies of Experiment~B, GWO disappears first (no GWO island is left at generation
+    40), HO islands hold out longest, and all 24 islands run WOA at the end. With the \cli{best} rule
+    every stagnated island receives the optimizer of the best island; once a WOA island holds the
+    best fitness, every switch goes to WOA. WOA's large evaluation budget
+    (Table~\ref{tab:evaluations}) makes this likely.
+  \item The run log overstates reconfigurations. A stagnated island that already runs the chosen
+    optimizer receives a fresh copy of it, which restarts its internal schedule, and the log reports
+    this as a reconfiguration: in the graph run of Experiment~A the log has 81 such lines but only 8
+    islands changed type. Counts of changes should be taken from the optimizer-type columns of
+    \cli{results.csv}.
+  \item With 24 islands on 15 cores the islands share cores, so the time balance of
+    Section~\ref{sec:calibration} holds only approximately.
+\end{itemize}
+
+\section{Experiment C: rules for choosing the replacement optimizer}\label{sec:exp-c}
+
+Experiment~C repeated the graph configuration of Experiment~B (24 islands, $\tau=10^{-7}$) once for
+each choice rule. Table~\ref{tab:exp-c} and Figure~\ref{fig:choices} show the results.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Experiment C: choice rules on the complete graph with 24 islands (one run each).}
+  \label{tab:exp-c}
+  \small
+  \begin{tabular}{@{}l c l r r@{}}
+    \toprule
+    Choice rule & HO/GWO/WOA at gen 50 & Optimizers at gen 100 & Changes & Final best \\
+    \midrule
+    \input{tables/exp_c_choices.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \input{figures/choice_counts.tex}
+  \caption{Experiment C: number of islands running each optimizer per generation, for each choice
+    rule.}
+  \label{fig:choices}
+\end{figure}
+
+\paragraph{Comments.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item Every rule ends with all 24 islands on one optimizer; the rule decides which. Nothing can
+    bring an eliminated optimizer back, so takeover is the stable end state of the current design.
+  \item The \cli{diversity} rule chose an HO island at all ten reconfigurations. In this setting the
+    most diverse island is the least converged one, and HO, with the smallest budget per generation,
+    converges least. The rule therefore mostly rewards the smallest budget rather than useful
+    diversity. Choosing only among non-stagnated islands, or combining fitness and diversity, would
+    avoid this.
+  \item The \cli{worst} rule kept the three optimizers present longest (7/7/10 at generation 50) and
+    ended on GWO. In the \cli{random} run the rule drew \cli{best} five times, \cli{diversity} three
+    times and \cli{worst} twice.
+  \item Final values differ between rules, but with one run each they do not rank the rules.
+\end{itemize}
+
+\section{Candidates for a fourth optimizer}\label{sec:candidates}
+
+HO, WOA and GWO are structurally similar. All three move agents towards the best solutions found so
+far, with stochastic perturbations: GWO follows its three leaders, WOA encircles or spirals around the
+best whale, and HO moves towards the dominant hippopotamus. Their population diversity therefore
+collapses as the leaders converge, which is consistent with the takeover observed above. A fourth
+optimizer adds most variability if its search mechanism differs, not only its metaphor. We
+considered the following options (Table~\ref{tab:candidates}).
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Candidates for a fourth optimizer.}
+  \label{tab:candidates}
+  \small
+  \begin{tabularx}{\textwidth}{@{}l X l@{}}
+    \toprule
+    Optimizer & Search mechanism and fit to the framework & Decision \\
+    \midrule
+    MFO \citep{mirjalili2015moth} & Moths move on a logarithmic spiral around ``flames'' (the best
+      solutions so far), the same move as WOA's spiral; same author as GWO and WOA. Analysed together
+      with GWO and WOA as a re-labelling of known ideas \citep{camacho2023exposing}. &
+      Discarded \\
+    AHA \citep{zhao2022artificial} & Artificial Hummingbird Algorithm: a \emph{visit table} memory,
+      axial, diagonal and omnidirectional flights, and a migration step that replaces the worst agent
+      with a random one. Adds memory and restarts, but its main moves are still guided by good
+      solutions and it has little independent validation. & Second choice \\
+    SHADE \citep{tanabe2013success} & Differential evolution with current-to-$p$best/1 mutation,
+      external archive, binomial crossover, one-to-one greedy survival, and success-history
+      adaptation of $F$ and $CR$. Different variation and survival scheme; keeps diversity longer;
+      the SHADE family (L-SHADE, jSO) ranked at or near the top of several IEEE CEC competitions
+      \citep{tanabe2014improving,brest2017single}. Purely population-based, so migration and
+      reconfiguration fit directly. & Implemented \\
+    CMA-ES \citep{hansen2001completely} & Learns a covariance matrix of the search distribution;
+      invariant to rotations of the problem. Adds the most variability, but it samples from a
+      distribution rather than keeping a population, so migrants and reconfiguration require
+      re-estimating the distribution from an incoming population. & Possible later \\
+    PSO \citep{kennedy1995particle} & Classical baseline with velocities and personal memories;
+      structurally close to the leader-following group. & Baseline only \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+More generally, several metaphor-based optimizers have been criticised for hiding known mechanisms
+behind new vocabulary \citep{sorensen2015metaheuristics,camacho2023exposing}. A related concern for
+the benchmark set is a bias towards the origin reported for GWO and similar algorithms
+\citep{niu2019defect}: many of the repository's 49 benchmark functions have their optimum at the
+origin, which favours such algorithms. Shifted and rotated functions, as in the CEC suites
+\citep{awad2016cec2017}, avoid this.
+
+\section{SHADE and Experiment D}\label{sec:shade}
+
+\paragraph{Implementation.} SHADE was added in \cli{src/shade/} as optimizer type~4 behind the common
+optimizer interface. It is selected with the options \cli{--shade}, \cli{--shade-agents} (at least
+4) and \cli{--shade-iterations}. One SHADE iteration is one differential-evolution generation following
+\citet{tanabe2013success}, building on JADE \citep{zhang2009jade} and DE
+\citep{storn1997differential}. For each agent $x_i$:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item draw a memory slot $r$, then $CR_i \sim \mathcal{N}(M_{CR,r}, 0.1)$ clipped to $[0,1]$ and
+    $F_i \sim \mathrm{Cauchy}(M_{F,r}, 0.1)$, redrawn while $F_i \le 0$ and truncated at 1;
+  \item draw $p_i \sim U[2/N, 0.2]$ and choose $x_{p\text{best}}$ among the best $\lceil p_i N\rceil$
+    agents ($N$ is the number of agents);
+  \item mutate $v_i = x_i + F_i (x_{p\text{best}} - x_i) + F_i (x_{r_1} - \tilde{x}_{r_2})$, with
+    $x_{r_1}$ from the population and $\tilde{x}_{r_2}$ from the population or the archive of
+    replaced parents;
+  \item cross over binomially with rate $CR_i$ (one coordinate always from $v_i$); a coordinate that
+    leaves the bounds is set halfway between the parent's coordinate and the bound;
+  \item replace $x_i$ by the trial vector if it is at least as good; a strict improvement adds the
+    parent to the archive (capped at $N$ by random removal) and records $CR_i$, $F_i$ and the
+    improvement.
+\end{itemize}
+After each iteration, the next memory slot receives the improvement-weighted mean of the successful
+$CR$ values and their weighted Lehmer mean of $F$ (memory size $H=N$, initial values 0.5). The memory
+and archive persist between island generations, so adaptation continues across migrations. Unlike the
+other three optimizers, which use the first dimension's bounds for every dimension, SHADE uses each
+dimension's own bounds. We use SHADE rather than L-SHADE because L-SHADE shrinks its population
+during the run, which conflicts with fixed island sizes.
+
+\paragraph{Standalone check.} Table~\ref{tab:standalone} compares the four optimizers alone with the
+same iteration budget. SHADE is clearly best on Michalewicz, where it reaches the optimum, and on
+Rosenbrock. On Sphere and Rastrigin the other three optimizers reach exactly 0, the optimum at the
+origin, which is consistent with the origin bias discussed above.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Standalone runs with 30 agents and 1000 iterations: median best value over 5 runs. Equal
+    iterations are not equal evaluations: HO evaluates about three times per agent and iteration.}
+  \label{tab:standalone}
+  \small
+  \begin{tabular}{@{}l r r r r@{}}
+    \toprule
+    Function (dimension) & HO & WOA & GWO & SHADE \\
+    \midrule
+    Sphere (30)      & 0 & $2.6\times10^{-156}$ & $2.1\times10^{-59}$ & $2.7\times10^{-29}$ \\
+    Rastrigin (30)   & 0 & 0 & 0 & $1.6\times10^{-7}$ \\
+    Ackley (30)      & $4.4\times10^{-16}$ & $4.0\times10^{-15}$ & $7.6\times10^{-15}$ &
+      $3.2\times10^{-14}$ \\
+    Rosenbrock (5)   & $5.6\times10^{-5}$ & 0.849 & 1.25 & 0 \\
+    Michalewicz (10) & $-7.062$ & $-6.121$ & $-7.827$ & $\mathbf{-9.660}$ \\
+    Eggholder (2)    & $-959.6$ & $-959.6$ & $-959.6$ & $-956.9$ \\
+    Schwefel (30)    & 3553 & 236.9 & 6321 & 236.9 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Calibration.} With three islands of each of the four optimizers on Michalewicz, SHADE needs
+about 1250 iterations per generation to match 60 HO iterations; the GWO and WOA values of
+Section~\ref{sec:calibration} still hold. In the final check the four optimizers' times per
+generation were within about 10\% of each other on both topologies.
+
+\paragraph{Experiment D.} We ran 24 islands (6 per optimizer) with HO, GWO, WOA and SHADE at 60, 1000,
+2100 and 1250 iterations per generation, $k=5$, $\tau=10^{-7}$, for both topologies and all four
+choice rules, with five runs per configuration (40 runs in total, about 4.5 minutes).
+Table~\ref{tab:exp-d} and Figure~\ref{fig:heatmap-d} show the results.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Experiment D: four optimizers on Michalewicz, five runs per configuration. ``Reached''
+    counts runs whose best value reached $-9.6601$; ``First gen.'' is the latest generation, over the
+    five runs, at which this happened. The last column gives, for each run, the optimizer that all
+    islands ran at generation 100 (H = HO, G = GWO, W = WOA, S = SHADE); ``23G+1H'' means 23 GWO
+    islands and one HO island.}
+  \label{tab:exp-d}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}l l r c c l l@{}}
+    \toprule
+    Topology & Choice & Median best & Reached & First gen. & Changes per run & At the end \\
+    \midrule
+    \input{tables/exp_d_summary.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \input{figures/heatmap_exp_d.tex}
+  \caption{Experiment D: optimizer run by each island every 10 generations in two of the 40 runs
+    (H = HO, G = GWO, W = WOA, S = SHADE). The global optimum is already reached at generation 0.}
+  \label{fig:heatmap-d}
+\end{figure}
+
+\paragraph{Comments.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item In all 40 runs a SHADE island reached the global optimum $-9.6602$ within the first
+    generation (37\,500 evaluations), and migration spread it to the other islands. Without SHADE the
+    previous runs ended between $-9.31$ and $-9.66$.
+  \item Every reconfiguration therefore happened after the problem was solved, when all islands were
+    equally good and all counted as stagnated. The final optimizer is then essentially arbitrary:
+    \cli{best} and \cli{worst} end on different optimizers from run to run, and \cli{diversity}
+    always picks HO.
+  \item Michalewicz with these budgets no longer discriminates topologies or choice rules. It does
+    show that SHADE adds a capability the other three optimizers lack.
+\end{itemize}
+
+\section{Discussion and suggestions}\label{sec:discussion}
+
+\paragraph{Experimental design.}
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item \emph{Repetitions and statistics.} Experiments A--C have one run per configuration and their
+    conclusions flipped between runs. Use at least 30 independent runs per configuration and
+    non-parametric tests such as Wilcoxon's signed-rank and Friedman's tests
+    \citep{derrac2011practical}.
+  \item \emph{Harder benchmarks.} Use problems that no optimizer solves in one generation, so that
+    the island dynamics matter. Schwefel (30-D) is a candidate: every optimizer was still above 200
+    after 1000 iterations. Shifted and rotated functions \citep{awad2016cec2017} also remove the
+    advantage of origin-biased optimizers. Alternatively, keep Michalewicz but reduce all iteration
+    counts by the same factor (for example HO 10, GWO 170, WOA 350, SHADE 210) so that optimisation
+    spans many generations.
+  \item \emph{Time versus evaluations.} Report both a time-balanced and an evaluation-balanced
+    configuration, and record the number of evaluations per island and generation.
+  \item \emph{Schedules.} The GWO and WOA schedules restart every island generation. Passing the
+    global progress (generation over total generations) to the optimizers would give one schedule
+    for the whole run.
+  \item \emph{Stopping at the optimum.} Once the target accuracy is reached, reconfiguration keeps
+    firing on equally good islands. A target-precision stop, or skipping reconfiguration when all
+    islands are tied, would make the end state meaningful.
+\end{enumerate}
+
+\paragraph{Reconfiguration.}
+\begin{enumerate}[leftmargin=*,itemsep=2pt,resume]
+  \item \emph{Avoiding takeover.} Every rule ends with a single optimizer. Options: keep at least one
+    island per optimizer, cap the fraction of islands per optimizer, choose only among non-stagnated
+    islands, combine fitness and diversity in one rule, or re-initialise part of a stagnated
+    island's population instead of only switching its optimizer.
+  \item \emph{Same-type switches.} Decide whether a stagnated island that already runs the chosen
+    optimizer should be restarted, and log only actual type changes.
+  \item \emph{SHADE state.} Reconfiguration creates a fresh optimizer, so a SHADE island that is
+    switched away and back loses its memory and archive. This is consistent with the other
+    optimizers but could be revisited.
+\end{enumerate}
+
+\paragraph{Implementation and tooling.}
+\begin{enumerate}[leftmargin=*,itemsep=2pt,resume]
+  \item \emph{HO cost.} One HO evaluation costs about 6 times a GWO evaluation, independent of the
+    objective. Profiling HO (memory allocation and function-object calls are likely suspects) would
+    speed up every experiment.
+  \item \emph{Cores.} Use at most one island per core, or calibrate with the actual island count; the
+    M5 Pro mixes performance and efficiency cores, so thread placement also matters.
+  \item \emph{Bounds.} HO, GWO and WOA use the first dimension's bounds for all dimensions, which is
+    wrong for benchmarks with different bounds per dimension (for example Branin).
+  \item \emph{Output.} \cli{results.csv} has a fixed name in the working directory, and its columns
+    do not carry island indices. An output-path option, indexed column names, and per-island timing
+    and evaluation columns would simplify batch experiments.
+  \item \emph{Housekeeping.} The migration-policy classes (\cli{MigrateAll}, \cli{MigrateBest},
+    \ldots) are compiled but unused; the \cli{readme.md} states a default of one island per optimizer,
+    whereas the code defaults to zero.
+\end{enumerate}
+
+\section{Reproducibility}
+
+All runs are stored under \cli{runs/} in the repository, one folder per run with \cli{results.csv}
+and the console log: \cli{f8\_stg5\_\{graph,tree\}} (Experiment A),
+\cli{f8\_stg5\_thr1e-7\_24isl\_\{graph,tree\}} (B), \cli{f8\_choice\_policies\_24isl} (C) and
+\cli{f8\_4opt\_24isl} (D). The scripts in \cli{report/scripts/} reproduce the timing measurements, the
+calibration, Experiment D, and the data-driven tables and figures of this report
+(\cli{make\_report\_data.py}). The calibration uses a copy of the code in which
+\cli{homogeneous\_island.cpp} is replaced by the instrumented version
+\cli{homogeneous\_island\_timed.cpp}, which prints each island's time per generation. For example,
+Experiment B on the complete graph was run with
+
+\begin{verbatim}
+./bin/parallel_islands -f 8 --ho 8 --gwo 8 --woa 8 \
+  --ho-iterations 60 --gwo-iterations 1000 --woa-iterations 2100 \
+  --topology graph --reconfiguration stagnated --stg-gen 5 --stg-threshold 1e-7
+\end{verbatim}
+
+and Experiment D adds \cli{--shade 6 --shade-iterations 1250} with six islands of each optimizer.
+
+\section*{Disclosure of the use of AI agents}
+\addcontentsline{toc}{section}{Disclosure of the use of AI agents}
+
+\paragraph{Human work.} The software studied in this report was designed and implemented by the
+authors before the experiments described here. The repository history contains 44 commits from
+21 August 2025 to 19 November 2026, all authored by D.~S.~N.~Nunes. They include the
+implementations of HO, GWO and WOA; the 49 benchmark functions; the parallel island framework with
+thread-pool execution, complete-graph and binary-tree topologies, BWR migrant selection, worst
+replacement, stagnation-based reconfiguration and the best-fitness choice rule; the command-line
+applications; and the CSV output. The research questions of this report were posed by the authors:
+balancing the islands' load, making the stagnation test configurable, the alternative choice rules,
+and the inclusion of a further optimizer. The authors also chose the settings of every experiment
+(objective function, iteration counts, numbers of islands and agents, stagnation parameters) and the
+optimizer to implement. \confirm{Authors: please complete this paragraph with the individual
+contributions of each author and any other use of AI tools in earlier stages of the project.}
+
+\paragraph{Agent-assisted work.} On 19 November 2026, an AI coding agent (Claude Code with Anthropic's
+Claude Opus 5.5 model), directed by M.~Ayala-Rinc\'on, carried out the following tasks:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item exposed the stagnation window and threshold as command-line options;
+  \item implemented the \cli{diversity}, \cli{worst} and \cli{random} choice rules;
+  \item reviewed candidate optimizers (Section~\ref{sec:candidates}), then implemented SHADE and
+    integrated it into the optimizer factory, the command-line applications and the documentation;
+  \item wrote the timing scripts, ran the calibrations and Experiments A--D, and checked the new code
+    by compiling it, running small known-answer tests of the diversity measure, and running the
+    standalone comparison of Table~\ref{tab:standalone};
+  \item generated the tables and TikZ figures from the run data and drafted this report, including
+    the comments and suggestions in Sections~\ref{sec:exp-ab}--\ref{sec:discussion}, and compiled the
+    bibliography.
+\end{itemize}
+The agent's code changes had not been reviewed by the authors when this draft was written
+\confirm{update after review}. The bibliographic entries were written from the agent's knowledge
+and must be checked against the original publications. The authors are responsible for the content
+of this report.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,4001 @@
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Generation 0 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -7.923749979493488 optimizer 1
+Thread 1 fitness -7.02951756646669 optimizer 3
+Thread 2 fitness -6.3450541238769365 optimizer 1
+Thread 3 fitness -7.826754501629399 optimizer 3
+Thread 4 fitness -5.746185841185688 optimizer 2
+Thread 5 fitness -7.097904288934141 optimizer 3
+Thread 6 fitness -5.437759384831284 optimizer 1
+Thread 7 fitness -4.775067888380559 optimizer 2
+Thread 8 fitness -7.259222139969202 optimizer 2
+Thread 9 fitness -7.61117722243559 optimizer 3
+Thread 10 fitness -6.865659492109547 optimizer 2
+Thread 11 fitness -7.329540041745305 optimizer 1
+Generation 1 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.079808899328855 optimizer 1
+Thread 1 fitness -7.029564051063194 optimizer 3
+Thread 2 fitness -6.893594725639478 optimizer 1
+Thread 3 fitness -7.829958094705062 optimizer 3
+Thread 4 fitness -5.774190831544058 optimizer 2
+Thread 5 fitness -7.098656947509444 optimizer 3
+Thread 6 fitness -7.2303921408007685 optimizer 1
+Thread 7 fitness -5.399583984042424 optimizer 2
+Thread 8 fitness -8.312870377475807 optimizer 2
+Thread 9 fitness -7.61419117101472 optimizer 3
+Thread 10 fitness -6.869540434388461 optimizer 2
+Thread 11 fitness -7.563344694957225 optimizer 1
+Generation 2 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.224553202982731 optimizer 1
+Thread 1 fitness -7.029577042935236 optimizer 3
+Thread 2 fitness -7.020564757360896 optimizer 1
+Thread 3 fitness -7.832041030345455 optimizer 3
+Thread 4 fitness -5.777953523866848 optimizer 2
+Thread 5 fitness -7.0994869155811315 optimizer 3
+Thread 6 fitness -7.474265843547497 optimizer 1
+Thread 7 fitness -5.857362621693452 optimizer 2
+Thread 8 fitness -8.348813225759123 optimizer 2
+Thread 9 fitness -7.615239375197746 optimizer 3
+Thread 10 fitness -6.87176796819942 optimizer 2
+Thread 11 fitness -7.583407341099557 optimizer 1
+Generation 3 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.225092147431656 optimizer 1
+Thread 1 fitness -7.029595581076663 optimizer 3
+Thread 2 fitness -7.026006447414374 optimizer 1
+Thread 3 fitness -7.833018277928058 optimizer 3
+Thread 4 fitness -5.781832117577267 optimizer 2
+Thread 5 fitness -7.0995872859372104 optimizer 3
+Thread 6 fitness -7.662522519465161 optimizer 1
+Thread 7 fitness -5.8613857286226505 optimizer 2
+Thread 8 fitness -8.369049511695035 optimizer 2
+Thread 9 fitness -7.615271090537812 optimizer 3
+Thread 10 fitness -7.523746983843814 optimizer 2
+Thread 11 fitness -7.595065520922644 optimizer 1
+Generation 4 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.228536386163817 optimizer 1
+Thread 1 fitness -7.029595581076663 optimizer 3
+Thread 2 fitness -7.0332180018924735 optimizer 1
+Thread 3 fitness -7.833076703276338 optimizer 3
+Thread 4 fitness -5.78756665039456 optimizer 2
+Thread 5 fitness -7.0995872859372104 optimizer 3
+Thread 6 fitness -7.994970013422153 optimizer 1
+Thread 7 fitness -5.863250646532892 optimizer 2
+Thread 8 fitness -8.375408421066783 optimizer 2
+Thread 9 fitness -7.615670614155727 optimizer 3
+Thread 10 fitness -7.534546996051787 optimizer 2
+Thread 11 fitness -7.601708204073855 optimizer 1
+Generation 5 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.22887532645628 optimizer 1
+Thread 1 fitness -7.029635821618252 optimizer 3
+Thread 2 fitness -7.034259878233829 optimizer 1
+Thread 3 fitness -7.83364730717138 optimizer 3
+Thread 4 fitness -5.78779930089352 optimizer 2
+Thread 5 fitness -7.099616577101498 optimizer 3
+Thread 6 fitness -8.018334451897179 optimizer 1
+Thread 7 fitness -5.863943671524788 optimizer 2
+Thread 8 fitness -8.381481927396637 optimizer 2
+Thread 9 fitness -7.616025040016849 optimizer 3
+Thread 10 fitness -7.539172724770763 optimizer 2
+Thread 11 fitness -7.607610199031746 optimizer 1
+Generation 6 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.229809363691235 optimizer 1
+Thread 1 fitness -7.029635821618252 optimizer 3
+Thread 2 fitness -7.0359442715909095 optimizer 1
+Thread 3 fitness -7.83364730717138 optimizer 3
+Thread 4 fitness -5.791607221092803 optimizer 2
+Thread 5 fitness -7.099732633663589 optimizer 3
+Thread 6 fitness -8.02169331881161 optimizer 1
+Thread 7 fitness -5.864094651402857 optimizer 2
+Thread 8 fitness -8.384521282234003 optimizer 2
+Thread 9 fitness -7.616836264608896 optimizer 3
+Thread 10 fitness -7.544699161399715 optimizer 2
+Thread 11 fitness -7.607927796942902 optimizer 1
+Generation 7 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.230203967048821 optimizer 1
+Thread 1 fitness -7.029635821618252 optimizer 3
+Thread 2 fitness -7.038641977922529 optimizer 1
+Thread 3 fitness -7.83364730717138 optimizer 3
+Thread 4 fitness -5.792311053230433 optimizer 2
+Thread 5 fitness -7.099732633663589 optimizer 3
+Thread 6 fitness -8.03361160230802 optimizer 1
+Thread 7 fitness -5.8642484181956736 optimizer 2
+Thread 8 fitness -8.387420418784709 optimizer 2
+Thread 9 fitness -7.616836264608896 optimizer 3
+Thread 10 fitness -7.546578235882084 optimizer 2
+Thread 11 fitness -7.608692709301994 optimizer 1
+Generation 8 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.230214935499944 optimizer 1
+Thread 1 fitness -7.029635821618252 optimizer 3
+Thread 2 fitness -7.040355888415866 optimizer 1
+Thread 3 fitness -7.83364730717138 optimizer 3
+Thread 4 fitness -5.792701499235395 optimizer 2
+Thread 5 fitness -7.099852144815477 optimizer 3
+Thread 6 fitness -8.045116870431128 optimizer 1
+Thread 7 fitness -5.864295997412752 optimizer 2
+Thread 8 fitness -8.388840987262745 optimizer 2
+Thread 9 fitness -7.617108063819045 optimizer 3
+Thread 10 fitness -7.547106646626069 optimizer 2
+Thread 11 fitness -7.610250838628647 optimizer 1
+Generation 9 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.230320795291675 optimizer 1
+Thread 1 fitness -7.029635821618252 optimizer 3
+Thread 2 fitness -7.040359793258772 optimizer 1
+Thread 3 fitness -7.83364730717138 optimizer 3
+Thread 4 fitness -5.793002956540412 optimizer 2
+Thread 5 fitness -7.099941534177965 optimizer 3
+Thread 6 fitness -8.050860244581836 optimizer 1
+Thread 7 fitness -5.864302271517923 optimizer 2
+Thread 8 fitness -8.389363890036584 optimizer 2
+Thread 9 fitness -7.617108063819045 optimizer 3
+Thread 10 fitness -7.547650862337001 optimizer 2
+Thread 11 fitness -7.610922461384277 optimizer 1
+Generation 10 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.230348798180746 optimizer 1
+Thread 1 fitness -7.029635821618252 optimizer 3
+Thread 2 fitness -7.041436051270657 optimizer 1
+Thread 3 fitness -7.833652664778102 optimizer 3
+Thread 4 fitness -5.793393160040638 optimizer 2
+Thread 5 fitness -7.099941534177965 optimizer 3
+Thread 6 fitness -8.056276862492437 optimizer 1
+Thread 7 fitness -5.864307100995914 optimizer 2
+Thread 8 fitness -8.389671171650948 optimizer 2
+Thread 9 fitness -7.617108063819045 optimizer 3
+Thread 10 fitness -7.5478727080776515 optimizer 2
+Thread 11 fitness -7.610922969509151 optimizer 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 not reconfigured: type 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 reconfigured from optimizer type 3 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 not reconfigured: type 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 not reconfigured: type 3
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 not reconfigured: type 3
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 not reconfigured: type 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 not reconfigured: type 3
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 not reconfigured: type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 11 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389674818816289 optimizer 1
+Thread 1 fitness -8.390611098519166 optimizer 2
+Thread 2 fitness -8.389700236276596 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.392290039743528 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.389671853504677 optimizer 1
+Thread 7 fitness -8.389921520660808 optimizer 2
+Thread 8 fitness -8.390458715594525 optimizer 2
+Thread 9 fitness -8.389671152114987 optimizer 3
+Thread 10 fitness -8.390436088638527 optimizer 2
+Thread 11 fitness -8.389671152114987 optimizer 1
+Generation 12 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389674818925597 optimizer 1
+Thread 1 fitness -8.390890862337976 optimizer 2
+Thread 2 fitness -8.389700236276601 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.39332026890026 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.389671853668206 optimizer 1
+Thread 7 fitness -8.390345230836557 optimizer 2
+Thread 8 fitness -8.390697927575543 optimizer 2
+Thread 9 fitness -8.389671152114987 optimizer 3
+Thread 10 fitness -8.39129149408449 optimizer 2
+Thread 11 fitness -8.389671160465051 optimizer 1
+Generation 13 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.38967481893083 optimizer 1
+Thread 1 fitness -8.391274265133523 optimizer 2
+Thread 2 fitness -8.389700236463373 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.393464136166017 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.389671853668208 optimizer 1
+Thread 7 fitness -8.391290033121205 optimizer 2
+Thread 8 fitness -8.390958026634703 optimizer 2
+Thread 9 fitness -8.391276423848911 optimizer 3
+Thread 10 fitness -8.39293901486745 optimizer 2
+Thread 11 fitness -8.389697431732642 optimizer 1
+Generation 14 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389674818930835 optimizer 1
+Thread 1 fitness -8.392108123573275 optimizer 2
+Thread 2 fitness -8.389700236477363 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.393502924137008 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.389671853668306 optimizer 1
+Thread 7 fitness -8.391681560446518 optimizer 2
+Thread 8 fitness -8.39176428277875 optimizer 2
+Thread 9 fitness -8.391276423848911 optimizer 3
+Thread 10 fitness -8.392968369150706 optimizer 2
+Thread 11 fitness -8.38969747436183 optimizer 1
+Generation 15 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389674818930835 optimizer 1
+Thread 1 fitness -8.392358490466275 optimizer 2
+Thread 2 fitness -8.389700236477363 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.393519807116565 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.38980528118422 optimizer 1
+Thread 7 fitness -8.391988414813389 optimizer 2
+Thread 8 fitness -8.392115326629211 optimizer 2
+Thread 9 fitness -8.39162873879401 optimizer 3
+Thread 10 fitness -8.393037122830023 optimizer 2
+Thread 11 fitness -8.389697474372564 optimizer 1
+Generation 16 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389674818930835 optimizer 1
+Thread 1 fitness -8.392594765412348 optimizer 2
+Thread 2 fitness -8.389983931162126 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.39356426539869 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.389805487454167 optimizer 1
+Thread 7 fitness -8.392410554872804 optimizer 2
+Thread 8 fitness -8.392399130957713 optimizer 2
+Thread 9 fitness -8.392309156263856 optimizer 3
+Thread 10 fitness -8.393081259620637 optimizer 2
+Thread 11 fitness -8.389698715683572 optimizer 1
+Generation 17 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389674818930835 optimizer 1
+Thread 1 fitness -8.392687675456472 optimizer 2
+Thread 2 fitness -8.390016246419146 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.393579473362655 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.389805487454167 optimizer 1
+Thread 7 fitness -8.392449579353231 optimizer 2
+Thread 8 fitness -8.392533815481672 optimizer 2
+Thread 9 fitness -8.392309156263856 optimizer 3
+Thread 10 fitness -8.393321008021845 optimizer 2
+Thread 11 fitness -8.389760956470726 optimizer 1
+Generation 18 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389677777905124 optimizer 1
+Thread 1 fitness -8.392821613043719 optimizer 2
+Thread 2 fitness -8.390231956064639 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.393592700478928 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.389961636530932 optimizer 1
+Thread 7 fitness -8.392487023276034 optimizer 2
+Thread 8 fitness -8.392700673828214 optimizer 2
+Thread 9 fitness -8.39249289659547 optimizer 3
+Thread 10 fitness -8.393464323556497 optimizer 2
+Thread 11 fitness -8.389919442174655 optimizer 1
+Generation 19 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389677796217644 optimizer 1
+Thread 1 fitness -8.392989763412169 optimizer 2
+Thread 2 fitness -8.390244557048161 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.393601415715437 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.39020638022278 optimizer 1
+Thread 7 fitness -8.392615505277773 optimizer 2
+Thread 8 fitness -8.392781367446263 optimizer 2
+Thread 9 fitness -8.392878154881059 optimizer 3
+Thread 10 fitness -8.393507293530527 optimizer 2
+Thread 11 fitness -8.38994664744044 optimizer 1
+Generation 20 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.389677796217644 optimizer 1
+Thread 1 fitness -8.39305505373462 optimizer 2
+Thread 2 fitness -8.390244557048167 optimizer 1
+Thread 3 fitness -8.389671152114987 optimizer 3
+Thread 4 fitness -8.393607598270782 optimizer 2
+Thread 5 fitness -8.389671152114987 optimizer 3
+Thread 6 fitness -8.390354700012598 optimizer 1
+Thread 7 fitness -8.392658497140978 optimizer 2
+Thread 8 fitness -8.392824937114499 optimizer 2
+Thread 9 fitness -8.392878154881059 optimizer 3
+Thread 10 fitness -8.393604333618558 optimizer 2
+Thread 11 fitness -8.390003811390022 optimizer 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 not reconfigured: type 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 not reconfigured: type 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 reconfigured from optimizer type 3 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 reconfigured from optimizer type 3 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 not reconfigured: type 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 not reconfigured: type 3
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 not reconfigured: type 1
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 21 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627643935622 optimizer 1
+Thread 1 fitness -8.39363196123305 optimizer 2
+Thread 2 fitness -8.393625107522585 optimizer 1
+Thread 3 fitness -8.3936113455865 optimizer 2
+Thread 4 fitness -8.393609273595779 optimizer 2
+Thread 5 fitness -8.393609229387454 optimizer 2
+Thread 6 fitness -8.393608064248244 optimizer 1
+Thread 7 fitness -8.3936302683731 optimizer 2
+Thread 8 fitness -8.393623959165305 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.39361642869657 optimizer 2
+Thread 11 fitness -8.393627805987355 optimizer 1
+Generation 22 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627643935634 optimizer 1
+Thread 1 fitness -8.393633573681809 optimizer 2
+Thread 2 fitness -8.393625455273485 optimizer 1
+Thread 3 fitness -8.393615119882075 optimizer 2
+Thread 4 fitness -8.393610797279583 optimizer 2
+Thread 5 fitness -8.39360977340354 optimizer 2
+Thread 6 fitness -8.393608065610927 optimizer 1
+Thread 7 fitness -8.39363383594059 optimizer 2
+Thread 8 fitness -8.393626076642605 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.393617407216063 optimizer 2
+Thread 11 fitness -8.393627851685185 optimizer 1
+Generation 23 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627764461842 optimizer 1
+Thread 1 fitness -8.393634186123073 optimizer 2
+Thread 2 fitness -8.393625455277892 optimizer 1
+Thread 3 fitness -8.393617086364264 optimizer 2
+Thread 4 fitness -8.393613289433752 optimizer 2
+Thread 5 fitness -8.393610334648079 optimizer 2
+Thread 6 fitness -8.39362346993287 optimizer 1
+Thread 7 fitness -8.393634195788964 optimizer 2
+Thread 8 fitness -8.393629810604624 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.393617929469757 optimizer 2
+Thread 11 fitness -8.3936278516852 optimizer 1
+Generation 24 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627766373816 optimizer 1
+Thread 1 fitness -8.393634233601247 optimizer 2
+Thread 2 fitness -8.393625455277906 optimizer 1
+Thread 3 fitness -8.393619336057796 optimizer 2
+Thread 4 fitness -8.393613410887331 optimizer 2
+Thread 5 fitness -8.393611285515195 optimizer 2
+Thread 6 fitness -8.393623490831489 optimizer 1
+Thread 7 fitness -8.39363486443201 optimizer 2
+Thread 8 fitness -8.393631178507958 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.39361821399703 optimizer 2
+Thread 11 fitness -8.3936278516852 optimizer 1
+Generation 25 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627766373816 optimizer 1
+Thread 1 fitness -8.393634751735398 optimizer 2
+Thread 2 fitness -8.393625455277915 optimizer 1
+Thread 3 fitness -8.393619860817012 optimizer 2
+Thread 4 fitness -8.393614271226495 optimizer 2
+Thread 5 fitness -8.39361232863598 optimizer 2
+Thread 6 fitness -8.393623490831512 optimizer 1
+Thread 7 fitness -8.39363501313519 optimizer 2
+Thread 8 fitness -8.39363175427756 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.393618609040772 optimizer 2
+Thread 11 fitness -8.393629073019872 optimizer 1
+Generation 26 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627831720408 optimizer 1
+Thread 1 fitness -8.393635117891806 optimizer 2
+Thread 2 fitness -8.393625455277915 optimizer 1
+Thread 3 fitness -8.393621568765859 optimizer 2
+Thread 4 fitness -8.393614282637406 optimizer 2
+Thread 5 fitness -8.393617420329209 optimizer 2
+Thread 6 fitness -8.393623490831512 optimizer 1
+Thread 7 fitness -8.393635039245236 optimizer 2
+Thread 8 fitness -8.3936318064807 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.393618929198233 optimizer 2
+Thread 11 fitness -8.393629073020326 optimizer 1
+Generation 27 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.39362785605679 optimizer 1
+Thread 1 fitness -8.393635253227801 optimizer 2
+Thread 2 fitness -8.393625455277915 optimizer 1
+Thread 3 fitness -8.393625318634475 optimizer 2
+Thread 4 fitness -8.393614913668602 optimizer 2
+Thread 5 fitness -8.393617668317372 optimizer 2
+Thread 6 fitness -8.393623490831512 optimizer 1
+Thread 7 fitness -8.393635163732295 optimizer 2
+Thread 8 fitness -8.39363185100931 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.39361902146295 optimizer 2
+Thread 11 fitness -8.393629073020326 optimizer 1
+Generation 28 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627856056847 optimizer 1
+Thread 1 fitness -8.393635379473956 optimizer 2
+Thread 2 fitness -8.393625455277915 optimizer 1
+Thread 3 fitness -8.393625889504452 optimizer 2
+Thread 4 fitness -8.393620266132944 optimizer 2
+Thread 5 fitness -8.393618585112948 optimizer 2
+Thread 6 fitness -8.393624162986697 optimizer 1
+Thread 7 fitness -8.39363521992808 optimizer 2
+Thread 8 fitness -8.393631861488043 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.393620731439901 optimizer 2
+Thread 11 fitness -8.393629073020326 optimizer 1
+Generation 29 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627856056847 optimizer 1
+Thread 1 fitness -8.393635379473993 optimizer 2
+Thread 2 fitness -8.393626520002778 optimizer 1
+Thread 3 fitness -8.393625942278616 optimizer 2
+Thread 4 fitness -8.39362110536166 optimizer 2
+Thread 5 fitness -8.39361905063423 optimizer 2
+Thread 6 fitness -8.393624176215171 optimizer 1
+Thread 7 fitness -8.393635719285665 optimizer 2
+Thread 8 fitness -8.393631960893513 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.393620737053897 optimizer 2
+Thread 11 fitness -8.393629373702225 optimizer 1
+Generation 30 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393627856056847 optimizer 1
+Thread 1 fitness -8.393635424893594 optimizer 2
+Thread 2 fitness -8.393626520004007 optimizer 1
+Thread 3 fitness -8.393626851570808 optimizer 2
+Thread 4 fitness -8.393621579391647 optimizer 2
+Thread 5 fitness -8.393619691913658 optimizer 2
+Thread 6 fitness -8.393624176215173 optimizer 1
+Thread 7 fitness -8.393635781736409 optimizer 2
+Thread 8 fitness -8.393632007492307 optimizer 2
+Thread 9 fitness -8.393607598260896 optimizer 3
+Thread 10 fitness -8.393621245148353 optimizer 2
+Thread 11 fitness -8.393629373713223 optimizer 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 reconfigured from optimizer type 1 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 not reconfigured: type 1
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 reconfigured from optimizer type 1 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 reconfigured from optimizer type 3 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 reconfigured from optimizer type 1 with new optimizer type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 31 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635801439185 optimizer 2
+Thread 1 fitness -8.393636384566543 optimizer 2
+Thread 2 fitness -8.39363611969931 optimizer 1
+Thread 3 fitness -8.393635923210859 optimizer 2
+Thread 4 fitness -8.393636080344415 optimizer 2
+Thread 5 fitness -8.393636363909453 optimizer 2
+Thread 6 fitness -8.393635817579247 optimizer 2
+Thread 7 fitness -8.39363588602085 optimizer 2
+Thread 8 fitness -8.393636441277728 optimizer 2
+Thread 9 fitness -8.393635820404217 optimizer 2
+Thread 10 fitness -8.393635783372355 optimizer 2
+Thread 11 fitness -8.393635785515254 optimizer 2
+Generation 32 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635879125945 optimizer 2
+Thread 1 fitness -8.393636404270318 optimizer 2
+Thread 2 fitness -8.393636134955605 optimizer 1
+Thread 3 fitness -8.393635933814503 optimizer 2
+Thread 4 fitness -8.3936362117095 optimizer 2
+Thread 5 fitness -8.39363638798901 optimizer 2
+Thread 6 fitness -8.393635945680975 optimizer 2
+Thread 7 fitness -8.393635925697147 optimizer 2
+Thread 8 fitness -8.393636501746919 optimizer 2
+Thread 9 fitness -8.393635821062329 optimizer 2
+Thread 10 fitness -8.393636146176016 optimizer 2
+Thread 11 fitness -8.39363582513434 optimizer 2
+Generation 33 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635879971493 optimizer 2
+Thread 1 fitness -8.393636414483453 optimizer 2
+Thread 2 fitness -8.393636163201522 optimizer 1
+Thread 3 fitness -8.393636024557393 optimizer 2
+Thread 4 fitness -8.393636308358474 optimizer 2
+Thread 5 fitness -8.393636429052362 optimizer 2
+Thread 6 fitness -8.39363596423061 optimizer 2
+Thread 7 fitness -8.393635932885608 optimizer 2
+Thread 8 fitness -8.393636503163842 optimizer 2
+Thread 9 fitness -8.393635845732081 optimizer 2
+Thread 10 fitness -8.393636163742649 optimizer 2
+Thread 11 fitness -8.393635902542632 optimizer 2
+Generation 34 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635879971493 optimizer 2
+Thread 1 fitness -8.393636439218891 optimizer 2
+Thread 2 fitness -8.393636199755234 optimizer 1
+Thread 3 fitness -8.393636027918857 optimizer 2
+Thread 4 fitness -8.393636308466489 optimizer 2
+Thread 5 fitness -8.393636441820586 optimizer 2
+Thread 6 fitness -8.393636252445619 optimizer 2
+Thread 7 fitness -8.393635963824751 optimizer 2
+Thread 8 fitness -8.393636503779302 optimizer 2
+Thread 9 fitness -8.393635846032023 optimizer 2
+Thread 10 fitness -8.393636176456834 optimizer 2
+Thread 11 fitness -8.393635904630816 optimizer 2
+Generation 35 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635880844357 optimizer 2
+Thread 1 fitness -8.393636459084588 optimizer 2
+Thread 2 fitness -8.393636264761032 optimizer 1
+Thread 3 fitness -8.39363602791886 optimizer 2
+Thread 4 fitness -8.39363631070901 optimizer 2
+Thread 5 fitness -8.393636466455263 optimizer 2
+Thread 6 fitness -8.393636264012462 optimizer 2
+Thread 7 fitness -8.39363600703554 optimizer 2
+Thread 8 fitness -8.393636504706386 optimizer 2
+Thread 9 fitness -8.393635853292684 optimizer 2
+Thread 10 fitness -8.393636194495638 optimizer 2
+Thread 11 fitness -8.393635905603304 optimizer 2
+Generation 36 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635881052669 optimizer 2
+Thread 1 fitness -8.393636459486304 optimizer 2
+Thread 2 fitness -8.393636264761067 optimizer 1
+Thread 3 fitness -8.393636053325913 optimizer 2
+Thread 4 fitness -8.393636317040476 optimizer 2
+Thread 5 fitness -8.393636473068762 optimizer 2
+Thread 6 fitness -8.393636293155506 optimizer 2
+Thread 7 fitness -8.393636044543149 optimizer 2
+Thread 8 fitness -8.393636507847681 optimizer 2
+Thread 9 fitness -8.393635924159453 optimizer 2
+Thread 10 fitness -8.393636216331462 optimizer 2
+Thread 11 fitness -8.39363594603637 optimizer 2
+Generation 37 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.39363589559951 optimizer 2
+Thread 1 fitness -8.393636461188493 optimizer 2
+Thread 2 fitness -8.393636356645372 optimizer 1
+Thread 3 fitness -8.39363605659124 optimizer 2
+Thread 4 fitness -8.39363631704048 optimizer 2
+Thread 5 fitness -8.393636475529112 optimizer 2
+Thread 6 fitness -8.393636333373323 optimizer 2
+Thread 7 fitness -8.393636071552526 optimizer 2
+Thread 8 fitness -8.393636526301451 optimizer 2
+Thread 9 fitness -8.393635926949505 optimizer 2
+Thread 10 fitness -8.393636227483801 optimizer 2
+Thread 11 fitness -8.393636087003502 optimizer 2
+Generation 38 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635918767302 optimizer 2
+Thread 1 fitness -8.393636464182068 optimizer 2
+Thread 2 fitness -8.393636451282696 optimizer 1
+Thread 3 fitness -8.393636083571822 optimizer 2
+Thread 4 fitness -8.393636317044427 optimizer 2
+Thread 5 fitness -8.39363650066336 optimizer 2
+Thread 6 fitness -8.393636333491916 optimizer 2
+Thread 7 fitness -8.393636077612442 optimizer 2
+Thread 8 fitness -8.393636537777748 optimizer 2
+Thread 9 fitness -8.393635932998796 optimizer 2
+Thread 10 fitness -8.393636231133291 optimizer 2
+Thread 11 fitness -8.393636173022074 optimizer 2
+Generation 39 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635923585023 optimizer 2
+Thread 1 fitness -8.393636490715298 optimizer 2
+Thread 2 fitness -8.393636493121598 optimizer 1
+Thread 3 fitness -8.393636086144904 optimizer 2
+Thread 4 fitness -8.393636322893054 optimizer 2
+Thread 5 fitness -8.393636510640519 optimizer 2
+Thread 6 fitness -8.393636333908393 optimizer 2
+Thread 7 fitness -8.393636079207383 optimizer 2
+Thread 8 fitness -8.393636540883326 optimizer 2
+Thread 9 fitness -8.393635932998864 optimizer 2
+Thread 10 fitness -8.393636237298434 optimizer 2
+Thread 11 fitness -8.39363617615095 optimizer 2
+Generation 40 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393635950371143 optimizer 2
+Thread 1 fitness -8.393636490808086 optimizer 2
+Thread 2 fitness -8.393636493207618 optimizer 1
+Thread 3 fitness -8.39363608790865 optimizer 2
+Thread 4 fitness -8.39363634034363 optimizer 2
+Thread 5 fitness -8.393636513892883 optimizer 2
+Thread 6 fitness -8.393636334615945 optimizer 2
+Thread 7 fitness -8.393636102793554 optimizer 2
+Thread 8 fitness -8.39363658748339 optimizer 2
+Thread 9 fitness -8.3936360389392 optimizer 2
+Thread 10 fitness -8.393636299623468 optimizer 2
+Thread 11 fitness -8.393636193121925 optimizer 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 reconfigured from optimizer type 1 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 reconfigured from optimizer type 2 with new optimizer type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 41 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636603211592 optimizer 2
+Thread 1 fitness -8.393636621695965 optimizer 2
+Thread 2 fitness -8.393636594553048 optimizer 2
+Thread 3 fitness -8.393636590340929 optimizer 2
+Thread 4 fitness -8.39363659331115 optimizer 2
+Thread 5 fitness -8.393636587853848 optimizer 2
+Thread 6 fitness -8.393636595878702 optimizer 2
+Thread 7 fitness -8.393636592127194 optimizer 2
+Thread 8 fitness -8.393636592286319 optimizer 2
+Thread 9 fitness -8.393636589639922 optimizer 2
+Thread 10 fitness -8.39363660016469 optimizer 2
+Thread 11 fitness -8.393636599014567 optimizer 2
+Generation 42 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.39363660381172 optimizer 2
+Thread 1 fitness -8.393636621956382 optimizer 2
+Thread 2 fitness -8.393636595927648 optimizer 2
+Thread 3 fitness -8.393636591312534 optimizer 2
+Thread 4 fitness -8.39363659331125 optimizer 2
+Thread 5 fitness -8.393636594218304 optimizer 2
+Thread 6 fitness -8.39363659685316 optimizer 2
+Thread 7 fitness -8.393636592137133 optimizer 2
+Thread 8 fitness -8.39363659681369 optimizer 2
+Thread 9 fitness -8.393636595608926 optimizer 2
+Thread 10 fitness -8.39363660549552 optimizer 2
+Thread 11 fitness -8.393636599400393 optimizer 2
+Generation 43 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636603894846 optimizer 2
+Thread 1 fitness -8.393636621956386 optimizer 2
+Thread 2 fitness -8.393636596122034 optimizer 2
+Thread 3 fitness -8.393636593137565 optimizer 2
+Thread 4 fitness -8.393636597893908 optimizer 2
+Thread 5 fitness -8.39363659426127 optimizer 2
+Thread 6 fitness -8.393636599884605 optimizer 2
+Thread 7 fitness -8.393636592138533 optimizer 2
+Thread 8 fitness -8.393636596813693 optimizer 2
+Thread 9 fitness -8.393636599585017 optimizer 2
+Thread 10 fitness -8.393636607260598 optimizer 2
+Thread 11 fitness -8.393636600449211 optimizer 2
+Generation 44 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636603895391 optimizer 2
+Thread 1 fitness -8.39363662236455 optimizer 2
+Thread 2 fitness -8.393636596656563 optimizer 2
+Thread 3 fitness -8.393636595219222 optimizer 2
+Thread 4 fitness -8.393636599956011 optimizer 2
+Thread 5 fitness -8.393636607196477 optimizer 2
+Thread 6 fitness -8.393636607345098 optimizer 2
+Thread 7 fitness -8.393636597183953 optimizer 2
+Thread 8 fitness -8.393636606971866 optimizer 2
+Thread 9 fitness -8.39363660691504 optimizer 2
+Thread 10 fitness -8.3936366096269 optimizer 2
+Thread 11 fitness -8.393636602475501 optimizer 2
+Generation 45 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636605036168 optimizer 2
+Thread 1 fitness -8.39363662236461 optimizer 2
+Thread 2 fitness -8.393636598972925 optimizer 2
+Thread 3 fitness -8.393636598665449 optimizer 2
+Thread 4 fitness -8.393636599959155 optimizer 2
+Thread 5 fitness -8.393636607196477 optimizer 2
+Thread 6 fitness -8.393636610839147 optimizer 2
+Thread 7 fitness -8.393636600094734 optimizer 2
+Thread 8 fitness -8.393636612444409 optimizer 2
+Thread 9 fitness -8.393636607089764 optimizer 2
+Thread 10 fitness -8.393636610137653 optimizer 2
+Thread 11 fitness -8.39363660248055 optimizer 2
+Generation 46 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.39363660503617 optimizer 2
+Thread 1 fitness -8.393636622366033 optimizer 2
+Thread 2 fitness -8.393636603543067 optimizer 2
+Thread 3 fitness -8.393636598851536 optimizer 2
+Thread 4 fitness -8.393636601209447 optimizer 2
+Thread 5 fitness -8.393636610908796 optimizer 2
+Thread 6 fitness -8.39363661103048 optimizer 2
+Thread 7 fitness -8.393636606515004 optimizer 2
+Thread 8 fitness -8.393636613172665 optimizer 2
+Thread 9 fitness -8.39363661080658 optimizer 2
+Thread 10 fitness -8.393636610137655 optimizer 2
+Thread 11 fitness -8.39363660612731 optimizer 2
+Generation 47 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.39363660503617 optimizer 2
+Thread 1 fitness -8.393636622795231 optimizer 2
+Thread 2 fitness -8.393636607047732 optimizer 2
+Thread 3 fitness -8.393636600589538 optimizer 2
+Thread 4 fitness -8.39363660548012 optimizer 2
+Thread 5 fitness -8.393636610908798 optimizer 2
+Thread 6 fitness -8.393636613420696 optimizer 2
+Thread 7 fitness -8.393636609567395 optimizer 2
+Thread 8 fitness -8.393636617767303 optimizer 2
+Thread 9 fitness -8.39363661465944 optimizer 2
+Thread 10 fitness -8.393636613910182 optimizer 2
+Thread 11 fitness -8.39363661155126 optimizer 2
+Generation 48 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636606712969 optimizer 2
+Thread 1 fitness -8.393636623083514 optimizer 2
+Thread 2 fitness -8.393636608118216 optimizer 2
+Thread 3 fitness -8.393636601372735 optimizer 2
+Thread 4 fitness -8.393636605631379 optimizer 2
+Thread 5 fitness -8.393636612325263 optimizer 2
+Thread 6 fitness -8.393636613516966 optimizer 2
+Thread 7 fitness -8.393636609618746 optimizer 2
+Thread 8 fitness -8.393636618106035 optimizer 2
+Thread 9 fitness -8.393636614734275 optimizer 2
+Thread 10 fitness -8.393636614281727 optimizer 2
+Thread 11 fitness -8.393636611577621 optimizer 2
+Generation 49 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636607336273 optimizer 2
+Thread 1 fitness -8.393636623492203 optimizer 2
+Thread 2 fitness -8.393636608118216 optimizer 2
+Thread 3 fitness -8.39363661068985 optimizer 2
+Thread 4 fitness -8.393636605715765 optimizer 2
+Thread 5 fitness -8.393636612381894 optimizer 2
+Thread 6 fitness -8.39363661399001 optimizer 2
+Thread 7 fitness -8.39363661158303 optimizer 2
+Thread 8 fitness -8.393636618106125 optimizer 2
+Thread 9 fitness -8.393636614757245 optimizer 2
+Thread 10 fitness -8.393636621064552 optimizer 2
+Thread 11 fitness -8.393636618163278 optimizer 2
+Generation 50 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636608146572 optimizer 2
+Thread 1 fitness -8.393636624476894 optimizer 2
+Thread 2 fitness -8.393636612193772 optimizer 2
+Thread 3 fitness -8.39363661222306 optimizer 2
+Thread 4 fitness -8.393636608633205 optimizer 2
+Thread 5 fitness -8.393636621144282 optimizer 2
+Thread 6 fitness -8.393636616453419 optimizer 2
+Thread 7 fitness -8.393636615139938 optimizer 2
+Thread 8 fitness -8.393636618697155 optimizer 2
+Thread 9 fitness -8.393636620973012 optimizer 2
+Thread 10 fitness -8.393636621064552 optimizer 2
+Thread 11 fitness -8.393636620124383 optimizer 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 reconfigured from optimizer type 2 with new optimizer type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 51 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636624577795 optimizer 2
+Thread 1 fitness -8.393636633575072 optimizer 2
+Thread 2 fitness -8.393636624509309 optimizer 2
+Thread 3 fitness -8.393636633431157 optimizer 2
+Thread 4 fitness -8.393636627191276 optimizer 2
+Thread 5 fitness -8.393636625898957 optimizer 2
+Thread 6 fitness -8.393636624489023 optimizer 2
+Thread 7 fitness -8.393636626269242 optimizer 2
+Thread 8 fitness -8.39363663147472 optimizer 2
+Thread 9 fitness -8.393636624774361 optimizer 2
+Thread 10 fitness -8.393636625666225 optimizer 2
+Thread 11 fitness -8.39363662447707 optimizer 2
+Generation 52 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636624578862 optimizer 2
+Thread 1 fitness -8.393636633879181 optimizer 2
+Thread 2 fitness -8.393636624509309 optimizer 2
+Thread 3 fitness -8.39363663468482 optimizer 2
+Thread 4 fitness -8.393636627195036 optimizer 2
+Thread 5 fitness -8.393636626382017 optimizer 2
+Thread 6 fitness -8.39363662448904 optimizer 2
+Thread 7 fitness -8.393636626284156 optimizer 2
+Thread 8 fitness -8.393636636362725 optimizer 2
+Thread 9 fitness -8.393636625723447 optimizer 2
+Thread 10 fitness -8.393636625666227 optimizer 2
+Thread 11 fitness -8.393636624499685 optimizer 2
+Generation 53 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636626870286 optimizer 2
+Thread 1 fitness -8.393636634351619 optimizer 2
+Thread 2 fitness -8.39363662451128 optimizer 2
+Thread 3 fitness -8.393636634691042 optimizer 2
+Thread 4 fitness -8.393636627536894 optimizer 2
+Thread 5 fitness -8.393636628842543 optimizer 2
+Thread 6 fitness -8.393636625700674 optimizer 2
+Thread 7 fitness -8.393636626423945 optimizer 2
+Thread 8 fitness -8.393636636364766 optimizer 2
+Thread 9 fitness -8.393636630004956 optimizer 2
+Thread 10 fitness -8.393636625804215 optimizer 2
+Thread 11 fitness -8.3936366261334 optimizer 2
+Generation 54 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636627742678 optimizer 2
+Thread 1 fitness -8.393636634355296 optimizer 2
+Thread 2 fitness -8.393636624511283 optimizer 2
+Thread 3 fitness -8.393636636073703 optimizer 2
+Thread 4 fitness -8.393636628083254 optimizer 2
+Thread 5 fitness -8.393636628976957 optimizer 2
+Thread 6 fitness -8.393636625700676 optimizer 2
+Thread 7 fitness -8.393636626458338 optimizer 2
+Thread 8 fitness -8.39363663653059 optimizer 2
+Thread 9 fitness -8.393636630144732 optimizer 2
+Thread 10 fitness -8.39363662646408 optimizer 2
+Thread 11 fitness -8.393636626971364 optimizer 2
+Generation 55 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636627973885 optimizer 2
+Thread 1 fitness -8.393636634763993 optimizer 2
+Thread 2 fitness -8.393636624597809 optimizer 2
+Thread 3 fitness -8.393636636128546 optimizer 2
+Thread 4 fitness -8.393636629264115 optimizer 2
+Thread 5 fitness -8.393636629669402 optimizer 2
+Thread 6 fitness -8.393636626300466 optimizer 2
+Thread 7 fitness -8.39363662659939 optimizer 2
+Thread 8 fitness -8.39363663725461 optimizer 2
+Thread 9 fitness -8.393636632795053 optimizer 2
+Thread 10 fitness -8.393636626701538 optimizer 2
+Thread 11 fitness -8.393636627275658 optimizer 2
+Generation 56 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636627973889 optimizer 2
+Thread 1 fitness -8.39363663476577 optimizer 2
+Thread 2 fitness -8.393636625080472 optimizer 2
+Thread 3 fitness -8.393636636765423 optimizer 2
+Thread 4 fitness -8.393636629363048 optimizer 2
+Thread 5 fitness -8.39363663069226 optimizer 2
+Thread 6 fitness -8.393636626310077 optimizer 2
+Thread 7 fitness -8.393636630007798 optimizer 2
+Thread 8 fitness -8.393636638167672 optimizer 2
+Thread 9 fitness -8.393636632795074 optimizer 2
+Thread 10 fitness -8.393636626921232 optimizer 2
+Thread 11 fitness -8.393636627275662 optimizer 2
+Generation 57 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636629634225 optimizer 2
+Thread 1 fitness -8.39363663476584 optimizer 2
+Thread 2 fitness -8.39363662515018 optimizer 2
+Thread 3 fitness -8.393636636880656 optimizer 2
+Thread 4 fitness -8.39363662936414 optimizer 2
+Thread 5 fitness -8.393636630867631 optimizer 2
+Thread 6 fitness -8.393636626325652 optimizer 2
+Thread 7 fitness -8.3936366300078 optimizer 2
+Thread 8 fitness -8.393636638167694 optimizer 2
+Thread 9 fitness -8.393636632795074 optimizer 2
+Thread 10 fitness -8.393636627470151 optimizer 2
+Thread 11 fitness -8.393636628056836 optimizer 2
+Generation 58 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636629659035 optimizer 2
+Thread 1 fitness -8.393636634765851 optimizer 2
+Thread 2 fitness -8.39363662528351 optimizer 2
+Thread 3 fitness -8.393636637041354 optimizer 2
+Thread 4 fitness -8.39363662961483 optimizer 2
+Thread 5 fitness -8.39363663137418 optimizer 2
+Thread 6 fitness -8.393636626909196 optimizer 2
+Thread 7 fitness -8.39363663187734 optimizer 2
+Thread 8 fitness -8.39363663909888 optimizer 2
+Thread 9 fitness -8.393636633658978 optimizer 2
+Thread 10 fitness -8.393636627490892 optimizer 2
+Thread 11 fitness -8.393636628064055 optimizer 2
+Generation 59 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636629820529 optimizer 2
+Thread 1 fitness -8.393636635035927 optimizer 2
+Thread 2 fitness -8.39363662565313 optimizer 2
+Thread 3 fitness -8.393636637041354 optimizer 2
+Thread 4 fitness -8.393636629636347 optimizer 2
+Thread 5 fitness -8.39363663149127 optimizer 2
+Thread 6 fitness -8.393636627086615 optimizer 2
+Thread 7 fitness -8.39363663187735 optimizer 2
+Thread 8 fitness -8.39363663909888 optimizer 2
+Thread 9 fitness -8.393636633660904 optimizer 2
+Thread 10 fitness -8.393636628043096 optimizer 2
+Thread 11 fitness -8.393636628072093 optimizer 2
+Generation 60 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636630787643 optimizer 2
+Thread 1 fitness -8.393636635035927 optimizer 2
+Thread 2 fitness -8.39363662875359 optimizer 2
+Thread 3 fitness -8.39363663806224 optimizer 2
+Thread 4 fitness -8.393636629808391 optimizer 2
+Thread 5 fitness -8.393636632266103 optimizer 2
+Thread 6 fitness -8.393636627086615 optimizer 2
+Thread 7 fitness -8.393636632552331 optimizer 2
+Thread 8 fitness -8.39363663909888 optimizer 2
+Thread 9 fitness -8.393636633661066 optimizer 2
+Thread 10 fitness -8.393636628043096 optimizer 2
+Thread 11 fitness -8.393636628337857 optimizer 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 reconfigured from optimizer type 2 with new optimizer type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 61 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636639939766 optimizer 2
+Thread 1 fitness -8.393636639125852 optimizer 2
+Thread 2 fitness -8.393636639282674 optimizer 2
+Thread 3 fitness -8.393636641015586 optimizer 2
+Thread 4 fitness -8.393636639169095 optimizer 2
+Thread 5 fitness -8.393636639276696 optimizer 2
+Thread 6 fitness -8.393636639582203 optimizer 2
+Thread 7 fitness -8.393636640428419 optimizer 2
+Thread 8 fitness -8.393636639099121 optimizer 2
+Thread 9 fitness -8.393636642097656 optimizer 2
+Thread 10 fitness -8.393636639113632 optimizer 2
+Thread 11 fitness -8.393636639203732 optimizer 2
+Generation 62 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636640268706 optimizer 2
+Thread 1 fitness -8.393636639267479 optimizer 2
+Thread 2 fitness -8.393636639282683 optimizer 2
+Thread 3 fitness -8.393636641717123 optimizer 2
+Thread 4 fitness -8.393636639297046 optimizer 2
+Thread 5 fitness -8.393636639281889 optimizer 2
+Thread 6 fitness -8.39363663958789 optimizer 2
+Thread 7 fitness -8.393636642401992 optimizer 2
+Thread 8 fitness -8.393636639209227 optimizer 2
+Thread 9 fitness -8.393636642337288 optimizer 2
+Thread 10 fitness -8.393636639204066 optimizer 2
+Thread 11 fitness -8.39363663954174 optimizer 2
+Generation 63 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636640299404 optimizer 2
+Thread 1 fitness -8.393636640797213 optimizer 2
+Thread 2 fitness -8.393636641028626 optimizer 2
+Thread 3 fitness -8.393636641973844 optimizer 2
+Thread 4 fitness -8.393636639297046 optimizer 2
+Thread 5 fitness -8.393636639281894 optimizer 2
+Thread 6 fitness -8.393636639609076 optimizer 2
+Thread 7 fitness -8.393636642492051 optimizer 2
+Thread 8 fitness -8.393636639857228 optimizer 2
+Thread 9 fitness -8.393636642337322 optimizer 2
+Thread 10 fitness -8.3936366393459 optimizer 2
+Thread 11 fitness -8.393636639541741 optimizer 2
+Generation 64 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636640351652 optimizer 2
+Thread 1 fitness -8.393636642464866 optimizer 2
+Thread 2 fitness -8.39363664106517 optimizer 2
+Thread 3 fitness -8.393636641975636 optimizer 2
+Thread 4 fitness -8.393636639366141 optimizer 2
+Thread 5 fitness -8.393636639566672 optimizer 2
+Thread 6 fitness -8.393636639609092 optimizer 2
+Thread 7 fitness -8.393636642493021 optimizer 2
+Thread 8 fitness -8.39363663994471 optimizer 2
+Thread 9 fitness -8.393636642389456 optimizer 2
+Thread 10 fitness -8.393636639345994 optimizer 2
+Thread 11 fitness -8.393636640355997 optimizer 2
+Generation 65 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636640351668 optimizer 2
+Thread 1 fitness -8.393636643002537 optimizer 2
+Thread 2 fitness -8.393636641099766 optimizer 2
+Thread 3 fitness -8.393636641975737 optimizer 2
+Thread 4 fitness -8.39363663938224 optimizer 2
+Thread 5 fitness -8.393636639709946 optimizer 2
+Thread 6 fitness -8.393636639625253 optimizer 2
+Thread 7 fitness -8.393636642530875 optimizer 2
+Thread 8 fitness -8.393636640253813 optimizer 2
+Thread 9 fitness -8.393636642389456 optimizer 2
+Thread 10 fitness -8.393636639859505 optimizer 2
+Thread 11 fitness -8.393636641587383 optimizer 2
+Generation 66 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.39363664035167 optimizer 2
+Thread 1 fitness -8.393636643002775 optimizer 2
+Thread 2 fitness -8.393636641354822 optimizer 2
+Thread 3 fitness -8.39363664200847 optimizer 2
+Thread 4 fitness -8.393636639382278 optimizer 2
+Thread 5 fitness -8.393636640537334 optimizer 2
+Thread 6 fitness -8.393636640271215 optimizer 2
+Thread 7 fitness -8.393636643065843 optimizer 2
+Thread 8 fitness -8.39363664030492 optimizer 2
+Thread 9 fitness -8.3936366423902 optimizer 2
+Thread 10 fitness -8.39363663991579 optimizer 2
+Thread 11 fitness -8.393636641648515 optimizer 2
+Generation 67 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636640356645 optimizer 2
+Thread 1 fitness -8.393636643002775 optimizer 2
+Thread 2 fitness -8.393636641369442 optimizer 2
+Thread 3 fitness -8.393636642614904 optimizer 2
+Thread 4 fitness -8.393636640297322 optimizer 2
+Thread 5 fitness -8.393636640670177 optimizer 2
+Thread 6 fitness -8.393636640597029 optimizer 2
+Thread 7 fitness -8.393636643065843 optimizer 2
+Thread 8 fitness -8.39363664048693 optimizer 2
+Thread 9 fitness -8.393636642712325 optimizer 2
+Thread 10 fitness -8.39363664084678 optimizer 2
+Thread 11 fitness -8.393636641649085 optimizer 2
+Generation 68 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636641016492 optimizer 2
+Thread 1 fitness -8.393636643002777 optimizer 2
+Thread 2 fitness -8.39363664342026 optimizer 2
+Thread 3 fitness -8.393636642621566 optimizer 2
+Thread 4 fitness -8.39363664044495 optimizer 2
+Thread 5 fitness -8.393636640682049 optimizer 2
+Thread 6 fitness -8.393636641461855 optimizer 2
+Thread 7 fitness -8.393636643836736 optimizer 2
+Thread 8 fitness -8.39363664066214 optimizer 2
+Thread 9 fitness -8.393636642880582 optimizer 2
+Thread 10 fitness -8.393636644019567 optimizer 2
+Thread 11 fitness -8.393636641859736 optimizer 2
+Generation 69 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636641074227 optimizer 2
+Thread 1 fitness -8.393636643294792 optimizer 2
+Thread 2 fitness -8.393636643429545 optimizer 2
+Thread 3 fitness -8.393636642621566 optimizer 2
+Thread 4 fitness -8.393636641229904 optimizer 2
+Thread 5 fitness -8.393636641835176 optimizer 2
+Thread 6 fitness -8.393636642039606 optimizer 2
+Thread 7 fitness -8.393636643909016 optimizer 2
+Thread 8 fitness -8.393636640692389 optimizer 2
+Thread 9 fitness -8.393636642880583 optimizer 2
+Thread 10 fitness -8.393636644019569 optimizer 2
+Thread 11 fitness -8.393636641873657 optimizer 2
+Generation 70 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636641218693 optimizer 2
+Thread 1 fitness -8.393636643294798 optimizer 2
+Thread 2 fitness -8.393636643431952 optimizer 2
+Thread 3 fitness -8.393636642621566 optimizer 2
+Thread 4 fitness -8.393636641229916 optimizer 2
+Thread 5 fitness -8.393636642143063 optimizer 2
+Thread 6 fitness -8.393636642039608 optimizer 2
+Thread 7 fitness -8.393636643909018 optimizer 2
+Thread 8 fitness -8.39363664070568 optimizer 2
+Thread 9 fitness -8.393636642927172 optimizer 2
+Thread 10 fitness -8.393636644019569 optimizer 2
+Thread 11 fitness -8.39363664187666 optimizer 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 reconfigured from optimizer type 2 with new optimizer type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 71 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636644637992 optimizer 2
+Thread 1 fitness -8.393636643938521 optimizer 2
+Thread 2 fitness -8.39363664389034 optimizer 2
+Thread 3 fitness -8.39363664389182 optimizer 2
+Thread 4 fitness -8.393636643983568 optimizer 2
+Thread 5 fitness -8.393636643908481 optimizer 2
+Thread 6 fitness -8.393636644961651 optimizer 2
+Thread 7 fitness -8.39363664472985 optimizer 2
+Thread 8 fitness -8.393636646649163 optimizer 2
+Thread 9 fitness -8.393636643939901 optimizer 2
+Thread 10 fitness -8.393636644258876 optimizer 2
+Thread 11 fitness -8.393636643910753 optimizer 2
+Generation 72 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636644658605 optimizer 2
+Thread 1 fitness -8.39363664409011 optimizer 2
+Thread 2 fitness -8.39363664389034 optimizer 2
+Thread 3 fitness -8.393636644048254 optimizer 2
+Thread 4 fitness -8.393636644317011 optimizer 2
+Thread 5 fitness -8.393636645977619 optimizer 2
+Thread 6 fitness -8.393636645016041 optimizer 2
+Thread 7 fitness -8.393636644731112 optimizer 2
+Thread 8 fitness -8.393636646649169 optimizer 2
+Thread 9 fitness -8.393636643939905 optimizer 2
+Thread 10 fitness -8.393636644258878 optimizer 2
+Thread 11 fitness -8.393636643917619 optimizer 2
+Generation 73 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636645211096 optimizer 2
+Thread 1 fitness -8.393636645162877 optimizer 2
+Thread 2 fitness -8.393636643890343 optimizer 2
+Thread 3 fitness -8.39363664408377 optimizer 2
+Thread 4 fitness -8.393636645559306 optimizer 2
+Thread 5 fitness -8.39363664627088 optimizer 2
+Thread 6 fitness -8.393636645094574 optimizer 2
+Thread 7 fitness -8.393636644736521 optimizer 2
+Thread 8 fitness -8.393636646649169 optimizer 2
+Thread 9 fitness -8.393636644308955 optimizer 2
+Thread 10 fitness -8.393636644285307 optimizer 2
+Thread 11 fitness -8.393636644110925 optimizer 2
+Generation 74 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.3936366452113 optimizer 2
+Thread 1 fitness -8.393636645162877 optimizer 2
+Thread 2 fitness -8.393636643890346 optimizer 2
+Thread 3 fitness -8.393636644650263 optimizer 2
+Thread 4 fitness -8.393636645559322 optimizer 2
+Thread 5 fitness -8.393636646270899 optimizer 2
+Thread 6 fitness -8.39363664509461 optimizer 2
+Thread 7 fitness -8.39363664473847 optimizer 2
+Thread 8 fitness -8.393636646880108 optimizer 2
+Thread 9 fitness -8.393636644374848 optimizer 2
+Thread 10 fitness -8.393636644285307 optimizer 2
+Thread 11 fitness -8.393636644286492 optimizer 2
+Generation 75 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636645259617 optimizer 2
+Thread 1 fitness -8.3936366457173 optimizer 2
+Thread 2 fitness -8.393636643890346 optimizer 2
+Thread 3 fitness -8.393636644823022 optimizer 2
+Thread 4 fitness -8.393636645567595 optimizer 2
+Thread 5 fitness -8.3936366467459 optimizer 2
+Thread 6 fitness -8.393636645098663 optimizer 2
+Thread 7 fitness -8.393636644743188 optimizer 2
+Thread 8 fitness -8.393636646894485 optimizer 2
+Thread 9 fitness -8.393636644585603 optimizer 2
+Thread 10 fitness -8.393636644289806 optimizer 2
+Thread 11 fitness -8.393636644286492 optimizer 2
+Generation 76 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.39363664529798 optimizer 2
+Thread 1 fitness -8.393636645899692 optimizer 2
+Thread 2 fitness -8.393636645617885 optimizer 2
+Thread 3 fitness -8.393636645172764 optimizer 2
+Thread 4 fitness -8.393636645568204 optimizer 2
+Thread 5 fitness -8.393636646745904 optimizer 2
+Thread 6 fitness -8.393636645117029 optimizer 2
+Thread 7 fitness -8.393636644787826 optimizer 2
+Thread 8 fitness -8.393636646912663 optimizer 2
+Thread 9 fitness -8.393636644770002 optimizer 2
+Thread 10 fitness -8.393636644302125 optimizer 2
+Thread 11 fitness -8.393636644516786 optimizer 2
+Generation 77 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636645297981 optimizer 2
+Thread 1 fitness -8.393636645906495 optimizer 2
+Thread 2 fitness -8.393636645617885 optimizer 2
+Thread 3 fitness -8.393636645266662 optimizer 2
+Thread 4 fitness -8.393636645579969 optimizer 2
+Thread 5 fitness -8.393636646758294 optimizer 2
+Thread 6 fitness -8.39363664511705 optimizer 2
+Thread 7 fitness -8.393636644825396 optimizer 2
+Thread 8 fitness -8.393636647101475 optimizer 2
+Thread 9 fitness -8.393636644770785 optimizer 2
+Thread 10 fitness -8.393636644305378 optimizer 2
+Thread 11 fitness -8.393636644516787 optimizer 2
+Generation 78 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636645297981 optimizer 2
+Thread 1 fitness -8.393636646107227 optimizer 2
+Thread 2 fitness -8.393636645618091 optimizer 2
+Thread 3 fitness -8.393636645266668 optimizer 2
+Thread 4 fitness -8.393636645979534 optimizer 2
+Thread 5 fitness -8.393636646759118 optimizer 2
+Thread 6 fitness -8.39363664534768 optimizer 2
+Thread 7 fitness -8.393636644825397 optimizer 2
+Thread 8 fitness -8.393636647140971 optimizer 2
+Thread 9 fitness -8.393636644943784 optimizer 2
+Thread 10 fitness -8.393636644309561 optimizer 2
+Thread 11 fitness -8.393636644602049 optimizer 2
+Generation 79 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636645304623 optimizer 2
+Thread 1 fitness -8.393636646123872 optimizer 2
+Thread 2 fitness -8.39363664573149 optimizer 2
+Thread 3 fitness -8.393636645278146 optimizer 2
+Thread 4 fitness -8.39363664598002 optimizer 2
+Thread 5 fitness -8.393636646769737 optimizer 2
+Thread 6 fitness -8.393636645347682 optimizer 2
+Thread 7 fitness -8.393636644827385 optimizer 2
+Thread 8 fitness -8.393636647140971 optimizer 2
+Thread 9 fitness -8.393636644944255 optimizer 2
+Thread 10 fitness -8.393636648045423 optimizer 2
+Thread 11 fitness -8.393636644603376 optimizer 2
+Generation 80 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636645353997 optimizer 2
+Thread 1 fitness -8.393636646392306 optimizer 2
+Thread 2 fitness -8.39363664573305 optimizer 2
+Thread 3 fitness -8.393636645278146 optimizer 2
+Thread 4 fitness -8.393636646047458 optimizer 2
+Thread 5 fitness -8.393636646958694 optimizer 2
+Thread 6 fitness -8.393636645705083 optimizer 2
+Thread 7 fitness -8.393636644827385 optimizer 2
+Thread 8 fitness -8.393636647140973 optimizer 2
+Thread 9 fitness -8.393636644970998 optimizer 2
+Thread 10 fitness -8.393636648046728 optimizer 2
+Thread 11 fitness -8.393636645701827 optimizer 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 reconfigured from optimizer type 2 with new optimizer type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 81 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648048362 optimizer 2
+Thread 1 fitness -8.393636648999486 optimizer 2
+Thread 2 fitness -8.393636648648458 optimizer 2
+Thread 3 fitness -8.393636648107927 optimizer 2
+Thread 4 fitness -8.393636648802111 optimizer 2
+Thread 5 fitness -8.393636648055555 optimizer 2
+Thread 6 fitness -8.393636648432635 optimizer 2
+Thread 7 fitness -8.393636648130315 optimizer 2
+Thread 8 fitness -8.393636648944195 optimizer 2
+Thread 9 fitness -8.39363664804651 optimizer 2
+Thread 10 fitness -8.393636648046728 optimizer 2
+Thread 11 fitness -8.393636648046717 optimizer 2
+Generation 82 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648065074 optimizer 2
+Thread 1 fitness -8.393636649093226 optimizer 2
+Thread 2 fitness -8.393636648775235 optimizer 2
+Thread 3 fitness -8.393636648734224 optimizer 2
+Thread 4 fitness -8.393636648811704 optimizer 2
+Thread 5 fitness -8.393636648223294 optimizer 2
+Thread 6 fitness -8.393636648435628 optimizer 2
+Thread 7 fitness -8.393636648136008 optimizer 2
+Thread 8 fitness -8.393636648961813 optimizer 2
+Thread 9 fitness -8.39363664811653 optimizer 2
+Thread 10 fitness -8.393636648053441 optimizer 2
+Thread 11 fitness -8.393636648295493 optimizer 2
+Generation 83 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648073304 optimizer 2
+Thread 1 fitness -8.393636649213793 optimizer 2
+Thread 2 fitness -8.39363664877809 optimizer 2
+Thread 3 fitness -8.393636648745048 optimizer 2
+Thread 4 fitness -8.3936366488169 optimizer 2
+Thread 5 fitness -8.39363664863664 optimizer 2
+Thread 6 fitness -8.393636648435633 optimizer 2
+Thread 7 fitness -8.393636648190656 optimizer 2
+Thread 8 fitness -8.393636649057466 optimizer 2
+Thread 9 fitness -8.393636648345293 optimizer 2
+Thread 10 fitness -8.39363664887799 optimizer 2
+Thread 11 fitness -8.393636648303074 optimizer 2
+Generation 84 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648124367 optimizer 2
+Thread 1 fitness -8.393636649222085 optimizer 2
+Thread 2 fitness -8.393636648791501 optimizer 2
+Thread 3 fitness -8.393636648768823 optimizer 2
+Thread 4 fitness -8.393636649472915 optimizer 2
+Thread 5 fitness -8.393636648636663 optimizer 2
+Thread 6 fitness -8.39363664871874 optimizer 2
+Thread 7 fitness -8.393636648190656 optimizer 2
+Thread 8 fitness -8.393636649271805 optimizer 2
+Thread 9 fitness -8.393636648428963 optimizer 2
+Thread 10 fitness -8.393636649200813 optimizer 2
+Thread 11 fitness -8.393636648308817 optimizer 2
+Generation 85 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648400072 optimizer 2
+Thread 1 fitness -8.393636649222085 optimizer 2
+Thread 2 fitness -8.393636648996393 optimizer 2
+Thread 3 fitness -8.393636648815054 optimizer 2
+Thread 4 fitness -8.393636649474177 optimizer 2
+Thread 5 fitness -8.393636648638463 optimizer 2
+Thread 6 fitness -8.393636648718758 optimizer 2
+Thread 7 fitness -8.393636648245177 optimizer 2
+Thread 8 fitness -8.393636649274836 optimizer 2
+Thread 9 fitness -8.393636648946481 optimizer 2
+Thread 10 fitness -8.393636649200815 optimizer 2
+Thread 11 fitness -8.393636648308817 optimizer 2
+Generation 86 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648466762 optimizer 2
+Thread 1 fitness -8.393636649222122 optimizer 2
+Thread 2 fitness -8.393636649016914 optimizer 2
+Thread 3 fitness -8.393636648815335 optimizer 2
+Thread 4 fitness -8.393636649529123 optimizer 2
+Thread 5 fitness -8.393636648700426 optimizer 2
+Thread 6 fitness -8.393636648741072 optimizer 2
+Thread 7 fitness -8.393636648293027 optimizer 2
+Thread 8 fitness -8.393636649278324 optimizer 2
+Thread 9 fitness -8.393636648946483 optimizer 2
+Thread 10 fitness -8.393636649274262 optimizer 2
+Thread 11 fitness -8.393636648327544 optimizer 2
+Generation 87 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648466765 optimizer 2
+Thread 1 fitness -8.393636649222122 optimizer 2
+Thread 2 fitness -8.393636649072116 optimizer 2
+Thread 3 fitness -8.393636648815338 optimizer 2
+Thread 4 fitness -8.393636649529267 optimizer 2
+Thread 5 fitness -8.393636648700426 optimizer 2
+Thread 6 fitness -8.393636648741778 optimizer 2
+Thread 7 fitness -8.393636648302037 optimizer 2
+Thread 8 fitness -8.393636649278324 optimizer 2
+Thread 9 fitness -8.39363664905716 optimizer 2
+Thread 10 fitness -8.39363664935881 optimizer 2
+Thread 11 fitness -8.393636648328716 optimizer 2
+Generation 88 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.39363664847842 optimizer 2
+Thread 1 fitness -8.393636649232771 optimizer 2
+Thread 2 fitness -8.393636649072121 optimizer 2
+Thread 3 fitness -8.39363664881534 optimizer 2
+Thread 4 fitness -8.393636649633535 optimizer 2
+Thread 5 fitness -8.393636648717951 optimizer 2
+Thread 6 fitness -8.393636648747979 optimizer 2
+Thread 7 fitness -8.393636648302037 optimizer 2
+Thread 8 fitness -8.393636649288483 optimizer 2
+Thread 9 fitness -8.393636649728005 optimizer 2
+Thread 10 fitness -8.393636649358859 optimizer 2
+Thread 11 fitness -8.39363664865007 optimizer 2
+Generation 89 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648478424 optimizer 2
+Thread 1 fitness -8.393636649232825 optimizer 2
+Thread 2 fitness -8.393636649189135 optimizer 2
+Thread 3 fitness -8.393636648961024 optimizer 2
+Thread 4 fitness -8.393636649726991 optimizer 2
+Thread 5 fitness -8.393636648717951 optimizer 2
+Thread 6 fitness -8.393636648773482 optimizer 2
+Thread 7 fitness -8.393636648335445 optimizer 2
+Thread 8 fitness -8.393636649288483 optimizer 2
+Thread 9 fitness -8.39363664972801 optimizer 2
+Thread 10 fitness -8.430707547302692 optimizer 2
+Thread 11 fitness -8.39363664865007 optimizer 2
+Generation 90 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.393636648493722 optimizer 2
+Thread 1 fitness -8.39363664933756 optimizer 2
+Thread 2 fitness -8.393636649260992 optimizer 2
+Thread 3 fitness -8.393636648961033 optimizer 2
+Thread 4 fitness -8.393636649775063 optimizer 2
+Thread 5 fitness -8.393636648717957 optimizer 2
+Thread 6 fitness -8.393636649059838 optimizer 2
+Thread 7 fitness -8.393636648833793 optimizer 2
+Thread 8 fitness -8.39363664930766 optimizer 2
+Thread 9 fitness -8.39363664973339 optimizer 2
+Thread 10 fitness -8.433106131794418 optimizer 2
+Thread 11 fitness -8.39363664865055 optimizer 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 reconfigured from optimizer type 2 with new optimizer type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 reconfigured from optimizer type 2 with new optimizer type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool
+Generation 91 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.43340201899397 optimizer 2
+Thread 1 fitness -8.433304247369588 optimizer 2
+Thread 2 fitness -8.433341564695311 optimizer 2
+Thread 3 fitness -8.433404556393016 optimizer 2
+Thread 4 fitness -8.433371961122223 optimizer 2
+Thread 5 fitness -8.433408210915616 optimizer 2
+Thread 6 fitness -8.433435031009495 optimizer 2
+Thread 7 fitness -8.433281200627867 optimizer 2
+Thread 8 fitness -8.43322217418111 optimizer 2
+Thread 9 fitness -8.433435478993246 optimizer 2
+Thread 10 fitness -8.433366428525249 optimizer 2
+Thread 11 fitness -8.433247899963595 optimizer 2
+Generation 92 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.433413590518969 optimizer 2
+Thread 1 fitness -8.433369388123577 optimizer 2
+Thread 2 fitness -8.433415826099239 optimizer 2
+Thread 3 fitness -8.43343876174548 optimizer 2
+Thread 4 fitness -8.433390231766612 optimizer 2
+Thread 5 fitness -8.433437721605452 optimizer 2
+Thread 6 fitness -8.433460044744319 optimizer 2
+Thread 7 fitness -8.433426597667141 optimizer 2
+Thread 8 fitness -8.433392456518687 optimizer 2
+Thread 9 fitness -8.433452733310888 optimizer 2
+Thread 10 fitness -8.433396946873675 optimizer 2
+Thread 11 fitness -8.433353922931326 optimizer 2
+Generation 93 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.433451837506238 optimizer 2
+Thread 1 fitness -8.433412117048409 optimizer 2
+Thread 2 fitness -8.43342841925944 optimizer 2
+Thread 3 fitness -8.433468252741854 optimizer 2
+Thread 4 fitness -8.433414050929944 optimizer 2
+Thread 5 fitness -8.433446379417834 optimizer 2
+Thread 6 fitness -8.433462183732821 optimizer 2
+Thread 7 fitness -8.433441458371663 optimizer 2
+Thread 8 fitness -8.433461140142526 optimizer 2
+Thread 9 fitness -8.433459905885465 optimizer 2
+Thread 10 fitness -8.43341803936962 optimizer 2
+Thread 11 fitness -8.433412362362173 optimizer 2
+Generation 94 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.433457718056667 optimizer 2
+Thread 1 fitness -8.433429592996742 optimizer 2
+Thread 2 fitness -8.433432969355653 optimizer 2
+Thread 3 fitness -8.433469402546365 optimizer 2
+Thread 4 fitness -8.433447440099995 optimizer 2
+Thread 5 fitness -8.433453701111043 optimizer 2
+Thread 6 fitness -8.433464799585506 optimizer 2
+Thread 7 fitness -8.433456637999246 optimizer 2
+Thread 8 fitness -8.433468620591794 optimizer 2
+Thread 9 fitness -8.433461303380886 optimizer 2
+Thread 10 fitness -8.433436934706975 optimizer 2
+Thread 11 fitness -8.433427423342875 optimizer 2
+Generation 95 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.43346725509668 optimizer 2
+Thread 1 fitness -8.433446968826868 optimizer 2
+Thread 2 fitness -8.43345105387815 optimizer 2
+Thread 3 fitness -8.433473331388498 optimizer 2
+Thread 4 fitness -8.433461311641512 optimizer 2
+Thread 5 fitness -8.433457793618054 optimizer 2
+Thread 6 fitness -8.433465412642496 optimizer 2
+Thread 7 fitness -8.433459791797413 optimizer 2
+Thread 8 fitness -8.433471992946865 optimizer 2
+Thread 9 fitness -8.433466188814212 optimizer 2
+Thread 10 fitness -8.433456160396451 optimizer 2
+Thread 11 fitness -8.433442755108146 optimizer 2
+Generation 96 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.433470598390148 optimizer 2
+Thread 1 fitness -8.433464359771968 optimizer 2
+Thread 2 fitness -8.433458256437127 optimizer 2
+Thread 3 fitness -8.43347385376734 optimizer 2
+Thread 4 fitness -8.433472601943933 optimizer 2
+Thread 5 fitness -8.433460066846852 optimizer 2
+Thread 6 fitness -8.43346549847713 optimizer 2
+Thread 7 fitness -8.433464001844548 optimizer 2
+Thread 8 fitness -8.433474445015902 optimizer 2
+Thread 9 fitness -8.433470078908961 optimizer 2
+Thread 10 fitness -8.433457670985396 optimizer 2
+Thread 11 fitness -8.433460944445757 optimizer 2
+Generation 97 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.433471070470054 optimizer 2
+Thread 1 fitness -8.433466623617424 optimizer 2
+Thread 2 fitness -8.43346064453124 optimizer 2
+Thread 3 fitness -8.433474276905775 optimizer 2
+Thread 4 fitness -8.43347467845265 optimizer 2
+Thread 5 fitness -8.433461488078564 optimizer 2
+Thread 6 fitness -8.433470123660353 optimizer 2
+Thread 7 fitness -8.433464259880134 optimizer 2
+Thread 8 fitness -8.433474793516528 optimizer 2
+Thread 9 fitness -8.43347304262958 optimizer 2
+Thread 10 fitness -8.433458712257243 optimizer 2
+Thread 11 fitness -8.433464518408734 optimizer 2
+Generation 98 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.433471786762711 optimizer 2
+Thread 1 fitness -8.433471867845302 optimizer 2
+Thread 2 fitness -8.433463356225527 optimizer 2
+Thread 3 fitness -8.433474746347873 optimizer 2
+Thread 4 fitness -8.433476594663896 optimizer 2
+Thread 5 fitness -8.433462589351686 optimizer 2
+Thread 6 fitness -8.433470944192175 optimizer 2
+Thread 7 fitness -8.43346625916393 optimizer 2
+Thread 8 fitness -8.433476019839972 optimizer 2
+Thread 9 fitness -8.433478916610738 optimizer 2
+Thread 10 fitness -8.433462639985864 optimizer 2
+Thread 11 fitness -8.433469190983098 optimizer 2
+Generation 99 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.433472749348718 optimizer 2
+Thread 1 fitness -8.433473137968145 optimizer 2
+Thread 2 fitness -8.43346342811002 optimizer 2
+Thread 3 fitness -8.433474958982401 optimizer 2
+Thread 4 fitness -8.433482195912672 optimizer 2
+Thread 5 fitness -8.43346581342828 optimizer 2
+Thread 6 fitness -8.433473117108234 optimizer 2
+Thread 7 fitness -8.433472118414182 optimizer 2
+Thread 8 fitness -8.433476356095484 optimizer 2
+Thread 9 fitness -8.433479313365337 optimizer 2
+Thread 10 fitness -8.433467708867726 optimizer 2
+Thread 11 fitness -8.433469900823825 optimizer 2
+Generation 100 of 100 with migration rate 10 and reconfiguration rate 10
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Running WOA with 30 agents, max iterations: 2100
+Thread 0 fitness -8.433473055542933 optimizer 2
+Thread 1 fitness -8.433476571910486 optimizer 2
+Thread 2 fitness -8.433463513899333 optimizer 2
+Thread 3 fitness -8.43347637343181 optimizer 2
+Thread 4 fitness -8.433482375649941 optimizer 2
+Thread 5 fitness -8.433465978065202 optimizer 2
+Thread 6 fitness -8.43347422336442 optimizer 2
+Thread 7 fitness -8.433472991318135 optimizer 2
+Thread 8 fitness -8.4334767735492 optimizer 2
+Thread 9 fitness -8.433479534306995 optimizer 2
+Thread 10 fitness -8.433471248906642 optimizer 2
+Thread 11 fitness -8.433470267825346 optimizer 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 0 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 1 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 2 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 3 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 4 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 5 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 6 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 7 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 8 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 9 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 10 not reconfigured: type 2
+Initialized WOA with 30 agents, max iterations: 2100, lower bound: 0, upper bound: 3.141592653589793 on a 10-dimensional problem
+Island 11 not reconfigured: type 2
+Extracting individuals from island 0
+Puting individuals from 0 into 1 pool
+Puting individuals from 0 into 2 pool
+Puting individuals from 0 into 3 pool
+Puting individuals from 0 into 4 pool
+Puting individuals from 0 into 5 pool
+Puting individuals from 0 into 6 pool
+Puting individuals from 0 into 7 pool
+Puting individuals from 0 into 8 pool
+Puting individuals from 0 into 9 pool
+Puting individuals from 0 into 10 pool
+Puting individuals from 0 into 11 pool
+Extracting individuals from island 1
+Puting individuals from 1 into 0 pool
+Puting individuals from 1 into 2 pool
+Puting individuals from 1 into 3 pool
+Puting individuals from 1 into 4 pool
+Puting individuals from 1 into 5 pool
+Puting individuals from 1 into 6 pool
+Puting individuals from 1 into 7 pool
+Puting individuals from 1 into 8 pool
+Puting individuals from 1 into 9 pool
+Puting individuals from 1 into 10 pool
+Puting individuals from 1 into 11 pool
+Extracting individuals from island 2
+Puting individuals from 2 into 0 pool
+Puting individuals from 2 into 1 pool
+Puting individuals from 2 into 3 pool
+Puting individuals from 2 into 4 pool
+Puting individuals from 2 into 5 pool
+Puting individuals from 2 into 6 pool
+Puting individuals from 2 into 7 pool
+Puting individuals from 2 into 8 pool
+Puting individuals from 2 into 9 pool
+Puting individuals from 2 into 10 pool
+Puting individuals from 2 into 11 pool
+Extracting individuals from island 3
+Puting individuals from 3 into 0 pool
+Puting individuals from 3 into 1 pool
+Puting individuals from 3 into 2 pool
+Puting individuals from 3 into 4 pool
+Puting individuals from 3 into 5 pool
+Puting individuals from 3 into 6 pool
+Puting individuals from 3 into 7 pool
+Puting individuals from 3 into 8 pool
+Puting individuals from 3 into 9 pool
+Puting individuals from 3 into 10 pool
+Puting individuals from 3 into 11 pool
+Extracting individuals from island 4
+Puting individuals from 4 into 0 pool
+Puting individuals from 4 into 1 pool
+Puting individuals from 4 into 2 pool
+Puting individuals from 4 into 3 pool
+Puting individuals from 4 into 5 pool
+Puting individuals from 4 into 6 pool
+Puting individuals from 4 into 7 pool
+Puting individuals from 4 into 8 pool
+Puting individuals from 4 into 9 pool
+Puting individuals from 4 into 10 pool
+Puting individuals from 4 into 11 pool
+Extracting individuals from island 5
+Puting individuals from 5 into 0 pool
+Puting individuals from 5 into 1 pool
+Puting individuals from 5 into 2 pool
+Puting individuals from 5 into 3 pool
+Puting individuals from 5 into 4 pool
+Puting individuals from 5 into 6 pool
+Puting individuals from 5 into 7 pool
+Puting individuals from 5 into 8 pool
+Puting individuals from 5 into 9 pool
+Puting individuals from 5 into 10 pool
+Puting individuals from 5 into 11 pool
+Extracting individuals from island 6
+Puting individuals from 6 into 0 pool
+Puting individuals from 6 into 1 pool
+Puting individuals from 6 into 2 pool
+Puting individuals from 6 into 3 pool
+Puting individuals from 6 into 4 pool
+Puting individuals from 6 into 5 pool
+Puting individuals from 6 into 7 pool
+Puting individuals from 6 into 8 pool
+Puting individuals from 6 into 9 pool
+Puting individuals from 6 into 10 pool
+Puting individuals from 6 into 11 pool
+Extracting individuals from island 7
+Puting individuals from 7 into 0 pool
+Puting individuals from 7 into 1 pool
+Puting individuals from 7 into 2 pool
+Puting individuals from 7 into 3 pool
+Puting individuals from 7 into 4 pool
+Puting individuals from 7 into 5 pool
+Puting individuals from 7 into 6 pool
+Puting individuals from 7 into 8 pool
+Puting individuals from 7 into 9 pool
+Puting individuals from 7 into 10 pool
+Puting individuals from 7 into 11 pool
+Extracting individuals from island 8
+Puting individuals from 8 into 0 pool
+Puting individuals from 8 into 1 pool
+Puting individuals from 8 into 2 pool
+Puting individuals from 8 into 3 pool
+Puting individuals from 8 into 4 pool
+Puting individuals from 8 into 5 pool
+Puting individuals from 8 into 6 pool
+Puting individuals from 8 into 7 pool
+Puting individuals from 8 into 9 pool
+Puting individuals from 8 into 10 pool
+Puting individuals from 8 into 11 pool
+Extracting individuals from island 9
+Puting individuals from 9 into 0 pool
+Puting individuals from 9 into 1 pool
+Puting individuals from 9 into 2 pool
+Puting individuals from 9 into 3 pool
+Puting individuals from 9 into 4 pool
+Puting individuals from 9 into 5 pool
+Puting individuals from 9 into 6 pool
+Puting individuals from 9 into 7 pool
+Puting individuals from 9 into 8 pool
+Puting individuals from 9 into 10 pool
+Puting individuals from 9 into 11 pool
+Extracting individuals from island 10
+Puting individuals from 10 into 0 pool
+Puting individuals from 10 into 1 pool
+Puting individuals from 10 into 2 pool
+Puting individuals from 10 into 3 pool
+Puting individuals from 10 into 4 pool
+Puting individuals from 10 into 5 pool
+Puting individuals from 10 into 6 pool
+Puting individuals from 10 into 7 pool
+Puting individuals from 10 into 8 pool
+Puting individuals from 10 into 9 pool
+Puting individuals from 10 into 11 pool
+Extracting individuals from island 11
+Puting individuals from 11 into 0 pool
+Puting individuals from 11 into 1 pool
+Puting individuals from 11 into 2 pool
+Puting individuals from 11 into 3 pool
+Puting individuals from 11 into 4 pool
+Puting individuals from 11 into 5 pool
+Puting individuals from 11 into 6 pool
+Puting individuals from 11 into 7 pool
+Puting individuals from 11 into 8 pool
+Puting individuals from 11 into 9 pool
+Puting individuals from 11 into 10 pool

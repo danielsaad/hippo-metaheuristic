@@ -10,7 +10,8 @@ enum {
     HO = 1,
     WOA,
     GWO,
-    OPTIMIZER_FACTORY_SIZE = GWO
+    SHADE,
+    OPTIMIZER_FACTORY_SIZE = SHADE
 };
 
 class OptimizerFactory {

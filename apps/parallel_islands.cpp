@@ -22,10 +22,15 @@ main(int argc, char **argv) {
         "  --selection: bwr (best, worst, and random migrants)\n"
         "  --replacement: worst (replace the receiving island's worst candidates)\n"
         "  --reconfiguration: stagnated or none\n"
-        "  --reconfiguration-choice: best\n\n"
+        "  --stg-gen, --stg-threshold: stagnated policy window (>= 2 generations) and minimum\n"
+        "    best-fitness improvement over that window (>= 0)\n"
+        "  --reconfiguration-choice: best (island with the best fitness), worst (island with the worst\n"
+        "    fitness), diversity (island whose population has the highest mean distance to its\n"
+        "    centroid), or random (one of best, worst, or diversity, drawn at each reconfiguration)\n\n"
         "Optimizer counts, population sizes, and iteration limits are set independently with\n"
-        "--gwo / --gwo-agents / --gwo-iterations, --ho / --ho-agents / --ho-iterations, and\n"
-        "--woa / --woa-agents / --woa-iterations. At least one island is required.\n"
+        "--gwo / --gwo-agents / --gwo-iterations, --ho / --ho-agents / --ho-iterations,\n"
+        "--woa / --woa-agents / --woa-iterations, and --shade / --shade-agents / --shade-iterations.\n"
+        "At least one island is required, and SHADE islands need at least 4 agents.\n"
         "--generations controls island-runner steps; each optimizer iteration option controls its\n"
         "optimizer's internal maximum iterations. All counts and iteration limits must be positive.\n\n"
         "Benchmark function IDs:\n"
@@ -90,6 +95,10 @@ main(int argc, char **argv) {
         .help("number of agents in each WOA island")
         .default_value(size_t{30})
         .scan<'i', size_t>();
+    parser.add_argument("--shade-agents")
+        .help("number of agents in each SHADE island (at least 4)")
+        .default_value(size_t{30})
+        .scan<'i', size_t>();
     parser.add_argument("--generations", "-g")
         .help("number of generations")
         .default_value(size_t{100})
@@ -114,6 +123,10 @@ main(int argc, char **argv) {
         .help("number of WOA optimizers to create")
         .default_value(size_t{0})
         .scan<'i', size_t>();
+    parser.add_argument("--shade")
+        .help("number of SHADE optimizers to create")
+        .default_value(size_t{0})
+        .scan<'i', size_t>();
     parser.add_argument("--gwo-iterations")
         .help("maximum iterations for each GWO optimizer")
         .default_value(size_t{60})
@@ -124,6 +137,10 @@ main(int argc, char **argv) {
         .scan<'i', size_t>();
     parser.add_argument("--woa-iterations")
         .help("maximum iterations for each WOA optimizer")
+        .default_value(size_t{60})
+        .scan<'i', size_t>();
+    parser.add_argument("--shade-iterations")
+        .help("maximum iterations (DE generations) for each SHADE optimizer")
         .default_value(size_t{60})
         .scan<'i', size_t>();
     parser.add_argument("--topology")
@@ -138,8 +155,16 @@ main(int argc, char **argv) {
     parser.add_argument("--reconfiguration")
         .help("reconfiguration policy: none or stagnated")
         .default_value(std::string("stagnated"));
+    parser.add_argument("--stg-gen")
+        .help("stagnation window in generations for the stagnated reconfiguration policy")
+        .default_value(ReconfigurationReconfigureStagnated::DEFAULT_N_LAST_GENERATIONS)
+        .scan<'i', size_t>();
+    parser.add_argument("--stg-threshold")
+        .help("minimum best-fitness improvement over the stagnation window")
+        .default_value(ReconfigurationReconfigureStagnated::DEFAULT_THRESHOLD)
+        .scan<'g', double>();
     parser.add_argument("--reconfiguration-choice")
-        .help("optimizer choice policy for reconfiguration: best")
+        .help("optimizer choice policy for reconfiguration: best, worst, diversity, or random")
         .default_value(std::string("best"));
 
     try {
@@ -153,36 +178,48 @@ main(int argc, char **argv) {
     const size_t gwo_agents = parser.get<size_t>("--gwo-agents");
     const size_t ho_agents = parser.get<size_t>("--ho-agents");
     const size_t woa_agents = parser.get<size_t>("--woa-agents");
+    const size_t shade_agents = parser.get<size_t>("--shade-agents");
     const size_t n_generations = parser.get<size_t>("--generations");
     const size_t migration_rate = parser.get<size_t>("--migration-rate");
     const size_t reconfiguration_rate = parser.get<size_t>("--reconfiguration-rate");
     const size_t n_gwo = parser.get<size_t>("--gwo");
     const size_t n_ho = parser.get<size_t>("--ho");
     const size_t n_woa = parser.get<size_t>("--woa");
+    const size_t n_shade = parser.get<size_t>("--shade");
     const size_t gwo_iterations = parser.get<size_t>("--gwo-iterations");
     const size_t ho_iterations = parser.get<size_t>("--ho-iterations");
     const size_t woa_iterations = parser.get<size_t>("--woa-iterations");
+    const size_t shade_iterations = parser.get<size_t>("--shade-iterations");
     const auto topology = parser.get<std::string>("--topology");
     const auto selection = parser.get<std::string>("--selection");
     const auto replacement = parser.get<std::string>("--replacement");
     const auto reconfiguration = parser.get<std::string>("--reconfiguration");
     const auto reconfiguration_choice = parser.get<std::string>("--reconfiguration-choice");
+    const size_t stagnation_generations = parser.get<size_t>("--stg-gen");
+    const double stagnation_threshold = parser.get<double>("--stg-threshold");
 
     if (function_type < 1 or function_type > 49 or (n_gwo > 0 and gwo_agents == 0) or
         (n_ho > 0 and ho_agents == 0) or (n_woa > 0 and woa_agents == 0) or n_generations == 0 or
-        n_gwo + n_ho + n_woa == 0 or gwo_iterations == 0 or ho_iterations == 0 or woa_iterations == 0) {
+        (n_shade > 0 and shade_agents < 4) or n_gwo + n_ho + n_woa + n_shade == 0 or gwo_iterations == 0 or
+        ho_iterations == 0 or woa_iterations == 0 or shade_iterations == 0) {
         std::cerr
             << "Function must be 1-49; agent counts, generations, and optimizer iterations must be positive; "
-               "and at least one optimizer is required.\n";
+               "SHADE islands need at least 4 agents; and at least one optimizer is required.\n";
         return 1;
     }
     if ((topology != "graph" and topology != "tree") or selection != "bwr" or replacement != "worst" or
-        (reconfiguration != "none" and reconfiguration != "stagnated") or reconfiguration_choice != "best") {
+        (reconfiguration != "none" and reconfiguration != "stagnated") or
+        (reconfiguration_choice != "best" and reconfiguration_choice != "worst" and
+         reconfiguration_choice != "diversity" and reconfiguration_choice != "random")) {
         std::cerr << "Unsupported policy value. See --help for available policies.\n";
         return 1;
     }
+    if (stagnation_generations < 2 or not(stagnation_threshold >= 0.0)) {
+        std::cerr << "--stg-gen must be at least 2 and --stg-threshold must be non-negative.\n";
+        return 1;
+    }
 
-    const size_t island_count = n_gwo + n_ho + n_woa;
+    const size_t island_count = n_gwo + n_ho + n_woa + n_shade;
     std::vector<HomogeneousIsland> islands;
     islands.reserve(island_count);
     auto add_islands = [&](int optimizer_type, size_t count, size_t n_agents, size_t max_iterations) {
@@ -194,6 +231,7 @@ main(int argc, char **argv) {
     add_islands(GWO, n_gwo, gwo_agents, gwo_iterations);
     add_islands(HO, n_ho, ho_agents, ho_iterations);
     add_islands(WOA, n_woa, woa_agents, woa_iterations);
+    add_islands(SHADE, n_shade, shade_agents, shade_iterations);
 
     std::random_device random_device;
     std::mt19937 random_engine(random_device());
@@ -207,13 +245,24 @@ main(int argc, char **argv) {
     }
     std::unique_ptr<ReconfigurationPolicyInterface> reconfiguration_policy;
     if (reconfiguration == "stagnated") {
-        reconfiguration_policy = std::make_unique<ReconfigurationReconfigureStagnated>();
+        reconfiguration_policy = std::make_unique<ReconfigurationReconfigureStagnated>(stagnation_generations,
+                                                                                       stagnation_threshold);
     } else {
         reconfiguration_policy = std::make_unique<ReconfigurationReconfigureNone>();
     }
+    std::unique_ptr<ReconfigurationChoicePolicy> reconfiguration_choice_policy;
+    if (reconfiguration_choice == "diversity") {
+        reconfiguration_choice_policy = std::make_unique<ReconfigurationChoiceDiversity>();
+    } else if (reconfiguration_choice == "worst") {
+        reconfiguration_choice_policy = std::make_unique<ReconfigurationChoiceWorst>();
+    } else if (reconfiguration_choice == "random") {
+        reconfiguration_choice_policy = std::make_unique<ReconfigurationChoiceRandom>();
+    } else {
+        reconfiguration_choice_policy = std::make_unique<ReconfigurationChoiceBest>();
+    }
     auto manager = ParallelIslandManager(std::move(topology_policy), std::make_unique<SelectionBWR>(),
                                          std::make_unique<ReplaceWorst>(), std::move(reconfiguration_policy),
-                                         std::make_unique<ReconfigurationChoiceBest>());
+                                         std::move(reconfiguration_choice_policy));
     ParallelIslandRunner runner(island_count, std::move(islands), n_generations, migration_rate,
                                 reconfiguration_rate);
     runner.set_manager(std::move(manager));

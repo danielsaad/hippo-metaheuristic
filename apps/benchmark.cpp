@@ -8,6 +8,7 @@ std::map<int, string> optimizer_names = {
     {1, "HO"},
     {2, "WOA"},
     {3, "GWO"},
+    {4, "SHADE"},
 };
 
 std::map<int, string> function_names = {
@@ -37,6 +38,7 @@ void print_usage(char** argv){
         std::cout << "1: HO\n";
         std::cout << "2: WOA\n";
         std::cout << "3: GWO\n";
+        std::cout << "4: SHADE\n";
         std::cout << "Function types:\n";
         std::cout << "1: Sphere\n";
         std::cout << "2: Rosenbrock\n";
@@ -105,8 +107,8 @@ int main(int argc, char **argv) {
         return 1;
     }
 
-    if (optimizer_type < 1 or optimizer_type > 3) {
-        std::cout << "Invalid optimizer type. Please choose a number between 1 and 3.\n";
+    if (optimizer_type < 1 or optimizer_type > 4) {
+        std::cout << "Invalid optimizer type. Please choose a number between 1 and 4.\n";
         print_usage(argv);
         return 1;
     }

@@ -3,13 +3,14 @@
 ## Project overview
 
 This repository is a C++23 optimization project. It implements the Hippo Optimizer (HO),
-Grey Wolf Optimizer (GWO), and Whale Optimization Algorithm (WOA), benchmark objective
+Grey Wolf Optimizer (GWO), Whale Optimization Algorithm (WOA), and Success-History based Adaptive
+Differential Evolution (SHADE), benchmark objective
 functions, and a parallel-island framework that combines optimizers through configurable
 migration, selection, replacement, topology, and reconfiguration policies.
 
 ## Repository map
 
-- `src/ho/`, `src/gwo/`, `src/woa/`: optimizer implementations.
+- `src/ho/`, `src/gwo/`, `src/woa/`, `src/shade/`: optimizer implementations.
 - `src/core/`: common optimizer and problem interfaces and optimizer factory.
 - `src/benchmark/`: benchmark functions and their factory.
 - `src/parallel-islands/`: island execution and policy implementations.
