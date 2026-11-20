@@ -33,8 +33,8 @@
 \newcommand{\confirm}[1]{\textcolor{red}{[#1]}}
 \newcommand{\cli}[1]{\texttt{#1}}
 
-\title{Load-balanced heterogeneous island models with HO, GWO, WOA and SHADE:\\
-  experiments of 19 November 2026}
+\title{Reconfigurable heterogeneous parallel island models for continuous optimization:\\
+  load-balanced experiments with HO, GWO, WOA and SHADE}
 
 \author[1]{Mauricio Ayala-Rinc\'on}
 \author[2]{Daniel Saad Nogueira Nunes}
@@ -58,9 +58,13 @@
 \maketitle
 
 \begin{abstract}
-  We report a day of experiments with a parallel island model that runs the Hippopotamus
-  Optimization algorithm (HO), the Grey Wolf Optimizer (GWO) and the Whale Optimization
-  Algorithm (WOA) on separate islands, with migration and with reconfiguration of stagnated
+  The hybrid reconfigurable architecture of heterogeneous parallel island models (HePIMs) was
+  presented in our previous work, most importantly in our article in \emph{Swarm and Evolutionary
+  Computation}, where it was applied successfully to discrete optimization problems. The objective of the experiments reported here,
+  carried out on 19 November 2026, is to show that reconfigurable HePIMs are also adequate for
+  continuous optimization problems when the islands run up-to-date optimization algorithms. The
+  islands run the Hippopotamus Optimization algorithm (HO), the Grey Wolf Optimizer (GWO) and the
+  Whale Optimization Algorithm (WOA), with migration and with reconfiguration of stagnated
   islands. First, the number of iterations each optimizer performs per island generation was
   calibrated so that all islands take about the same wall-clock time per generation; with HO
   fixed at 60 iterations, GWO needs about 1000 and WOA about 2100 iterations on Michalewicz,
@@ -77,12 +81,26 @@
 
 \section{Introduction}
 
-Island models run several sub-populations in parallel and let them exchange individuals
-periodically \citep{alba2002parallelism}. The framework studied here is heterogeneous: each island
-runs one of several population-based optimizers, and an island that stagnates can be
-\emph{reconfigured}, that is, switched to another optimizer while keeping its population. The
-optimizers initially available are HO \citep{amiri2024hippopotamus}, GWO \citep{mirjalili2014grey}
-and WOA \citep{mirjalili2016whale}.
+Parallel island models (PIMs) run several sub-populations in parallel and let them exchange
+individuals periodically \citep{alba2002parallelism}. In a heterogeneous PIM (HePIM) the islands run
+different optimization algorithms, and in a \emph{reconfigurable} HePIM an island that stagnates can
+switch to another algorithm while keeping its population. This hybrid reconfigurable PIM
+architecture was presented in our previous work, most importantly in our article in \emph{Swarm and
+Evolutionary Computation} \citep{dasilveira2024reconfiguring}, where experiments on discrete
+optimization problems, in particular the unsigned reversal distance problem, were performed
+successfully. That article builds on our conference papers introducing heterogeneous PIMs
+\citep{dasilveira2021heterogeneous} and their reconfiguration \citep{dasilveira2022reconfigurable,
+dasilveira2022reconfigurablearxiv}, and on our study of the behaviour of PIMs in \emph{Applied Soft
+Computing} \citep{dasilveira2023behavior}.
+
+The objective of the experiments reported here is to show the adequacy of reconfigurable HePIMs for
+continuous optimization problems, using up-to-date optimization algorithms in the architecture. The
+optimizers initially available are the Hippopotamus Optimization algorithm (HO)
+\citep{amiri2024hippopotamus}, the Grey Wolf Optimizer (GWO) \citep{mirjalili2014grey} and the Whale
+Optimization Algorithm (WOA) \citep{mirjalili2016whale}; during the experiments the Success-History
+based Adaptive Differential Evolution (SHADE) \citep{tanabe2013success} was added as a fourth
+optimizer. The objective functions are continuous benchmark functions, mainly the 10-dimensional
+Michalewicz function.
 
 Because each island is executed by its own thread and the islands synchronise at the end of
 every generation, the slowest island sets the pace. The first goal of the day was therefore to
@@ -547,6 +565,16 @@ Table~\ref{tab:exp-d} and Figure~\ref{fig:heatmap-d} show the results.
 
 \section{Discussion and suggestions}\label{sec:discussion}
 
+With respect to the objective of this work, the experiments show that the reconfigurable HePIM
+architecture of \citet{dasilveira2024reconfiguring} carries over to continuous optimization: the
+framework runs HO, GWO, WOA and SHADE islands side by side, the per-optimizer iteration counts can be
+calibrated so that the islands use their processors evenly, and the stagnation-based
+reconfiguration operates as intended. With SHADE included, every configuration reached the global
+optimum of Michalewicz. The experiments also show where the current design must be improved before
+the architecture can be compared fairly with its homogeneous counterparts on continuous problems:
+the islands converge to a single optimizer, the benchmark is too easy once SHADE is present, and
+single runs do not support statistical conclusions. The suggestions below address these points.
+
 \paragraph{Experimental design.}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
   \item \emph{Repetitions and statistics.} Experiments A--C have one run per configuration and their
@@ -622,8 +650,10 @@ and Experiment D adds \cli{--shade 6 --shade-iterations 1250} with six islands o
 \section*{Disclosure of the use of AI agents}
 \addcontentsline{toc}{section}{Disclosure of the use of AI agents}
 
-\paragraph{Human work.} The software studied in this report was designed and implemented by the
-authors before the experiments described here. The repository history contains 44 commits from
+\paragraph{Human work.} The hybrid reconfigurable HePIM architecture was introduced in previous
+work by the authors and their collaborators \citep{dasilveira2021heterogeneous,
+dasilveira2022reconfigurable,dasilveira2023behavior,dasilveira2024reconfiguring}. The software studied in
+this report was designed and implemented by the authors before the experiments described here. The repository history contains 44 commits from
 21 August 2025 to 19 November 2026, all authored by D.~S.~N.~Nunes. They include the
 implementations of HO, GWO and WOA; the 49 benchmark functions; the parallel island framework with
 thread-pool execution, complete-graph and binary-tree topologies, BWR migrant selection, worst
