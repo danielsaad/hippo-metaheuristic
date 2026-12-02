@@ -15,14 +15,18 @@ To compile the source into its executables, do:
 make
 ```
 
-This also builds the optimizer timing calibration program. Run it with:
+This also builds the optimizer timing calibration program (`apps/calibration.cpp`, backed by
+`src/calibration/`). Run it with:
 
 ```bash
 ./bin/calibration
 ```
 
-It compares HO, GWO, and WOA on Sphere using 30 agents and 200 iterations, and reports each
-runtime relative to HO.
+By default, it benchmarks HO, WOA, GWO, and SHADE on Sphere (`--function 1`) using 30 agents
+(`--agents 30`) and 60 base iterations (`--iterations 60`, median of `--runs 5` steady-state runs),
+and outputs the load-balanced iteration count for each optimizer scaled relative to the slowest one
+along with ready-to-use `--*-iterations` flags for `./bin/parallel_islands`. Use `./bin/calibration --help`
+to inspect all options.
 
 ## Execution
 

@@ -14,8 +14,9 @@ migration, selection, replacement, topology, and reconfiguration policies.
 - `src/core/`: common optimizer and problem interfaces and optimizer factory.
 - `src/benchmark/`: benchmark functions and their factory.
 - `src/parallel-islands/`: island execution and policy implementations.
+- `src/calibration/`: optimizer timing calibration library (`OptimizerCalibrator`).
 - `src/linear_algebra/`, `src/random/`: vector operations and random number utilities.
-- `apps/benchmark.cpp`, `apps/parallel_islands.cpp`: command-line applications.
+- `apps/benchmark.cpp`, `apps/parallel_islands.cpp`, `apps/calibration.cpp`: command-line applications.
 - `test/`: existing tests.
 - `scripts/`: experiment/result-generation utilities.
 - `third_party/`: vendored dependencies; avoid modifying these for project changes.
