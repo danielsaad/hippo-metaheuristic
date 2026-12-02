@@ -6,9 +6,7 @@
 bool
 ReconfigurationReconfigureStagnated::apply(HomogeneousIsland &island,
                                            std::unique_ptr<OptimizerBase> new_optimizer) {
-    const double EPS = 1e-6;
-    const int n_last_generations = 5;
-    if (island.convergence_curve_.size() < n_last_generations) {
+    if (island.convergence_curve_.size() < n_last_generations_) {
         return false;
     }
 
@@ -18,9 +16,9 @@ ReconfigurationReconfigureStagnated::apply(HomogeneousIsland &island,
 
     // bool is_stagnated = 1.0 - (fitness_mean /island.best_fitness_) < EPS;
 
-    int n = island.convergence_curve_.size();
-    bool is_stagnated =
-        island.convergence_curve_[n - n_last_generations] - island.convergence_curve_[n - 1] < EPS;
+    const size_t n = island.convergence_curve_.size();
+    const bool is_stagnated =
+        island.convergence_curve_[n - n_last_generations_] - island.convergence_curve_[n - 1] < threshold_;
     if (is_stagnated) {
         auto [population, fitness] = island.optimizer_->get_population_and_fitness();
         auto [best_solution, best_fitness] = island.optimizer_->get_best_solution();

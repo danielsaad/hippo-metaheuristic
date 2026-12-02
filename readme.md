@@ -64,10 +64,13 @@ case-sensitive strings.
 | `--reconfiguration-rate` | `10` | Reconfiguration interval in generations. Reconfiguration is attempted at each interval when the selected policy allows it. |
 | `--gwo` | `1` | Number of islands initialized with Grey Wolf Optimizer (GWO). |
 | `--ho` | `1` | Number of islands initialized with Hippo Optimizer (HO). |
+| `--shade` | `0` | Number of islands initialized with Success-History based Adaptive Differential Evolution (SHADE). |
 | `--woa` | `1` | Number of islands initialized with Whale Optimization Algorithm (WOA). |
+| `--shade-agents` | `30` | Number of candidate solutions (agents) in each SHADE island. Must be at least 4. |
 | `--gwo-agents` | `30` | Number of candidate solutions (agents) in each GWO island. |
 | `--ho-agents` | `30` | Number of candidate solutions (agents) in each HO island. |
 | `--woa-agents` | `30` | Number of candidate solutions (agents) in each WOA island. |
+| `--shade-iterations` | `60` | Maximum optimizer iterations (DE generations) for each SHADE island. |
 | `--gwo-iterations` | `60` | Maximum optimizer iterations for each GWO island. |
 | `--ho-iterations` | `60` | Maximum optimizer iterations for each HO island. |
 | `--woa-iterations` | `60` | Maximum optimizer iterations for each WOA island. |
@@ -75,11 +78,13 @@ case-sensitive strings.
 | `--selection` | `bwr` | Migrant selection policy. `bwr` selects the best, worst, and one random candidate from the migration pool. |
 | `--replacement` | `worst` | Island replacement policy. `worst` replaces the receiving island's worst candidates with migrants. |
 | `--reconfiguration` | `stagnated` | Reconfiguration policy: `stagnated` changes an island's optimizer when it stagnates; `none` disables optimizer reconfiguration. |
-| `--reconfiguration-choice` | `best` | Chooses the optimizer to use for reconfiguration. `best` takes it from the island with the best fitness. |
+| `--stg-gen` | `5` | Stagnation window for the `stagnated` policy: number of most recent generations inspected. Must be at least 2. |
+| `--stg-threshold` | `1e-6` | Stagnation threshold for the `stagnated` policy: an island is stagnated when its best fitness improved by less than this value over the last `--stg-gen` generations. Must be non-negative. |
+| `--reconfiguration-choice` | `best` | Chooses the optimizer to use for reconfiguration. `best` takes it from the island with the best fitness; `diversity` takes it from the island whose population is most spread out, measured as the mean Euclidean distance of its agents from the population centroid; `worst` takes it from the island with the worst fitness; `random` applies `best`, `worst`, or `diversity`, chosen with equal probability at each reconfiguration. |
 
 At least one optimizer island is required. For each optimizer type with a nonzero island count,
-its agent count must be positive. `--generations` and all three optimizer iteration values must
-also be positive. Agent counts set the population size in each island of the corresponding type.
+its agent count must be positive, and SHADE needs at least 4 agents. `--generations` and all four
+optimizer iteration values must also be positive. Agent counts set the population size in each island of the corresponding type.
 `--generations` controls how many times the island runner advances the islands; each
 `--*-iterations` option sets the maximum-iteration value used to create islands of that optimizer
 type.
@@ -150,7 +155,7 @@ The standalone benchmark application is also available:
 ./bin/benchmark <optimizer_type> <function_type> <n_agents> <max_iterations>
 ```
 
-Optimizer types are `1` for HO, `2` for WOA, and `3` for GWO. Function types use the same
+Optimizer types are `1` for HO, `2` for WOA, `3` for GWO, and `4` for SHADE. Function types use the same
 numbered list above.
 
 ## Experiments
