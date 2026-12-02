@@ -66,7 +66,7 @@ HippoOptimizer::run(bool initialize_flag) {
         escape(t);
         update_best_solution(best_global, fbest_global);
     }
-    auto best = std::min_element(fitness_vector.begin(), fitness_vector.end());
+    auto best = std::ranges::min_element(fitness_vector);
     if (best != fitness_vector.end()) {
         update_best_solution(population[std::distance(fitness_vector.begin(), best)], *best);
     }
@@ -239,6 +239,12 @@ HippoOptimizer::explore(uint32_t best_idx, uint32_t iteration) {
  */
 void
 HippoOptimizer::defend() {
+    const size_t n_defenders = n_hippo - n_hippo / 2;
+    auto rl = levy(n_defenders, n_dimensions_, 1.5, rng_);
+    std::for_each(rl.begin(), rl.end(), [](std::vector<double> &v) {
+        std::for_each(v.begin(), v.end(), [](double &x) { x *= 0.05; });
+    });
+
     for (size_t i = n_hippo / 2; i < n_hippo; i++) {
         vector<double> predator(n_dimensions_);
         double r = uniform_draw<double>(rng_, 0, 1);
@@ -255,29 +261,26 @@ HippoOptimizer::defend() {
         auto d = uniform_draw<double>(rng_, 2, std::nextafter(3, std::numeric_limits<double>::max()));
         auto l = uniform_draw<double>(rng_, -2 * std::numbers::pi,
                                      std::nextafter(2 * std::numbers::pi, std::numeric_limits<double>::max()));
-        auto rl = levy(n_hippo, n_dimensions_, 1.5, rng_);
-        std::for_each(rl.begin(), rl.end(), [](std::vector<double> &v) {
-            std::for_each(v.begin(), v.end(), [](double &x) { x *= 0.05; });
-        });
-        vector<vector<double>> population_p3(n_hippo, vector<double>(n_dimensions_));
+        vector<double> population_p3(n_dimensions_);
+        const auto &levy_step = rl[i - n_hippo / 2];
         if (fitness_vector[i] > fitness_hl) {
-            for (size_t j = 0; j < population_p3[i].size(); j++) {
-                population_p3[i][j] =
-                    rl[i][j] * predator[j] + (b / (c - d * std::cos(l))) * (1 / distance_to_leader[j]);
+            for (size_t j = 0; j < population_p3.size(); j++) {
+                population_p3[j] =
+                    levy_step[j] * predator[j] + (b / (c - d * std::cos(l))) * (1 / distance_to_leader[j]);
             }
         } else {
             auto r = uniform_vector<double>(rng_, n_dimensions_, 0, 1);
-            for (size_t j = 0; j < population_p3[i].size(); j++) {
-                population_p3[i][j] = rl[i][j] * predator[j] +
-                                      (b / (c - d * std::cos(l))) * (1 / (2 * distance_to_leader[j] + r[j]));
+            for (size_t j = 0; j < population_p3.size(); j++) {
+                population_p3[j] = levy_step[j] * predator[j] +
+                                   (b / (c - d * std::cos(l))) * (1 / (2 * distance_to_leader[j] + r[j]));
             }
         }
-        for (size_t j = 0; j < population_p3[i].size(); j++) {
-            population_p3[i][j] = std::min(std::max(population_p3[i][j], lowerbound_), upperbound_);
+        for (size_t j = 0; j < population_p3.size(); j++) {
+            population_p3[j] = std::min(std::max(population_p3[j], lowerbound_), upperbound_);
         }
-        double fitness_p3 = fitness_function(population_p3[i]);
+        double fitness_p3 = fitness_function(population_p3);
         if (fitness_p3 < fitness_vector[i]) {
-            population[i] = population_p3[i];
+            population[i] = population_p3;
             fitness_vector[i] = fitness_p3;
         }
     }
@@ -285,9 +288,10 @@ HippoOptimizer::defend() {
 
 void
 HippoOptimizer::escape(uint32_t iteration) {
+    const uint32_t iteration_number = iteration + 1;
     for (size_t i = 0; i < n_hippo; i++) {
-        vector<double> lo_local(n_dimensions_, lowerbound_ / iteration);
-        vector<double> hi_local(n_dimensions_, upperbound_ / iteration);
+        vector<double> lo_local(n_dimensions_, lowerbound_ / iteration_number);
+        vector<double> hi_local(n_dimensions_, upperbound_ / iteration_number);
         vector<vector<double>> alfa_matrix(3, vector<double>(n_dimensions_));
         alfa_matrix[0] = uniform_vector<double>(rng_, n_dimensions_, 0, 1);
         std::transform(alfa_matrix[0].begin(), alfa_matrix[0].end(), alfa_matrix[0].begin(),

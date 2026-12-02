@@ -4,9 +4,13 @@
 
 void
 Woa::initialize_population() {
-    auto n_boundary = n_dimensions_ / 2;
-    auto dist = std::uniform_real_distribution<double>(lower_bound_, upper_bound_);
-    positions_ = rng_.matrix<double>(n_agents_, n_dimensions_, dist);
+    positions_.assign(n_agents_, std::vector<double>(n_dimensions_));
+    for (size_t i = 0; i < n_agents_; i++) {
+        for (size_t j = 0; j < n_dimensions_; j++) {
+            auto dist = std::uniform_real_distribution<double>(lower_bound_vector_[j], upper_bound_vector_[j]);
+            positions_[i][j] = rng_.rnd(dist);
+        }
+    }
     fitness_values_ = std::vector<double>(n_agents_);
 }
 
@@ -67,28 +71,33 @@ Woa::run(bool initialize_flag) {
     if (initialize_flag) {
         initialize_population();
     }
-    for (uint32_t it = 0; it < max_iterations_; it++) {
-        for (auto &agent : positions_) {
-            for (auto &pos : agent) {
-                pos = std::clamp(pos, lower_bound_, upper_bound_);
-            }
+
+    for (auto &agent : positions_) {
+        for (size_t j = 0; j < agent.size(); j++) {
+            agent[j] = std::clamp(agent[j], lower_bound_vector_[j], upper_bound_vector_[j]);
         }
-        update_leader();
+    }
+    update_leader();
+
+    for (uint32_t it = 0; it < max_iterations_; it++) {
         double a = 2.0 - it * (2.0 / max_iterations_);
-        double a2 = -1.0 + it * (-1.0 / max_iterations_);
         auto dist_real_uniform = std::uniform_real_distribution<double>(0.0, 1.0);
+        auto dist_spiral = std::uniform_real_distribution<double>(-1.0, 1.0);
         for (size_t i = 0; i < n_agents_; i++) {
             auto r1 = rng_.rnd(dist_real_uniform);
             auto r2 = rng_.rnd(dist_real_uniform);
             double a_coef = 2 * a * r1 - a;
             double c_coef = 2 * r2;
             double b = 1;
-            double l = (a2 - 1) * rng_.rnd(dist_real_uniform) + 1;
+            double l = rng_.rnd(dist_spiral);
             double p = rng_.rnd(dist_real_uniform);
+            size_t rnd_leader_idx = 0;
+            if (p < 0.5 && std::abs(a_coef) >= 1) {
+                rnd_leader_idx = static_cast<size_t>(n_agents_ * rng_.rnd(dist_real_uniform));
+            }
             for (size_t j = 0; j < n_dimensions_; j++) {
                 if (p < 0.5) {
                     if (std::abs(a_coef) >= 1) {
-                        uint32_t rnd_leader_idx = n_agents_ * rng_.rnd(dist_real_uniform);
                         const auto &x_rand = positions_[rnd_leader_idx];
                         double d_x_rand = std::abs(c_coef * x_rand[j] - positions_[i][j]);
                         positions_[i][j] = x_rand[j] - a_coef * d_x_rand;
@@ -104,15 +113,15 @@ Woa::run(bool initialize_flag) {
                 }
             }
         }
+
+        for (auto &agent : positions_) {
+            for (size_t j = 0; j < agent.size(); j++) {
+                agent[j] = std::clamp(agent[j], lower_bound_vector_[j], upper_bound_vector_[j]);
+            }
+        }
+        update_leader();
         convergence_curve_[it] = leader_score_;
     }
-    // Keep population and fitness consistent after the last position update.
-    for (auto &agent : positions_) {
-        for (auto &pos : agent) {
-            pos = std::clamp(pos, lower_bound_, upper_bound_);
-        }
-    }
-    update_leader();
 }
 
 void
@@ -125,8 +134,6 @@ Woa::configure() {
     leader_pos_ = std::vector<double>(n_dimensions_, 0.0);
     leader_score_ = std::numeric_limits<double>::infinity();
     convergence_curve_ = std::vector<double>(max_iterations_, 0.0);
-    lower_bound_vector_ = std::vector<double>(n_dimensions_, lower_bound_);
-    upper_bound_vector_ = std::vector<double>(n_dimensions_, upper_bound_);
 }
 
 void
@@ -139,7 +146,7 @@ Woa::initialize(const std::vector<std::vector<double>> &migrated_solutions) {
     for (size_t i = 0; i < std::min(migrated_solutions.size(), positions_.size()); ++i) {
         auto solution = migrated_solutions[i];
         for (size_t j = 0; j < solution.size(); ++j) {
-            solution[j] = std::clamp(solution[j], lower_bound_, upper_bound_);
+            solution[j] = std::clamp(solution[j], lower_bound_vector_[j], upper_bound_vector_[j]);
         }
         positions_[i] = solution;
         fitness_values_[i] = objective_function_->evaluate(solution);

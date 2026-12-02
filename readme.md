@@ -15,6 +15,15 @@ To compile the source into its executables, do:
 make
 ```
 
+This also builds the optimizer timing calibration program. Run it with:
+
+```bash
+./bin/calibration
+```
+
+It compares HO, GWO, and WOA on Sphere using 30 agents and 200 iterations, and reports each
+runtime relative to HO.
+
 ## Execution
 
 ### Parallel islands

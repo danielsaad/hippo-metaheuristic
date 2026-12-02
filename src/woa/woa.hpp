@@ -17,7 +17,7 @@ class Woa : public OptimizerBase {
         : OptimizerBase(n_agents, max_it, std::move(objective_function)) {
         configure();
         std::print(
-            "Initialized WOA with {} agents, max iterations: {}, lower bound: {}, upper bound: {} on a "
+            "Initialized WOA with {} agents, max iterations: {}, first-dimension bounds: [{}, {}] on a "
             "{}-dimensional problem\n",
             n_agents_, max_iterations_, lower_bound_, upper_bound_, objective_function_->n_dimensions());
         std::cout.flush();
@@ -49,7 +49,6 @@ class Woa : public OptimizerBase {
     uint32_t n_dimensions_;
     std::function<double(const std::vector<double> &)> fitness_function_;
     std::vector<double> fitness_values_;
-    std::vector<double> convergence_curve_;
     std::vector<double> leader_pos_;
     std::vector<std::vector<double>> positions_;
     double leader_score_;
