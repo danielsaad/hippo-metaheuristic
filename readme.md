@@ -85,6 +85,8 @@ case-sensitive strings.
 | `--stg-gen` | `5` | Stagnation window for the `stagnated` policy: number of most recent generations inspected. Must be at least 2. |
 | `--stg-threshold` | `1e-6` | Stagnation threshold for the `stagnated` policy: an island is stagnated when its best fitness improved by less than this value over the last `--stg-gen` generations. Must be non-negative. |
 | `--reconfiguration-choice` | `best` | Chooses the optimizer to use for reconfiguration. `best` takes it from the island with the best fitness; `diversity` takes it from the island whose population is most spread out, measured as the mean Euclidean distance of its agents from the population centroid; `worst` takes it from the island with the worst fitness; `random` applies `best`, `worst`, or `diversity`, chosen with equal probability at each reconfiguration. |
+| `--log-level` | `info` | Logging verbosity: `off`, `error`, `warn`, `info`, or `debug`. |
+| `--quiet`, `-q` | `false` | Shorthand for `--log-level off` (suppresses all progress logging to `stdout`). |
 
 At least one optimizer island is required. For each optimizer type with a nonzero island count,
 its agent count must be positive, and SHADE needs at least 4 agents. `--generations` and all four

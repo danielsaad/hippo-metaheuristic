@@ -35,9 +35,17 @@ class Shade : public OptimizerBase {
     std::tuple<std::vector<std::vector<double>>, std::vector<double>>
     get_population_and_fitness() const override;
 
+    PopulationView
+    get_population_view() const override;
+
     void
     set_population_with_fitness(const std::vector<std::vector<double>> &population,
                                 const std::vector<double> &fitness) override;
+
+    void
+    replace_individuals(std::span<const size_t> indices,
+                        const std::vector<std::vector<double>> &migrants,
+                        std::span<const double> migrant_fitness) override;
 
     std::unique_ptr<OptimizerBase>
     clone() override;
@@ -60,6 +68,13 @@ class Shade : public OptimizerBase {
     std::vector<double> memory_cr_;
     std::vector<double> memory_f_;
     size_t memory_index_ = 0;
+    std::vector<size_t> ranking_;
+    std::vector<std::vector<double>> trials_;
+    std::vector<double> crossover_rates_;
+    std::vector<double> scale_factors_;
+    std::vector<double> successful_cr_;
+    std::vector<double> successful_f_;
+    std::vector<double> improvements_;
     random_gen::Rng rng_;
 
     void

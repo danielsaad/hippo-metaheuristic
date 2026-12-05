@@ -6,6 +6,33 @@
 using std::tgamma;
 using std::numbers::pi;
 
+double
+levy_sigma_u(double beta) {
+    const double num = tgamma(1.0 + beta) * std::sin(pi * beta / 2.0);
+    const double den = tgamma((1.0 + beta) / 2.0) * beta * std::pow(2.0, (beta - 1.0) / 2.0);
+    return std::pow(num / den, 1.0 / beta);
+}
+
+void
+levy_step(std::span<double> out, double beta, double sigma_u, double scale, random_gen::Rng &rng) {
+    std::normal_distribution<double> u_dist(0.0, sigma_u);
+    std::normal_distribution<double> v_dist(0.0, 1.0);
+    if (beta == 1.5) {
+        for (double &val : out) {
+            const double u = rng.rnd(u_dist);
+            const double v = rng.rnd(v_dist);
+            val = scale * (u / std::cbrt(v * v));
+        }
+    } else {
+        const double inv_beta = 1.0 / beta;
+        for (double &val : out) {
+            const double u = rng.rnd(u_dist);
+            const double v = rng.rnd(v_dist);
+            val = scale * (u / std::pow(std::fabs(v), inv_beta));
+        }
+    }
+}
+
 /**
  * @brief Generate a matrix of n Levy steps in m-dimension
  *
@@ -15,23 +42,11 @@ using std::numbers::pi;
  * @return vvd matrix of levy steps
  */
 vvd levy(size_t n, size_t m, double beta, random_gen::Rng &rng) {
-
-    double num = tgamma(1 + beta) * sin(pi * beta / 2);
-    double den = tgamma((1 + beta) / 2) * beta * pow(2, (beta - 1) / 2);
-    double sigma_u = pow(num / den, 1 / beta);
-
-    auto u_dist = std::normal_distribution<double>(0, sigma_u);
-    auto v_dist = std::normal_distribution<double>(0, 1);
-    auto u_matrix = rng.matrix<double>(n, m, u_dist);
-    auto v_matrix = rng.matrix<double>(n, m, v_dist);
+    const double sigma_u = levy_sigma_u(beta);
     vvd z_matrix(n, std::vector<double>(m));
-
     for (size_t i = 0; i < n; i++) {
-        for (size_t j = 0; j < m; j++) {
-            z_matrix[i][j] = u_matrix[i][j] / (pow(fabs(v_matrix[i][j]), 1 / beta));
-        }
+        levy_step(z_matrix[i], beta, sigma_u, 1.0, rng);
     }
-
     return z_matrix;
 }
 

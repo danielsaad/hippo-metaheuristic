@@ -1,15 +1,15 @@
 #include "parallel-islands/parallel_island_runner.hpp"
 #include "BS_thread_pool.hpp"
+#include "core/logging.hpp"
 #include "rapidcsv.h"
+#include <algorithm>
 #include <future>
 #include <iostream>
 #include <iterator>
-#include <print>
 #include <string>
 #include <string_view>
+#include <thread>
 #include <vector>
-
-using std::println;
 
 ParallelIslandRunner::ParallelIslandRunner(size_t n_threads, std::vector<HomogeneousIsland> islands,
                                            size_t n_generations, size_t migration_rate,
@@ -19,7 +19,9 @@ ParallelIslandRunner::ParallelIslandRunner(size_t n_threads, std::vector<Homogen
 
 void
 ParallelIslandRunner::run() {
-    BS::thread_pool pool(n_threads_); // Create a thread pool with n_threads_ threads
+    const size_t hw_threads = std::max<size_t>(1, std::thread::hardware_concurrency());
+    const size_t worker_count = std::min(n_threads_, hw_threads);
+    BS::thread_pool pool(worker_count);
     vector<std::future<void>> future(n_threads_);
     /**
      * Compute generations all islands with migrations between islands every
@@ -29,8 +31,8 @@ ParallelIslandRunner::run() {
     for (size_t gen = 0; gen <= n_generations_; gen++) { // for each generation
                                                          // Migrations
 
-        std::print("Generation {} of {} with migration rate {} and reconfiguration rate {}\n", gen,
-                   n_generations_, migration_rate_, reconfiguration_rate_);
+        logging::info("Generation {} of {} with migration rate {} and reconfiguration rate {}", gen,
+                      n_generations_, migration_rate_, reconfiguration_rate_);
 
         for (size_t i = 0; i < n_threads_; i++) {
             future[i] = pool.submit_task([this, i, gen] { islands_[i].run(gen == 0); });
@@ -43,16 +45,16 @@ ParallelIslandRunner::run() {
         // Snapshot the completed generation before reconfiguration changes optimizer type.
         for (size_t i = 0; i < n_threads_; i++) {
             auto optimizer_id = islands_[i].optimizer_->get_optimizer_id();
-            auto [best_solution, best_fitness] = islands_[i].optimizer_->get_best_solution();
+            const double best_fitness = islands_[i].optimizer_->best_fitness();
             if (best_fitness < islands_[i].best_fitness_) {
-                islands_[i].best_solution_ = best_solution;
+                islands_[i].best_solution_ = islands_[i].optimizer_->best_solution();
                 islands_[i].best_fitness_ = best_fitness;
             }
             islands_[i].optimizer_->update_best_solution(islands_[i].best_solution_,
                                                          islands_[i].best_fitness_);
             islands_[i].convergence_curve_.push_back(islands_[i].best_fitness_);
             islands_[i].optimizer_history_.push_back(optimizer_id);
-            std::println("Thread {} fitness {} optimizer {}", i, islands_[i].best_fitness_, optimizer_id);
+            logging::info("Thread {} fitness {} optimizer {}", i, islands_[i].best_fitness_, optimizer_id);
         }
 
         bool migration_flag = gen > 0 and gen % migration_rate_ == 0;
@@ -65,40 +67,34 @@ ParallelIslandRunner::run() {
                 int old_type = islands_[i].optimizer_->get_optimizer_id();
                 auto result = manager_.reconfigure_island(islands_[i], new_optimizer->clone());
                 if (result) {
-                    println("Island {} reconfigured from optimizer type {} with new optimizer type {}", i,
-                            old_type, new_optimizer->get_optimizer_id());
+                    logging::info("Island {} reconfigured from optimizer type {} with new optimizer type {}", i,
+                                  old_type, new_optimizer->get_optimizer_id());
                 } else {
-                    println("Island {} not reconfigured: type {}", i, old_type);
+                    logging::info("Island {} not reconfigured: type {}", i, old_type);
                 }
             }
         }
         if (migration_flag) {
-            // migrated_individuals[j] is the migration pool to the island j
-            vector<vector<tuple<vector<vector<double>>, vector<double>>>> migration_individuals(n_threads_);
+            // Collect zero-copy read-only views from each island.
+            vector<vector<PopulationPoolRef>> incoming_pools(n_threads_);
 
-            // Extract individuals from each islands and build migration pool
             for (size_t i = 0; i < n_threads_; i++) {
-                println("Extracting individuals from island {}", i);
-                auto population_and_fitness = islands_[i].optimizer_->get_population_and_fitness();
+                logging::debug("Extracting individuals from island {}", i);
+                const auto view = islands_[i].optimizer_->get_population_view();
+                const PopulationPoolRef pool_ref{&view.positions, &view.fitness};
                 for (auto v : manager_.get_neighbors(i)) {
-                    println("Puting individuals from {} into {} pool", i, v);
-                    migration_individuals[v].push_back(population_and_fitness);
+                    logging::debug("Puting individuals from {} into {} pool", i, v);
+                    incoming_pools[v].push_back(pool_ref);
                 }
             }
 
-            // Select individuals from each island that will proceed to migration
+            // Select all migrants before mutating any island (simultaneous migration).
+            vector<tuple<vector<vector<double>>, vector<double>>> selected_migrants(n_threads_);
             for (size_t i = 0; i < n_threads_; i++) {
-                // println("Selecting individuals from island {}", j);
-                vector<vector<double>> population_pool;
-                vector<double> fitness_pool;
-                for (auto &x : migration_individuals[i]) {
-                    population_pool.insert(population_pool.end(), std::make_move_iterator(get<0>(x).begin()),
-                                           std::make_move_iterator(get<0>(x).end()));
-                    fitness_pool.insert(fitness_pool.end(), std::make_move_iterator(get<1>(x).begin()),
-                                        std::make_move_iterator(get<1>(x).end()));
-                }
-                // Now filter the pool
-                auto [p, f] = manager_.select_individuals(population_pool, fitness_pool);
+                selected_migrants[i] = manager_.select_individuals(incoming_pools[i]);
+            }
+            for (size_t i = 0; i < n_threads_; i++) {
+                const auto &[p, f] = selected_migrants[i];
                 manager_.replace_individuals(islands_[i], p, f);
             }
         }

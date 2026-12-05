@@ -1,5 +1,5 @@
 CXX = g++
-CXXFLAGS = -std=c++23 -Wall -Wextra -O2 -MMD -MP
+CXXFLAGS = -std=c++23 -Wall -Wextra -O3 -march=native -flto -fno-math-errno -MMD -MP
 # CXXFLAGS = -std=c++23 -Wall -Wextra -g -MMD -MP
 INCLUDES = -Isrc -Ithird_party/thread-pool/include  -Ithird_party/argparse/include -Ithird_party/rapidcsv/src
 

@@ -50,16 +50,30 @@ class Gwo : public OptimizerBase {
         fitness_vector_ = fitness;
         alpha_score_ = beta_score_ = delta_score_ = std::numeric_limits<double>::max();
         alpha_pos_ = beta_pos_ = delta_pos_ = vector<double>(n_dimension, 0.0);
-        for (size_t i = 0; i < population.size(); i++) {
-            update_leaders(population[i], fitness[i]);
-        }
-        fill_missing_leaders();
-        update_best_solution(alpha_pos_, alpha_score_);
+        update_leaders_from_fitness();
     }
 
     virtual std::tuple<std::vector<std::vector<double>>, std::vector<double>>
     get_population_and_fitness() const override {
         return std::make_tuple(population_, fitness_vector_);
+    }
+
+    PopulationView
+    get_population_view() const override {
+        return PopulationView{population_, fitness_vector_};
+    }
+
+    void
+    replace_individuals(std::span<const size_t> indices,
+                        const std::vector<std::vector<double>> &migrants,
+                        std::span<const double> migrant_fitness) override {
+        const size_t count = std::min({indices.size(), migrants.size(), migrant_fitness.size()});
+        for (size_t k = 0; k < count; ++k) {
+            const size_t idx = indices[k];
+            population_[idx] = migrants[k];
+            fitness_vector_[idx] = migrant_fitness[k];
+        }
+        update_leaders_from_fitness();
     }
 
     virtual std::unique_ptr<OptimizerBase>
@@ -69,63 +83,43 @@ class Gwo : public OptimizerBase {
 
     virtual void
     run(bool initialize_flag = true) override {
-        auto random_dist = std::uniform_real_distribution<double>(0.0, 1.0);
         if (initialize_flag) {
             initialize_population();
+            evaluate_population();
         } else if (population_.size() != n_agents_ or fitness_vector_.size() != n_agents_) {
             throw std::logic_error("GWO must receive a complete population before run(false)");
         }
-        auto clamp_population = [this]() {
-            for (auto &agent : population_) {
-                for (size_t j = 0; j < n_dimension; j++) {
-                    agent[j] = std::clamp(agent[j], lowerbound_vector[j], upperbound_vector[j]);
-                }
-            }
-        };
-        auto evaluate_population = [this]() {
-            // Compute fitness for each agent and update alpha, beta, and delta positions and scores
-            for (uint32_t i = 0; i < n_agents_; i++) {
-                fitness_vector_[i] = objective_function_->evaluate(population_[i]);
-                update_leaders(population_[i], fitness_vector_[i]);
-            }
-            fill_missing_leaders();
-            update_best_solution(alpha_pos_, alpha_score_);
-        };
-
-        clamp_population();
-        evaluate_population();
 
         for (uint32_t it = 0; it < max_iterations_; it++) {
             // a decreases linearly from 2 to 0
-            double a = 2.0 - it * (2.0 / max_iterations_);
+            const double a = 2.0 - static_cast<double>(it) * (2.0 / static_cast<double>(max_iterations_));
             for (uint32_t i = 0; i < n_agents_; i++) {
+                auto &agent = population_[i];
                 for (size_t j = 0; j < n_dimension; j++) {
-                    double r1 = rng_.rnd(random_dist);
-                    double r2 = rng_.rnd(random_dist);
-                    double A1 = 2 * a * r1 - a;
-                    double C1 = 2 * r2;
-                    double D_alpha = std::abs(C1 * alpha_pos_[j] - population_[i][j]);
-                    double X1 = alpha_pos_[j] - A1 * D_alpha;
+                    const double x_j = agent[j];
 
-                    r1 = rng_.rnd(random_dist);
-                    r2 = rng_.rnd(random_dist);
-                    double A2 = 2 * a * r1 - a;
-                    double C2 = 2 * r2;
-                    double D_beta = std::abs(C2 * beta_pos_[j] - population_[i][j]);
-                    double X2 = beta_pos_[j] - A2 * D_beta;
+                    const double r1_1 = rng_.uniform01();
+                    const double r2_1 = rng_.uniform01();
+                    const double A1 = 2.0 * a * r1_1 - a;
+                    const double C1 = 2.0 * r2_1;
+                    const double X1 = alpha_pos_[j] - A1 * std::abs(C1 * alpha_pos_[j] - x_j);
 
-                    r1 = rng_.rnd(random_dist);
-                    r2 = rng_.rnd(random_dist);
-                    double A3 = 2 * a * r1 - a;
-                    double C3 = 2 * r2;
-                    double D_delta = std::abs(C3 * delta_pos_[j] - population_[i][j]);
-                    double X3 = delta_pos_[j] - A3 * D_delta;
+                    const double r1_2 = rng_.uniform01();
+                    const double r2_2 = rng_.uniform01();
+                    const double A2 = 2.0 * a * r1_2 - a;
+                    const double C2 = 2.0 * r2_2;
+                    const double X2 = beta_pos_[j] - A2 * std::abs(C2 * beta_pos_[j] - x_j);
 
-                    population_[i][j] = (X1 + X2 + X3) / 3.0;
+                    const double r1_3 = rng_.uniform01();
+                    const double r2_3 = rng_.uniform01();
+                    const double A3 = 2.0 * a * r1_3 - a;
+                    const double C3 = 2.0 * r2_3;
+                    const double X3 = delta_pos_[j] - A3 * std::abs(C3 * delta_pos_[j] - x_j);
+
+                    agent[j] = std::clamp((X1 + X2 + X3) / 3.0, lowerbound_vector[j], upperbound_vector[j]);
                 }
             }
 
-            clamp_population();
             evaluate_population();
             convergence_curve_[it] = alpha_score_;
         }
@@ -133,23 +127,52 @@ class Gwo : public OptimizerBase {
 
   private:
     void
-    update_leaders(const std::vector<double> &position, double fitness) {
-        if (fitness < alpha_score_) {
-            delta_score_ = beta_score_;
-            delta_pos_ = beta_pos_;
-            beta_score_ = alpha_score_;
-            beta_pos_ = alpha_pos_;
-            alpha_score_ = fitness;
-            alpha_pos_ = position;
-        } else if (fitness < beta_score_) {
-            delta_score_ = beta_score_;
-            delta_pos_ = beta_pos_;
-            beta_score_ = fitness;
-            beta_pos_ = position;
-        } else if (fitness < delta_score_) {
-            delta_score_ = fitness;
-            delta_pos_ = position;
+    evaluate_population() {
+        for (uint32_t i = 0; i < n_agents_; i++) {
+            fitness_vector_[i] = objective_function_->evaluate(population_[i]);
         }
+        update_leaders_from_fitness();
+    }
+
+    void
+    update_leaders_from_fitness() {
+        const std::vector<double> *alpha_src = &alpha_pos_;
+        const std::vector<double> *beta_src = &beta_pos_;
+        const std::vector<double> *delta_src = &delta_pos_;
+
+        for (uint32_t i = 0; i < n_agents_; i++) {
+            const double fitness = fitness_vector_[i];
+            if (fitness < alpha_score_) {
+                delta_score_ = beta_score_;
+                delta_src = beta_src;
+                beta_score_ = alpha_score_;
+                beta_src = alpha_src;
+                alpha_score_ = fitness;
+                alpha_src = &population_[i];
+            } else if (fitness < beta_score_) {
+                delta_score_ = beta_score_;
+                delta_src = beta_src;
+                beta_score_ = fitness;
+                beta_src = &population_[i];
+            } else if (fitness < delta_score_) {
+                delta_score_ = fitness;
+                delta_src = &population_[i];
+            }
+        }
+
+        // Copy in reverse order (delta -> beta -> alpha) so demoted leaders are read before being overwritten.
+        if (delta_src != &delta_pos_) {
+            std::copy(delta_src->begin(), delta_src->end(), delta_pos_.begin());
+        }
+        if (beta_src != &beta_pos_) {
+            std::copy(beta_src->begin(), beta_src->end(), beta_pos_.begin());
+        }
+        if (alpha_src != &alpha_pos_) {
+            std::copy(alpha_src->begin(), alpha_src->end(), alpha_pos_.begin());
+        }
+
+        fill_missing_leaders();
+        update_best_solution(alpha_pos_, alpha_score_);
     }
 
     void
@@ -166,15 +189,14 @@ class Gwo : public OptimizerBase {
 
     void
     initialize_population() {
-        auto random_dist = std::uniform_real_distribution<double>(0.0, 1.0);
         fitness_vector_.assign(n_agents_, std::numeric_limits<double>::max());
         alpha_score_ = beta_score_ = delta_score_ = std::numeric_limits<double>::max();
         alpha_pos_ = beta_pos_ = delta_pos_ = vector<double>(n_dimension, 0.0);
         population_.assign(n_agents_, vector<double>(n_dimension, 0.0));
         for (uint32_t i = 0; i < n_agents_; i++) {
             for (uint32_t j = 0; j < n_dimension; j++) {
-                population_[i][j] = lowerbound_vector[j] + rng_.rnd(random_dist) *
-                                                               (upperbound_vector[j] - lowerbound_vector[j]);
+                population_[i][j] =
+                    lowerbound_vector[j] + rng_.uniform01() * (upperbound_vector[j] - lowerbound_vector[j]);
             }
         }
     }

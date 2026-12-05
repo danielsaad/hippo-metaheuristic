@@ -6,7 +6,13 @@
 #include <cstdint>
 #include <limits>
 #include <memory>
+#include <span>
 #include <vector>
+
+struct PopulationView {
+    const std::vector<std::vector<double>> &positions;
+    const std::vector<double> &fitness;
+};
 
 class OptimizerInterface {
   public:
@@ -17,6 +23,12 @@ class OptimizerInterface {
                                 const std::vector<double> &fitness) = 0;
     virtual std::tuple<std::vector<std::vector<double>>, std::vector<double>>
     get_population_and_fitness() const = 0;
+    virtual PopulationView
+    get_population_view() const = 0;
+    virtual void
+    replace_individuals(std::span<const size_t> indices,
+                        const std::vector<std::vector<double>> &migrants,
+                        std::span<const double> migrant_fitness) = 0;
     virtual ~OptimizerInterface() = default;
 };
 
@@ -35,6 +47,16 @@ class OptimizerBase : public OptimizerInterface {
     std::tuple<std::vector<double>, double>
     get_best_solution() const {
         return {best_solution_, best_fitness_};
+    }
+
+    const std::vector<double> &
+    best_solution() const noexcept {
+        return best_solution_;
+    }
+
+    double
+    best_fitness() const noexcept {
+        return best_fitness_;
     }
 
     void

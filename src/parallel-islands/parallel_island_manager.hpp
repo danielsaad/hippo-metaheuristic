@@ -48,6 +48,11 @@ class ParallelIslandManager {
         return _selection_policy->apply(population, fitness);
     }
 
+    tuple<vector<vector<double>>, vector<double>>
+    select_individuals(const vector<PopulationPoolRef> &pools) {
+        return _selection_policy->apply_pools(pools);
+    }
+
     /**
      * @brief Replace individuals in the island with the selected individuals.
      *

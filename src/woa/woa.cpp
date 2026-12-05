@@ -7,8 +7,7 @@ Woa::initialize_population() {
     positions_.assign(n_agents_, std::vector<double>(n_dimensions_));
     for (size_t i = 0; i < n_agents_; i++) {
         for (size_t j = 0; j < n_dimensions_; j++) {
-            auto dist = std::uniform_real_distribution<double>(lower_bound_vector_[j], upper_bound_vector_[j]);
-            positions_[i][j] = rng_.rnd(dist);
+            positions_[i][j] = rng_.uniform(lower_bound_vector_[j], upper_bound_vector_[j]);
         }
     }
     fitness_values_ = std::vector<double>(n_agents_);
@@ -24,11 +23,15 @@ Woa::calculate_fitness() {
 void
 Woa::update_leader() {
     calculate_fitness();
+    size_t best_idx = n_agents_;
     for (size_t i = 0; i < n_agents_; i++) {
         if (fitness_values_[i] < leader_score_) {
             leader_score_ = fitness_values_[i];
-            leader_pos_ = positions_[i];
+            best_idx = i;
         }
+    }
+    if (best_idx < n_agents_) {
+        std::copy(positions_[best_idx].begin(), positions_[best_idx].end(), leader_pos_.begin());
     }
     update_best_solution(leader_pos_, leader_score_);
 }
@@ -36,6 +39,11 @@ Woa::update_leader() {
 std::tuple<std::vector<std::vector<double>>, std::vector<double>>
 Woa::get_population_and_fitness() const {
     return std::make_tuple(positions_, fitness_values_);
+}
+
+PopulationView
+Woa::get_population_view() const {
+    return PopulationView{positions_, fitness_values_};
 }
 
 std::unique_ptr<OptimizerBase>
@@ -66,59 +74,75 @@ Woa::set_population_with_fitness(const std::vector<std::vector<double>> &populat
 }
 
 void
-Woa::run(bool initialize_flag) {
-    std::print("Running WOA with {} agents, max iterations: {}\n", n_agents_, max_iterations_);
-    if (initialize_flag) {
-        initialize_population();
-    }
-
-    for (auto &agent : positions_) {
-        for (size_t j = 0; j < agent.size(); j++) {
-            agent[j] = std::clamp(agent[j], lower_bound_vector_[j], upper_bound_vector_[j]);
+Woa::replace_individuals(std::span<const size_t> indices,
+                         const std::vector<std::vector<double>> &migrants,
+                         std::span<const double> migrant_fitness) {
+    const size_t count = std::min({indices.size(), migrants.size(), migrant_fitness.size()});
+    bool leader_updated = false;
+    for (size_t k = 0; k < count; ++k) {
+        const size_t idx = indices[k];
+        positions_[idx] = migrants[k];
+        fitness_values_[idx] = migrant_fitness[k];
+        if (migrant_fitness[k] < leader_score_) {
+            leader_score_ = migrant_fitness[k];
+            leader_pos_ = positions_[idx];
+            leader_updated = true;
         }
     }
-    update_leader();
+    if (leader_updated) {
+        update_best_solution(leader_pos_, leader_score_);
+    }
+}
+
+void
+Woa::run(bool initialize_flag) {
+    logging::debug("Running WOA with {} agents, max iterations: {}", n_agents_, max_iterations_);
+    if (initialize_flag) {
+        initialize_population();
+        update_leader();
+    } else if (positions_.size() != n_agents_ or fitness_values_.size() != n_agents_) {
+        throw std::logic_error("WOA must receive a complete population before run(false)");
+    }
+
+    constexpr double b = 1.0;
+    constexpr double two_pi = 2.0 * std::numbers::pi;
 
     for (uint32_t it = 0; it < max_iterations_; it++) {
-        double a = 2.0 - it * (2.0 / max_iterations_);
-        auto dist_real_uniform = std::uniform_real_distribution<double>(0.0, 1.0);
-        auto dist_spiral = std::uniform_real_distribution<double>(-1.0, 1.0);
+        const double a = 2.0 - static_cast<double>(it) * (2.0 / static_cast<double>(max_iterations_));
         for (size_t i = 0; i < n_agents_; i++) {
-            auto r1 = rng_.rnd(dist_real_uniform);
-            auto r2 = rng_.rnd(dist_real_uniform);
-            double a_coef = 2 * a * r1 - a;
-            double c_coef = 2 * r2;
-            double b = 1;
-            double l = rng_.rnd(dist_spiral);
-            double p = rng_.rnd(dist_real_uniform);
-            size_t rnd_leader_idx = 0;
-            if (p < 0.5 && std::abs(a_coef) >= 1) {
-                rnd_leader_idx = static_cast<size_t>(n_agents_ * rng_.rnd(dist_real_uniform));
-            }
-            for (size_t j = 0; j < n_dimensions_; j++) {
-                if (p < 0.5) {
-                    if (std::abs(a_coef) >= 1) {
-                        const auto &x_rand = positions_[rnd_leader_idx];
-                        double d_x_rand = std::abs(c_coef * x_rand[j] - positions_[i][j]);
-                        positions_[i][j] = x_rand[j] - a_coef * d_x_rand;
-
-                    } else {
-                        double d_leader = std::abs(c_coef * leader_pos_[j] - positions_[i][j]);
-                        positions_[i][j] = leader_pos_[j] - a_coef * d_leader;
+            auto &agent = positions_[i];
+            const double p = rng_.uniform01();
+            if (p < 0.5) {
+                const double r1 = rng_.uniform01();
+                const double r2 = rng_.uniform01();
+                const double a_coef = 2.0 * a * r1 - a;
+                const double c_coef = 2.0 * r2;
+                if (std::abs(a_coef) >= 1.0) {
+                    const size_t rnd_leader_idx = rng_.uniform_index(n_agents_);
+                    const auto &x_rand = positions_[rnd_leader_idx];
+                    for (size_t j = 0; j < n_dimensions_; j++) {
+                        const double d_x_rand = std::abs(c_coef * x_rand[j] - agent[j]);
+                        agent[j] = std::clamp(x_rand[j] - a_coef * d_x_rand, lower_bound_vector_[j],
+                                              upper_bound_vector_[j]);
                     }
                 } else {
-                    double distance_to_leader = std::abs(leader_pos_[j] - positions_[i][j]);
-                    positions_[i][j] =
-                        distance_to_leader * exp(b * l) * cos(l * 2 * std::numbers::pi) + leader_pos_[j];
+                    for (size_t j = 0; j < n_dimensions_; j++) {
+                        const double d_leader = std::abs(c_coef * leader_pos_[j] - agent[j]);
+                        agent[j] = std::clamp(leader_pos_[j] - a_coef * d_leader, lower_bound_vector_[j],
+                                              upper_bound_vector_[j]);
+                    }
+                }
+            } else {
+                const double l = rng_.uniform(-1.0, 1.0);
+                const double spiral_factor = std::exp(b * l) * std::cos(l * two_pi);
+                for (size_t j = 0; j < n_dimensions_; j++) {
+                    const double distance_to_leader = std::abs(leader_pos_[j] - agent[j]);
+                    agent[j] = std::clamp(distance_to_leader * spiral_factor + leader_pos_[j],
+                                          lower_bound_vector_[j], upper_bound_vector_[j]);
                 }
             }
         }
 
-        for (auto &agent : positions_) {
-            for (size_t j = 0; j < agent.size(); j++) {
-                agent[j] = std::clamp(agent[j], lower_bound_vector_[j], upper_bound_vector_[j]);
-            }
-        }
         update_leader();
         convergence_curve_[it] = leader_score_;
     }

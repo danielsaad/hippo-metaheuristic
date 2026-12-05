@@ -1,6 +1,6 @@
 #include "reconfiguration_choice_diversity.hpp"
+#include "core/logging.hpp"
 #include <cmath>
-#include <print>
 
 double
 ReconfigurationChoiceDiversity::population_diversity(const vector<vector<double>> &population) {
@@ -38,14 +38,14 @@ ReconfigurationChoiceDiversity::apply(const vector<HomogeneousIsland> &islands) 
     size_t most_diverse_island = 0;
     double highest_diversity = -1.0;
     for (size_t i = 0; i < islands.size(); i++) {
-        const auto [population, fitness] = islands[i].optimizer_->get_population_and_fitness();
-        const double diversity = population_diversity(population);
+        const auto view = islands[i].optimizer_->get_population_view();
+        const double diversity = population_diversity(view.positions);
         if (diversity > highest_diversity) {
             highest_diversity = diversity;
             most_diverse_island = i;
         }
     }
-    std::println("Most diverse island {} (diversity {}) with optimizer type {}", most_diverse_island,
-                 highest_diversity, islands[most_diverse_island].optimizer_->get_optimizer_id());
+    logging::info("Most diverse island {} (diversity {}) with optimizer type {}", most_diverse_island,
+                  highest_diversity, islands[most_diverse_island].optimizer_->get_optimizer_id());
     return islands[most_diverse_island].optimizer_->clone();
 }

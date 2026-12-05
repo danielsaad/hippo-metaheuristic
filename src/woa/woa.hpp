@@ -1,6 +1,7 @@
 #ifndef WOA_HPP
 #define WOA_HPP
 
+#include "core/logging.hpp"
 #include "core/optimizer.hpp"
 #include "core/optimizer_factory.hpp"
 #include "core/problem.hpp"
@@ -16,15 +17,17 @@ class Woa : public OptimizerBase {
     Woa(uint32_t n_agents, uint32_t max_it, std::unique_ptr<ProblemBase> objective_function)
         : OptimizerBase(n_agents, max_it, std::move(objective_function)) {
         configure();
-        std::print(
+        logging::debug(
             "Initialized WOA with {} agents, max iterations: {}, first-dimension bounds: [{}, {}] on a "
-            "{}-dimensional problem\n",
+            "{}-dimensional problem",
             n_agents_, max_iterations_, lower_bound_, upper_bound_, objective_function_->n_dimensions());
-        std::cout.flush();
     }
 
     std::tuple<std::vector<std::vector<double>>, std::vector<double>>
     get_population_and_fitness() const override;
+
+    PopulationView
+    get_population_view() const override;
 
     virtual std::unique_ptr<OptimizerBase>
     clone() override;
@@ -37,6 +40,11 @@ class Woa : public OptimizerBase {
     void
     set_population_with_fitness(const std::vector<std::vector<double>> &population,
                                 const std::vector<double> &fitness) override;
+
+    void
+    replace_individuals(std::span<const size_t> indices,
+                        const std::vector<std::vector<double>> &migrants,
+                        std::span<const double> migrant_fitness) override;
 
     void
     run(bool initialize_flag = true) override;

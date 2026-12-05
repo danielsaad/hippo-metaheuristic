@@ -4,17 +4,86 @@
 #include <numbers>
 #include <stdexcept>
 
+namespace {
+
+constexpr double
+sq(double x) noexcept {
+    return x * x;
+}
+
+constexpr double
+pow4(double x) noexcept {
+    const double x2 = x * x;
+    return x2 * x2;
+}
+
+constexpr double
+pow6(double x) noexcept {
+    const double x2 = x * x;
+    return x2 * x2 * x2;
+}
+
+constexpr double
+pow_int(double base, size_t exp) noexcept {
+    double result = 1.0;
+    double cur = base;
+    size_t e = exp;
+    while (e > 0) {
+        if ((e & 1U) != 0U) {
+            result *= cur;
+        }
+        cur *= cur;
+        e >>= 1U;
+    }
+    return result;
+}
+
+constexpr double HARTMANN_A[4][6] = {
+    {10.0, 3.0, 17.0, 3.5, 1.7, 8.0},
+    {0.05, 10.0, 17.0, 0.1, 8.0, 14.0},
+    {3.0, 3.5, 1.7, 10.0, 17.0, 8.0},
+    {17.0, 8.0, 0.05, 10.0, 0.1, 14.0},
+};
+
+constexpr double HARTMANN_P[4][6] = {
+    {0.1312, 0.1696, 0.5569, 0.0124, 0.8283, 0.5886},
+    {0.2329, 0.4135, 0.8307, 0.3736, 0.1004, 0.9991},
+    {0.2348, 0.1451, 0.3522, 0.2883, 0.3047, 0.6650},
+    {0.4047, 0.8828, 0.8732, 0.5743, 0.1091, 0.0381},
+};
+
+constexpr double HARTMANN_C[4] = {1.0, 1.2, 3.0, 3.2};
+
+template <size_t Dimensions>
+double
+evaluate_hartmann(std::span<const double> x) noexcept {
+    double sum = 0.0;
+    for (size_t i = 0; i < 4; ++i) {
+        double exponent = 0.0;
+        for (size_t j = 0; j < Dimensions; ++j) {
+            exponent += HARTMANN_A[i][j] * sq(x[j] - HARTMANN_P[i][j]);
+        }
+        sum += HARTMANN_C[i] * std::exp(-exponent);
+    }
+    return -sum;
+}
+
+} // namespace
+
+// 1. Sphere
 SphereFunction::SphereFunction() {
     n_dimensions_ = 30;
     lowerbound_ = vd(n_dimensions_, -100.0);
     upperbound_ = vd(n_dimensions_, 100.0);
-    set_f([](const vd &x) {
-        double sum = 0.0;
-        for (double xi : x) {
-            sum += xi * xi;
-        }
-        return sum;
-    });
+}
+
+double
+SphereFunction::evaluate(std::span<const double> x) const {
+    double sum = 0.0;
+    for (double xi : x) {
+        sum += xi * xi;
+    }
+    return sum;
 }
 
 string
@@ -32,19 +101,22 @@ SphereFunction::clone() const {
     return std::make_unique<SphereFunction>(*this);
 }
 
+// 2. Rosenbrock
 RosenbrockFunction::RosenbrockFunction() {
     n_dimensions_ = 5;
     lowerbound_ = vd(n_dimensions_, -30.0);
     upperbound_ = vd(n_dimensions_, 30.0);
-    set_f([](const vd &x) {
-        double sum = 0.0;
-        for (size_t i = 0; i < x.size() - 1; i++) {
-            double term1 = 100.0 * (x[i + 1] - x[i] * x[i]) * (x[i + 1] - x[i] * x[i]);
-            double term2 = (1 - x[i]) * (1 - x[i]);
-            sum += term1 + term2;
-        }
-        return sum;
-    });
+}
+
+double
+RosenbrockFunction::evaluate(std::span<const double> x) const {
+    double sum = 0.0;
+    for (size_t i = 0; i + 1 < x.size(); ++i) {
+        const double diff1 = x[i + 1] - x[i] * x[i];
+        const double diff2 = 1.0 - x[i];
+        sum += 100.0 * diff1 * diff1 + diff2 * diff2;
+    }
+    return sum;
 }
 
 string
@@ -62,17 +134,21 @@ RosenbrockFunction::clone() const {
     return std::make_unique<RosenbrockFunction>(*this);
 }
 
+// 3. Rastrigin
 RastriginFunction::RastriginFunction() {
     n_dimensions_ = 30;
     lowerbound_ = vd(n_dimensions_, -5.12);
     upperbound_ = vd(n_dimensions_, 5.12);
-    set_f([](const vd &x) {
-        double sum = 10.0 * x.size();
-        for (double xi : x) {
-            sum += xi * xi - 10.0 * cos(2 * std::numbers::pi * xi);
-        }
-        return sum;
-    });
+}
+
+double
+RastriginFunction::evaluate(std::span<const double> x) const {
+    constexpr double two_pi = 2.0 * std::numbers::pi;
+    double sum = 10.0 * static_cast<double>(x.size());
+    for (double xi : x) {
+        sum += xi * xi - 10.0 * std::cos(two_pi * xi);
+    }
+    return sum;
 }
 
 string
@@ -90,19 +166,22 @@ RastriginFunction::clone() const {
     return std::make_unique<RastriginFunction>(*this);
 }
 
+// 4. Goldstein-Price
 GoldsteinPriceFunction::GoldsteinPriceFunction() {
     n_dimensions_ = 2;
     lowerbound_ = vd(n_dimensions_, -2.0);
     upperbound_ = vd(n_dimensions_, 2.0);
-    set_f([](const vd &v) {
-        double x = v[0];
-        double y = v[1];
-        double term1 =
-            1 + pow(x + y + 1, 2) * (19 - 14 * x + 3 * pow(x, 2) - 14 * y + 6 * x * y + 3 * pow(y, 2));
-        double term2 = 30 + pow(2 * x - 3 * y, 2) *
-                                (18 - 32 * x + 12 * pow(x, 2) + 48 * y - 36 * x * y + 27 * pow(y, 2));
-        return term1 * term2;
-    });
+}
+
+double
+GoldsteinPriceFunction::evaluate(std::span<const double> v) const {
+    const double x = v[0];
+    const double y = v[1];
+    const double term1 =
+        1.0 + sq(x + y + 1.0) * (19.0 - 14.0 * x + 3.0 * sq(x) - 14.0 * y + 6.0 * x * y + 3.0 * sq(y));
+    const double term2 = 30.0 + sq(2.0 * x - 3.0 * y) *
+                                    (18.0 - 32.0 * x + 12.0 * sq(x) + 48.0 * y - 36.0 * x * y + 27.0 * sq(y));
+    return term1 * term2;
 }
 
 string
@@ -120,17 +199,20 @@ GoldsteinPriceFunction::clone() const {
     return std::make_unique<GoldsteinPriceFunction>(*this);
 }
 
+// 5. Schwefel
 SchwefelFunction::SchwefelFunction() {
     n_dimensions_ = 30;
     lowerbound_ = vd(n_dimensions_, -500.0);
     upperbound_ = vd(n_dimensions_, 500.0);
-    set_f([](const vd &x) {
-        double sum = 0.0;
-        for (const auto xi : x) {
-            sum += xi * sin(sqrt(fabs(xi)));
-        }
-        return 418.9829 * x.size() - sum;
-    });
+}
+
+double
+SchwefelFunction::evaluate(std::span<const double> x) const {
+    double sum = 0.0;
+    for (double xi : x) {
+        sum += xi * std::sin(std::sqrt(std::fabs(xi)));
+    }
+    return 418.9829 * static_cast<double>(x.size()) - sum;
 }
 
 string
@@ -148,17 +230,20 @@ SchwefelFunction::clone() const {
     return std::make_unique<SchwefelFunction>(*this);
 }
 
+// 6. Schwefel 2.22
 Schwefel222Function::Schwefel222Function() {
     n_dimensions_ = 30;
     lowerbound_ = vd(n_dimensions_, -100.0);
     upperbound_ = vd(n_dimensions_, 100.0);
-    set_f([](const vd &x) {
-        double sum = 0.0;
-        for (double xi : x) {
-            sum += pow(floor(xi + 0.5), 2);
-        }
-        return sum;
-    });
+}
+
+double
+Schwefel222Function::evaluate(std::span<const double> x) const {
+    double sum = 0.0;
+    for (double xi : x) {
+        sum += sq(std::floor(xi + 0.5));
+    }
+    return sum;
 }
 
 string
@@ -176,14 +261,17 @@ Schwefel222Function::clone() const {
     return std::make_unique<Schwefel222Function>(*this);
 }
 
+// 7. Eason
 EasonFunction::EasonFunction() {
     n_dimensions_ = 2;
     lowerbound_ = vd(n_dimensions_, -100.0);
     upperbound_ = vd(n_dimensions_, 100.0);
-    set_f([](const vd &x) {
-        return -cos(x[0]) * cos(x[1]) *
-               exp(-(pow(x[0] - std::numbers::pi, 2) + pow(x[1] - std::numbers::pi, 2)));
-    });
+}
+
+double
+EasonFunction::evaluate(std::span<const double> x) const {
+    return -std::cos(x[0]) * std::cos(x[1]) *
+           std::exp(-(sq(x[0] - std::numbers::pi) + sq(x[1] - std::numbers::pi)));
 }
 
 string
@@ -202,20 +290,27 @@ EasonFunction::clone() const {
     return std::make_unique<EasonFunction>(*this);
 }
 
+// 8. Michalewicz
 MichalewiczFunction::MichalewiczFunction() {
     n_dimensions_ = 10;
     lowerbound_ = vd(n_dimensions_, 0.0);
     upperbound_ = vd(n_dimensions_, std::numbers::pi);
-    set_f([](const vd &x) {
-        double sum = 0.0;
-        double m = 10;
-        double i = 1;
-        for (const auto &xi : x) {
-            sum += sin(xi) * pow(sin((i * xi * xi) / std::numbers::pi), 2 * m);
-            i += 1;
-        }
-        return -sum;
-    });
+}
+
+double
+MichalewiczFunction::evaluate(std::span<const double> x) const {
+    constexpr double inv_pi = std::numbers::inv_pi;
+    double sum = 0.0;
+    double i = 1.0;
+    for (double xi : x) {
+        const double s = std::sin(i * xi * xi * inv_pi);
+        const double s2 = s * s;
+        const double s4 = s2 * s2;
+        const double s8 = s4 * s4;
+        sum += std::sin(xi) * (s8 * s8 * s4);
+        i += 1.0;
+    }
+    return -sum;
 }
 
 string
@@ -233,19 +328,22 @@ MichalewiczFunction::clone() const {
     return std::make_unique<MichalewiczFunction>(*this);
 }
 
+// 9. Hyper-Ellipsoid
 HyperEllipsoidFunction::HyperEllipsoidFunction() {
     n_dimensions_ = 30;
     lowerbound_ = vd(n_dimensions_, -5.12);
     upperbound_ = vd(n_dimensions_, 5.12);
-    set_f([](const vd &x) {
-        double sum = 0.0;
-        double i = 1;
-        for (const auto &xi : x) {
-            sum += (i * xi * xi);
-            i += 1;
-        }
-        return sum;
-    });
+}
+
+double
+HyperEllipsoidFunction::evaluate(std::span<const double> x) const {
+    double sum = 0.0;
+    double i = 1.0;
+    for (double xi : x) {
+        sum += i * xi * xi;
+        i += 1.0;
+    }
+    return sum;
 }
 
 string
@@ -263,21 +361,22 @@ HyperEllipsoidFunction::clone() const {
     return std::make_unique<HyperEllipsoidFunction>(*this);
 }
 
+// 10. Rotated Hyper-Ellipsoid
 RotatedHyperEllipsoidFunction::RotatedHyperEllipsoidFunction() {
     n_dimensions_ = 30;
     lowerbound_ = vd(n_dimensions_, -65.536);
     upperbound_ = vd(n_dimensions_, 65.536);
-    set_f([](const vd &x) {
-        double sum = 0.0;
-        for (size_t i = 0; i < x.size(); i++) {
-            double inner_sum = 0.0;
-            for (size_t j = 0; j <= i; j++) {
-                inner_sum += x[j] * x[j];
-            }
-            sum += inner_sum;
-        }
-        return sum;
-    });
+}
+
+double
+RotatedHyperEllipsoidFunction::evaluate(std::span<const double> x) const {
+    double sum = 0.0;
+    double inner_sum = 0.0;
+    for (double xi : x) {
+        inner_sum += xi * xi;
+        sum += inner_sum;
+    }
+    return sum;
 }
 
 string
@@ -295,24 +394,28 @@ RotatedHyperEllipsoidFunction::clone() const {
     return std::make_unique<RotatedHyperEllipsoidFunction>(*this);
 }
 
+// 11. Ackley
 AckleyFunction::AckleyFunction() {
     n_dimensions_ = 30;
     lowerbound_ = vd(n_dimensions_, -32.768);
     upperbound_ = vd(n_dimensions_, 32.768);
-    set_f([](const vd &x) {
-        double a = 20.0;
-        double b = 0.2;
-        double c = 2 * std::numbers::pi;
-        double sum1 = 0.0;
-        double sum2 = 0.0;
-        for (double xi : x) {
-            sum1 += xi * xi;
-            sum2 += cos(c * xi);
-        }
-        double term1 = -a * exp(-b * sqrt(sum1 / x.size()));
-        double term2 = -exp(sum2 / x.size());
-        return term1 + term2 + a + exp(1);
-    });
+}
+
+double
+AckleyFunction::evaluate(std::span<const double> x) const {
+    constexpr double a = 20.0;
+    constexpr double b = 0.2;
+    constexpr double c = 2.0 * std::numbers::pi;
+    double sum1 = 0.0;
+    double sum2 = 0.0;
+    for (double xi : x) {
+        sum1 += xi * xi;
+        sum2 += std::cos(c * xi);
+    }
+    const double inv_n = 1.0 / static_cast<double>(x.size());
+    const double term1 = -a * std::exp(-b * std::sqrt(sum1 * inv_n));
+    const double term2 = -std::exp(sum2 * inv_n);
+    return term1 + term2 + a + std::numbers::e;
 }
 
 string
@@ -330,19 +433,22 @@ AckleyFunction::clone() const {
     return std::make_unique<AckleyFunction>(*this);
 }
 
+// 12. Griewank
 GriewankFunction::GriewankFunction() {
     n_dimensions_ = 30;
     lowerbound_ = vd(n_dimensions_, -600.0);
     upperbound_ = vd(n_dimensions_, 600.0);
-    set_f([](const vd &x) {
-        double sum = 0.0;
-        double prod = 1.0;
-        for (size_t i = 0; i < x.size(); i++) {
-            sum += (x[i] * x[i]) / 4000.0;
-            prod *= cos(x[i] / sqrt(i + 1));
-        }
-        return sum - prod + 1.0;
-    });
+}
+
+double
+GriewankFunction::evaluate(std::span<const double> x) const {
+    double sum = 0.0;
+    double prod = 1.0;
+    for (size_t i = 0; i < x.size(); ++i) {
+        sum += (x[i] * x[i]) / 4000.0;
+        prod *= std::cos(x[i] / std::sqrt(static_cast<double>(i + 1)));
+    }
+    return sum - prod + 1.0;
 }
 
 string
@@ -360,19 +466,22 @@ GriewankFunction::clone() const {
     return std::make_unique<GriewankFunction>(*this);
 }
 
+// 13. Branin
 BraninFunction::BraninFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = {-5, 0};
-    upperbound_ = {10, 15};
-    set_f([](const vd &x) {
-        double a = 1.0;
-        double b = 5.1 / (4 * std::numbers::pi * std::numbers::pi);
-        double c = 5.0 / std::numbers::pi;
-        double r = 6.0;
-        double s = 10.0;
-        double t = 1.0 / (8 * std::numbers::pi);
-        return a * pow(x[1] - b * x[0] * x[0] + c * x[0] - r, 2) + s * (1 - t) * cos(x[0]) + s;
-    });
+    lowerbound_ = {-5.0, 0.0};
+    upperbound_ = {10.0, 15.0};
+}
+
+double
+BraninFunction::evaluate(std::span<const double> x) const {
+    constexpr double a = 1.0;
+    constexpr double b = 5.1 / (4.0 * std::numbers::pi * std::numbers::pi);
+    constexpr double c = 5.0 / std::numbers::pi;
+    constexpr double r = 6.0;
+    constexpr double s = 10.0;
+    constexpr double t = 1.0 / (8.0 * std::numbers::pi);
+    return a * sq(x[1] - b * x[0] * x[0] + c * x[0] - r) + s * (1.0 - t) * std::cos(x[0]) + s;
 }
 
 string
@@ -390,15 +499,20 @@ BraninFunction::clone() const {
     return std::make_unique<BraninFunction>(*this);
 }
 
+// 14. Six-Hump Camel
 SixHumpCamelFunction::SixHumpCamelFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = {-3, -2};
-    upperbound_ = {3, 2};
-    set_f([](const vd &x) {
-        double x1 = x[0];
-        double x2 = x[1];
-        return (4 - 2.1 * x1 * x1 + (pow(x1, 4)) / 3) * x1 * x1 + x1 * x2 + (-4 + 4 * x2 * x2) * x2 * x2;
-    });
+    lowerbound_ = {-3.0, -2.0};
+    upperbound_ = {3.0, 2.0};
+}
+
+double
+SixHumpCamelFunction::evaluate(std::span<const double> x) const {
+    const double x1 = x[0];
+    const double x2 = x[1];
+    const double x1_sq = x1 * x1;
+    const double x2_sq = x2 * x2;
+    return (4.0 - 2.1 * x1_sq + (x1_sq * x1_sq) / 3.0) * x1_sq + x1 * x2 + (-4.0 + 4.0 * x2_sq) * x2_sq;
 }
 
 string
@@ -416,14 +530,16 @@ SixHumpCamelFunction::clone() const {
     return std::make_unique<SixHumpCamelFunction>(*this);
 }
 
-
+// 15. Bukin N. 6
 BukinN6Function::BukinN6Function() {
-    lowerbound_ = {-15, -3};
-    upperbound_ = {-5, 3};
-    n_dimensions_ = lowerbound_.size();
-    set_f([](const vd &x) {
-            return 100 * sqrt(fabs(x[1] - 0.01 * x[0] * x[0])) + 0.01 * fabs(x[0] + 10);
-        });
+    lowerbound_ = {-15.0, -3.0};
+    upperbound_ = {-5.0, 3.0};
+    n_dimensions_ = static_cast<uint32_t>(lowerbound_.size());
+}
+
+double
+BukinN6Function::evaluate(std::span<const double> x) const {
+    return 100.0 * std::sqrt(std::fabs(x[1] - 0.01 * x[0] * x[0])) + 0.01 * std::fabs(x[0] + 10.0);
 }
 
 string
@@ -441,14 +557,17 @@ BukinN6Function::clone() const {
     return std::make_unique<BukinN6Function>(*this);
 }
 
+// 16. Cross-in-Tray
 CrossInTrayFunction::CrossInTrayFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            double e = exp(fabs(100 - sqrt(x[0] * x[0] + x[1] * x[1]) / std::numbers::pi));
-            return -0.0001 * pow(fabs(sin(x[0]) * sin(x[1]) * e) + 1, 0.1);
-        });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+CrossInTrayFunction::evaluate(std::span<const double> x) const {
+    const double e = std::exp(std::fabs(100.0 - std::sqrt(x[0] * x[0] + x[1] * x[1]) * std::numbers::inv_pi));
+    return -0.0001 * std::pow(std::fabs(std::sin(x[0]) * std::sin(x[1]) * e) + 1.0, 0.1);
 }
 
 string
@@ -466,14 +585,17 @@ CrossInTrayFunction::clone() const {
     return std::make_unique<CrossInTrayFunction>(*this);
 }
 
+// 17. Drop-Wave
 DropWaveFunction::DropWaveFunction() {
     n_dimensions_ = 2;
     lowerbound_ = vd(n_dimensions_, -5.12);
     upperbound_ = vd(n_dimensions_, 5.12);
-    set_f([](const vd &x) {
-            double r = x[0] * x[0] + x[1] * x[1];
-            return -(1 + cos(12 * sqrt(r))) / (0.5 * r + 2);
-        });
+}
+
+double
+DropWaveFunction::evaluate(std::span<const double> x) const {
+    const double r = x[0] * x[0] + x[1] * x[1];
+    return -(1.0 + std::cos(12.0 * std::sqrt(r))) / (0.5 * r + 2.0);
 }
 
 string
@@ -491,14 +613,17 @@ DropWaveFunction::clone() const {
     return std::make_unique<DropWaveFunction>(*this);
 }
 
+// 18. Eggholder
 EggholderFunction::EggholderFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -512);
-    upperbound_ = vd(n_dimensions_, 512);
-    set_f([](const vd &x) {
-            return -(x[1] + 47) * sin(sqrt(fabs(x[1] + x[0] / 2 + 47))) -
-                   x[0] * sin(sqrt(fabs(x[0] - x[1] - 47)));
-        });
+    lowerbound_ = vd(n_dimensions_, -512.0);
+    upperbound_ = vd(n_dimensions_, 512.0);
+}
+
+double
+EggholderFunction::evaluate(std::span<const double> x) const {
+    return -(x[1] + 47.0) * std::sin(std::sqrt(std::fabs(x[1] + x[0] * 0.5 + 47.0))) -
+           x[0] * std::sin(std::sqrt(std::fabs(x[0] - x[1] - 47.0)));
 }
 
 string
@@ -516,11 +641,16 @@ EggholderFunction::clone() const {
     return std::make_unique<EggholderFunction>(*this);
 }
 
+// 19. Gramacy & Lee (2012)
 GramacyLeeFunction::GramacyLeeFunction() {
     n_dimensions_ = 1;
     lowerbound_ = vd(n_dimensions_, 0.5);
     upperbound_ = vd(n_dimensions_, 2.5);
-    set_f([](const vd &x) { return sin(10 * std::numbers::pi * x[0]) / (2 * x[0]) + pow(x[0] - 1, 4); });
+}
+
+double
+GramacyLeeFunction::evaluate(std::span<const double> x) const {
+    return std::sin(10.0 * std::numbers::pi * x[0]) / (2.0 * x[0]) + pow4(x[0] - 1.0);
 }
 
 string
@@ -538,14 +668,17 @@ GramacyLeeFunction::clone() const {
     return std::make_unique<GramacyLeeFunction>(*this);
 }
 
+// 20. Holder Table
 HolderTableFunction::HolderTableFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            return -fabs(sin(x[0]) * cos(x[1]) *
-                         exp(fabs(1 - sqrt(x[0] * x[0] + x[1] * x[1]) / std::numbers::pi)));
-        });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+HolderTableFunction::evaluate(std::span<const double> x) const {
+    return -std::fabs(std::sin(x[0]) * std::cos(x[1]) *
+                      std::exp(std::fabs(1.0 - std::sqrt(x[0] * x[0] + x[1] * x[1]) * std::numbers::inv_pi)));
 }
 
 string
@@ -563,19 +696,23 @@ HolderTableFunction::clone() const {
     return std::make_unique<HolderTableFunction>(*this);
 }
 
+// 21. Langermann
 LangermannFunction::LangermannFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, 0);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            const double c[] = {1, 2, 5, 2, 3};
-            const double a[][2] = {{3, 5}, {5, 2}, {2, 1}, {1, 4}, {7, 9}};
-            double sum = 0;
-            for (int i = 0; i < 5; i++)
-                sum += c[i] * exp(-(pow(x[0] - a[i][0], 2) + pow(x[1] - a[i][1], 2)) / std::numbers::pi) *
-                       cos(std::numbers::pi * (pow(x[0] - a[i][0], 2) + pow(x[1] - a[i][1], 2)));
-            return -sum;
-        });
+    lowerbound_ = vd(n_dimensions_, 0.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+LangermannFunction::evaluate(std::span<const double> x) const {
+    static constexpr double c[5] = {1.0, 2.0, 5.0, 2.0, 3.0};
+    static constexpr double a[5][2] = {{3.0, 5.0}, {5.0, 2.0}, {2.0, 1.0}, {1.0, 4.0}, {7.0, 9.0}};
+    double sum = 0.0;
+    for (int i = 0; i < 5; ++i) {
+        const double d2 = sq(x[0] - a[i][0]) + sq(x[1] - a[i][1]);
+        sum += c[i] * std::exp(-d2 * std::numbers::inv_pi) * std::cos(std::numbers::pi * d2);
+    }
+    return -sum;
 }
 
 string
@@ -593,18 +730,24 @@ LangermannFunction::clone() const {
     return std::make_unique<LangermannFunction>(*this);
 }
 
+// 22. Levy
 LevyFunction::LevyFunction() {
     n_dimensions_ = 30;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            auto w = [&](size_t i) { return 1 + (x[i] - 1) / 4; };
-            double sum = sin(std::numbers::pi * w(0)) * sin(std::numbers::pi * w(0));
-            for (size_t i = 0; i + 1 < x.size(); i++)
-                sum += pow(w(i) - 1, 2) * (1 + 10 * pow(sin(std::numbers::pi * w(i) + 1), 2));
-            return sum +
-                   pow(w(x.size() - 1) - 1, 2) * (1 + pow(sin(2 * std::numbers::pi * w(x.size() - 1)), 2));
-        });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+LevyFunction::evaluate(std::span<const double> x) const {
+    auto w = [&](size_t i) { return 1.0 + (x[i] - 1.0) * 0.25; };
+    const double w0 = w(0);
+    double sum = sq(std::sin(std::numbers::pi * w0));
+    for (size_t i = 0; i + 1 < x.size(); ++i) {
+        const double wi = w(i);
+        sum += sq(wi - 1.0) * (1.0 + 10.0 * sq(std::sin(std::numbers::pi * wi + 1.0)));
+    }
+    const double wn = w(x.size() - 1);
+    return sum + sq(wn - 1.0) * (1.0 + sq(std::sin(2.0 * std::numbers::pi * wn)));
 }
 
 string
@@ -622,15 +765,18 @@ LevyFunction::clone() const {
     return std::make_unique<LevyFunction>(*this);
 }
 
+// 23. Levy N. 13
 LevyN13Function::LevyN13Function() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            return pow(sin(3 * std::numbers::pi * x[0]), 2) +
-                   pow(x[0] - 1, 2) * (1 + pow(sin(3 * std::numbers::pi * x[1]), 2)) +
-                   pow(x[1] - 1, 2) * (1 + pow(sin(2 * std::numbers::pi * x[1]), 2));
-        });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+LevyN13Function::evaluate(std::span<const double> x) const {
+    return sq(std::sin(3.0 * std::numbers::pi * x[0])) +
+           sq(x[0] - 1.0) * (1.0 + sq(std::sin(3.0 * std::numbers::pi * x[1]))) +
+           sq(x[1] - 1.0) * (1.0 + sq(std::sin(2.0 * std::numbers::pi * x[1])));
 }
 
 string
@@ -648,16 +794,19 @@ LevyN13Function::clone() const {
     return std::make_unique<LevyN13Function>(*this);
 }
 
+// 24. Schaeffer N. 2
 SchaefferN2Function::SchaefferN2Function() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -100);
-    upperbound_ = vd(n_dimensions_, 100);
-    set_f([](const vd &x) {
-            double r = x[0] * x[0] + x[1] * x[1];
-            double radius = sqrt(r);
-            double value = pow(sin(radius), 2) - 0.5;
-            return 0.5 + value / pow(1 + 0.001 * r, 2);
-        });
+    lowerbound_ = vd(n_dimensions_, -100.0);
+    upperbound_ = vd(n_dimensions_, 100.0);
+}
+
+double
+SchaefferN2Function::evaluate(std::span<const double> x) const {
+    const double r = x[0] * x[0] + x[1] * x[1];
+    const double radius = std::sqrt(r);
+    const double value = sq(std::sin(radius)) - 0.5;
+    return 0.5 + value / sq(1.0 + 0.001 * r);
 }
 
 string
@@ -675,16 +824,19 @@ SchaefferN2Function::clone() const {
     return std::make_unique<SchaefferN2Function>(*this);
 }
 
+// 25. Schaeffer N. 4
 SchaefferN4Function::SchaefferN4Function() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -100);
-    upperbound_ = vd(n_dimensions_, 100);
-    set_f([](const vd &x) {
-            double r = x[0] * x[0] + x[1] * x[1];
-            double radius = sqrt(r);
-            double value = pow(sin(cos(radius)), 2) - 0.5;
-            return 0.5 + value / pow(1 + 0.001 * r, 2);
-        });
+    lowerbound_ = vd(n_dimensions_, -100.0);
+    upperbound_ = vd(n_dimensions_, 100.0);
+}
+
+double
+SchaefferN4Function::evaluate(std::span<const double> x) const {
+    const double r = x[0] * x[0] + x[1] * x[1];
+    const double radius = std::sqrt(r);
+    const double value = sq(std::sin(std::cos(radius))) - 0.5;
+    return 0.5 + value / sq(1.0 + 0.001 * r);
 }
 
 string
@@ -702,17 +854,22 @@ SchaefferN4Function::clone() const {
     return std::make_unique<SchaefferN4Function>(*this);
 }
 
+// 26. Shubert
 ShubertFunction::ShubertFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            double p[2]{};
-            for (int d = 0; d < 2; d++)
-                for (int i = 1; i <= 5; i++)
-                    p[d] += i * cos((i + 1) * x[d] + i);
-            return p[0] * p[1];
-        });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+ShubertFunction::evaluate(std::span<const double> x) const {
+    double p0 = 0.0;
+    double p1 = 0.0;
+    for (int i = 1; i <= 5; ++i) {
+        p0 += i * std::cos((i + 1) * x[0] + i);
+        p1 += i * std::cos((i + 1) * x[1] + i);
+    }
+    return p0 * p1;
 }
 
 string
@@ -730,14 +887,17 @@ ShubertFunction::clone() const {
     return std::make_unique<ShubertFunction>(*this);
 }
 
+// 27. Bohachevsky
 BohachevskyFunction::BohachevskyFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -100);
-    upperbound_ = vd(n_dimensions_, 100);
-    set_f([](const vd &x) {
-            return x[0] * x[0] + 2 * x[1] * x[1] - 0.3 * cos(3 * std::numbers::pi * x[0]) -
-                   0.4 * cos(4 * std::numbers::pi * x[1]) + 0.7;
-        });
+    lowerbound_ = vd(n_dimensions_, -100.0);
+    upperbound_ = vd(n_dimensions_, 100.0);
+}
+
+double
+BohachevskyFunction::evaluate(std::span<const double> x) const {
+    return x[0] * x[0] + 2.0 * x[1] * x[1] - 0.3 * std::cos(3.0 * std::numbers::pi * x[0]) -
+           0.4 * std::cos(4.0 * std::numbers::pi * x[1]) + 0.7;
 }
 
 string
@@ -755,22 +915,26 @@ BohachevskyFunction::clone() const {
     return std::make_unique<BohachevskyFunction>(*this);
 }
 
+// 28. Perm 0,d,beta
 Perm0DBetaFunction::Perm0DBetaFunction() {
     n_dimensions_ = 4;
-    lowerbound_ = vd(n_dimensions_, -4);
-    upperbound_ = vd(n_dimensions_, 4);
-    set_f([](const vd &x) {
-            const double beta = 10;
-            double outer = 0;
-            for (size_t i = 1; i <= x.size(); i++) {
-                double inner = 0;
-                for (size_t j = 1; j <= x.size(); j++) {
-                    inner += (pow(j, i) + beta) * (pow(x[j - 1] / j, i) - 1.0);
-                }
-                outer += inner * inner;
-            }
-            return outer;
-        });
+    lowerbound_ = vd(n_dimensions_, -4.0);
+    upperbound_ = vd(n_dimensions_, 4.0);
+}
+
+double
+Perm0DBetaFunction::evaluate(std::span<const double> x) const {
+    constexpr double beta = 10.0;
+    double outer = 0.0;
+    for (size_t i = 1; i <= x.size(); ++i) {
+        double inner = 0.0;
+        for (size_t j = 1; j <= x.size(); ++j) {
+            const double jd = static_cast<double>(j);
+            inner += (pow_int(jd, i) + beta) * (pow_int(x[j - 1] / jd, i) - 1.0);
+        }
+        outer += inner * inner;
+    }
+    return outer;
 }
 
 string
@@ -788,16 +952,20 @@ Perm0DBetaFunction::clone() const {
     return std::make_unique<Perm0DBetaFunction>(*this);
 }
 
+// 29. Sum of Different Powers
 SumDifferentPowersFunction::SumDifferentPowersFunction() {
     n_dimensions_ = 30;
-    lowerbound_ = vd(n_dimensions_, -1);
-    upperbound_ = vd(n_dimensions_, 1);
-    set_f([](const vd &x) {
-            double s = 0;
-            for (size_t i = 0; i < x.size(); i++)
-                s += pow(fabs(x[i]), double(i + 2));
-            return s;
-        });
+    lowerbound_ = vd(n_dimensions_, -1.0);
+    upperbound_ = vd(n_dimensions_, 1.0);
+}
+
+double
+SumDifferentPowersFunction::evaluate(std::span<const double> x) const {
+    double s = 0.0;
+    for (size_t i = 0; i < x.size(); ++i) {
+        s += pow_int(std::fabs(x[i]), i + 2);
+    }
+    return s;
 }
 
 string
@@ -815,16 +983,20 @@ SumDifferentPowersFunction::clone() const {
     return std::make_unique<SumDifferentPowersFunction>(*this);
 }
 
+// 30. Sum Squares
 SumSquaresFunction::SumSquaresFunction() {
     n_dimensions_ = 30;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            double s = 0;
-            for (size_t i = 0; i < x.size(); i++)
-                s += (i + 1) * x[i] * x[i];
-            return s;
-        });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+SumSquaresFunction::evaluate(std::span<const double> x) const {
+    double s = 0.0;
+    for (size_t i = 0; i < x.size(); ++i) {
+        s += static_cast<double>(i + 1) * x[i] * x[i];
+    }
+    return s;
 }
 
 string
@@ -842,18 +1014,23 @@ SumSquaresFunction::clone() const {
     return std::make_unique<SumSquaresFunction>(*this);
 }
 
+// 31. Trid
 TridFunction::TridFunction() {
     n_dimensions_ = 6;
-    lowerbound_ = vd(n_dimensions_, -36);
-    upperbound_ = vd(n_dimensions_, 36);
-    set_f([](const vd &x) {
-            double s = 0;
-            for (double v : x)
-                s += pow(v - 1, 2);
-            for (size_t i = 1; i < x.size(); i++)
-                s -= x[i] * x[i - 1];
-            return s;
-        });
+    lowerbound_ = vd(n_dimensions_, -36.0);
+    upperbound_ = vd(n_dimensions_, 36.0);
+}
+
+double
+TridFunction::evaluate(std::span<const double> x) const {
+    double s = 0.0;
+    for (double v : x) {
+        s += sq(v - 1.0);
+    }
+    for (size_t i = 1; i < x.size(); ++i) {
+        s -= x[i] * x[i - 1];
+    }
+    return s;
 }
 
 string
@@ -871,11 +1048,16 @@ TridFunction::clone() const {
     return std::make_unique<TridFunction>(*this);
 }
 
+// 32. Booth
 BoothFunction::BoothFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) { return pow(x[0] + 2 * x[1] - 7, 2) + pow(2 * x[0] + x[1] - 5, 2); });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+BoothFunction::evaluate(std::span<const double> x) const {
+    return sq(x[0] + 2.0 * x[1] - 7.0) + sq(2.0 * x[0] + x[1] - 5.0);
 }
 
 string
@@ -893,11 +1075,16 @@ BoothFunction::clone() const {
     return std::make_unique<BoothFunction>(*this);
 }
 
+// 33. Matyas
 MatyasFunction::MatyasFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) { return 0.26 * (x[0] * x[0] + x[1] * x[1]) - 0.48 * x[0] * x[1]; });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+MatyasFunction::evaluate(std::span<const double> x) const {
+    return 0.26 * (x[0] * x[0] + x[1] * x[1]) - 0.48 * x[0] * x[1];
 }
 
 string
@@ -915,13 +1102,16 @@ MatyasFunction::clone() const {
     return std::make_unique<MatyasFunction>(*this);
 }
 
+// 34. McCormick
 McCormickFunction::McCormickFunction() {
-    lowerbound_ = {-1.5, -3};
-    upperbound_ = {4, 4};
-    n_dimensions_ = lowerbound_.size();
-    set_f([](const vd &x) {
-            return sin(x[0] + x[1]) + pow(x[0] - x[1], 2) - 1.5 * x[0] + 2.5 * x[1] + 1;
-        });
+    lowerbound_ = {-1.5, -3.0};
+    upperbound_ = {4.0, 4.0};
+    n_dimensions_ = static_cast<uint32_t>(lowerbound_.size());
+}
+
+double
+McCormickFunction::evaluate(std::span<const double> x) const {
+    return std::sin(x[0] + x[1]) + sq(x[0] - x[1]) - 1.5 * x[0] + 2.5 * x[1] + 1.0;
 }
 
 string
@@ -939,21 +1129,28 @@ McCormickFunction::clone() const {
     return std::make_unique<McCormickFunction>(*this);
 }
 
+// 35. Power Sum
 PowerSumFunction::PowerSumFunction() {
     n_dimensions_ = 4;
-    lowerbound_ = vd(n_dimensions_, 0);
-    upperbound_ = vd(n_dimensions_, 4);
-    set_f([](const vd &x) {
-            const double b[] = {8, 18, 44, 114};
-            double s = 0;
-            for (size_t k = 1; k <= 4; k++) {
-                double t = 0;
-                for (double v : x)
-                    t += pow(v, double(k));
-                s += pow(t - b[k - 1], 2);
-            }
-            return s;
-        });
+    lowerbound_ = vd(n_dimensions_, 0.0);
+    upperbound_ = vd(n_dimensions_, 4.0);
+}
+
+double
+PowerSumFunction::evaluate(std::span<const double> x) const {
+    static constexpr double b[4] = {8.0, 18.0, 44.0, 114.0};
+    double t1 = 0.0;
+    double t2 = 0.0;
+    double t3 = 0.0;
+    double t4 = 0.0;
+    for (double v : x) {
+        const double v2 = v * v;
+        t1 += v;
+        t2 += v2;
+        t3 += v2 * v;
+        t4 += v2 * v2;
+    }
+    return sq(t1 - b[0]) + sq(t2 - b[1]) + sq(t3 - b[2]) + sq(t4 - b[3]);
 }
 
 string
@@ -971,18 +1168,23 @@ PowerSumFunction::clone() const {
     return std::make_unique<PowerSumFunction>(*this);
 }
 
+// 36. Zakharov
 ZakharovFunction::ZakharovFunction() {
     n_dimensions_ = 30;
-    lowerbound_ = vd(n_dimensions_, -5);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            double s = 0, w = 0;
-            for (size_t i = 0; i < x.size(); i++) {
-                s += x[i] * x[i];
-                w += 0.5 * (i + 1) * x[i];
-            }
-            return s + w * w + pow(w, 4);
-        });
+    lowerbound_ = vd(n_dimensions_, -5.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+ZakharovFunction::evaluate(std::span<const double> x) const {
+    double s = 0.0;
+    double w = 0.0;
+    for (size_t i = 0; i < x.size(); ++i) {
+        s += x[i] * x[i];
+        w += 0.5 * static_cast<double>(i + 1) * x[i];
+    }
+    const double w2 = w * w;
+    return s + w2 + w2 * w2;
 }
 
 string
@@ -1000,13 +1202,17 @@ ZakharovFunction::clone() const {
     return std::make_unique<ZakharovFunction>(*this);
 }
 
+// 37. Three-Hump Camel
 ThreeHumpCamelFunction::ThreeHumpCamelFunction() {
     n_dimensions_ = 2;
-    lowerbound_ = vd(n_dimensions_, -5);
-    upperbound_ = vd(n_dimensions_, 5);
-    set_f([](const vd &x) {
-            return 2 * x[0] * x[0] - 1.05 * pow(x[0], 4) + pow(x[0], 6) / 6 + x[0] * x[1] + x[1] * x[1];
-        });
+    lowerbound_ = vd(n_dimensions_, -5.0);
+    upperbound_ = vd(n_dimensions_, 5.0);
+}
+
+double
+ThreeHumpCamelFunction::evaluate(std::span<const double> x) const {
+    const double x0_sq = x[0] * x[0];
+    return 2.0 * x0_sq - 1.05 * x0_sq * x0_sq + (x0_sq * x0_sq * x0_sq) / 6.0 + x[0] * x[1] + x[1] * x[1];
 }
 
 string
@@ -1024,16 +1230,20 @@ ThreeHumpCamelFunction::clone() const {
     return std::make_unique<ThreeHumpCamelFunction>(*this);
 }
 
+// 38. Dixon-Price
 DixonPriceFunction::DixonPriceFunction() {
     n_dimensions_ = 30;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            double s = pow(x[0] - 1, 2);
-            for (size_t i = 1; i < x.size(); i++)
-                s += (i + 1) * pow(2 * x[i] * x[i] - x[i - 1], 2);
-            return s;
-        });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+DixonPriceFunction::evaluate(std::span<const double> x) const {
+    double s = sq(x[0] - 1.0);
+    for (size_t i = 1; i < x.size(); ++i) {
+        s += static_cast<double>(i + 1) * sq(2.0 * x[i] * x[i] - x[i - 1]);
+    }
+    return s;
 }
 
 string
@@ -1051,18 +1261,22 @@ DixonPriceFunction::clone() const {
     return std::make_unique<DixonPriceFunction>(*this);
 }
 
+// 39. De Jong N. 5
 DeJongN5Function::DeJongN5Function() {
     n_dimensions_ = 2;
     lowerbound_ = vd(n_dimensions_, -65.536);
     upperbound_ = vd(n_dimensions_, 65.536);
-    set_f([](const vd &x) {
-            double s = 0;
-            for (int i = 0; i < 25; i++) {
-                int a = i % 5 - 2, b = i / 5 - 2;
-                s += 1.0 / (i + 1 + pow(x[0] - a, 6) + pow(x[1] - b, 6));
-            }
-            return 1.0 / (0.002 + s);
-        });
+}
+
+double
+DeJongN5Function::evaluate(std::span<const double> x) const {
+    double s = 0.0;
+    for (int i = 0; i < 25; ++i) {
+        const double a = static_cast<double>(i % 5 - 2);
+        const double b = static_cast<double>(i / 5 - 2);
+        s += 1.0 / (static_cast<double>(i + 1) + pow6(x[0] - a) + pow6(x[1] - b));
+    }
+    return 1.0 / (0.002 + s);
 }
 
 string
@@ -1080,14 +1294,18 @@ DeJongN5Function::clone() const {
     return std::make_unique<DeJongN5Function>(*this);
 }
 
+// 40. Beale
 BealeFunction::BealeFunction() {
     n_dimensions_ = 2;
     lowerbound_ = vd(n_dimensions_, -4.5);
     upperbound_ = vd(n_dimensions_, 4.5);
-    set_f([](const vd &x) {
-            return pow(1.5 - x[0] + x[0] * x[1], 2) + pow(2.25 - x[0] + x[0] * x[1] * x[1], 2) +
-                   pow(2.625 - x[0] + x[0] * pow(x[1], 3), 2);
-        });
+}
+
+double
+BealeFunction::evaluate(std::span<const double> x) const {
+    const double y = x[1];
+    const double y2 = y * y;
+    return sq(1.5 - x[0] + x[0] * y) + sq(2.25 - x[0] + x[0] * y2) + sq(2.625 - x[0] + x[0] * y2 * y);
 }
 
 string
@@ -1105,15 +1323,18 @@ BealeFunction::clone() const {
     return std::make_unique<BealeFunction>(*this);
 }
 
+// 41. Colville
 ColvilleFunction::ColvilleFunction() {
     n_dimensions_ = 4;
-    lowerbound_ = vd(n_dimensions_, -10);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            return 100 * pow(x[0] * x[0] - x[1], 2) + pow(x[0] - 1, 2) + pow(x[2] - 1, 2) +
-                   90 * pow(x[2] * x[2] - x[3], 2) + 10.1 * (pow(x[1] - 1, 2) + pow(x[3] - 1, 2)) +
-                   19.8 * (x[1] - 1) * (x[3] - 1);
-        });
+    lowerbound_ = vd(n_dimensions_, -10.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+ColvilleFunction::evaluate(std::span<const double> x) const {
+    return 100.0 * sq(x[0] * x[0] - x[1]) + sq(x[0] - 1.0) + sq(x[2] - 1.0) +
+           90.0 * sq(x[2] * x[2] - x[3]) + 10.1 * (sq(x[1] - 1.0) + sq(x[3] - 1.0)) +
+           19.8 * (x[1] - 1.0) * (x[3] - 1.0);
 }
 
 string
@@ -1131,11 +1352,16 @@ ColvilleFunction::clone() const {
     return std::make_unique<ColvilleFunction>(*this);
 }
 
+// 42. Forrester et al. (2008)
 ForresterFunction::ForresterFunction() {
     n_dimensions_ = 1;
-    lowerbound_ = vd(n_dimensions_, 0);
-    upperbound_ = vd(n_dimensions_, 1);
-    set_f([](const vd &x) { return pow(6 * x[0] - 2, 2) * sin(12 * x[0] - 4); });
+    lowerbound_ = vd(n_dimensions_, 0.0);
+    upperbound_ = vd(n_dimensions_, 1.0);
+}
+
+double
+ForresterFunction::evaluate(std::span<const double> x) const {
+    return sq(6.0 * x[0] - 2.0) * std::sin(12.0 * x[0] - 4.0);
 }
 
 string
@@ -1153,30 +1379,18 @@ ForresterFunction::clone() const {
     return std::make_unique<ForresterFunction>(*this);
 }
 
+// 43. Hartmann 3-D
 Hartmann3DFunction::Hartmann3DFunction() {
-    constexpr size_t dimensions = 3;
-    constexpr double a[4][6] = {{10, 3, 17, 3.5, 1.7, 8},
-                                  {0.05, 10, 17, 0.1, 8, 14},
-                                  {3, 3.5, 1.7, 10, 17, 8},
-                                  {17, 8, 0.05, 10, 0.1, 14}};
-    constexpr double p[4][6] = {{0.1312, 0.1696, 0.5569, 0.0124, 0.8283, 0.5886},
-                                  {0.2329, 0.4135, 0.8307, 0.3736, 0.1004, 0.9991},
-                                  {0.2348, 0.1451, 0.3522, 0.2883, 0.3047, 0.6650},
-                                  {0.4047, 0.8828, 0.8732, 0.5743, 0.1091, 0.0381}};
-    constexpr double c[] = {1, 1.2, 3, 3.2};
-    n_dimensions_ = dimensions;
-    lowerbound_ = vd(dimensions, 0);
-    upperbound_ = vd(dimensions, 1);
-    set_f([=](const vd &x) {
-        double sum = 0;
-        for (size_t i = 0; i < 4; ++i) {
-            double exponent = 0;
-            for (size_t j = 0; j < dimensions; ++j) exponent += a[i][j] * pow(x[j] - p[i][j], 2);
-            sum += c[i] * exp(-exponent);
-        }
-        return -sum;
-    });
+    n_dimensions_ = 3;
+    lowerbound_ = vd(n_dimensions_, 0.0);
+    upperbound_ = vd(n_dimensions_, 1.0);
 }
+
+double
+Hartmann3DFunction::evaluate(std::span<const double> x) const {
+    return evaluate_hartmann<3>(x);
+}
+
 string
 Hartmann3DFunction::name() const {
     return "Hartmann 3-D Function";
@@ -1192,30 +1406,18 @@ Hartmann3DFunction::clone() const {
     return std::make_unique<Hartmann3DFunction>(*this);
 }
 
+// 44. Hartmann 4-D
 Hartmann4DFunction::Hartmann4DFunction() {
-    constexpr size_t dimensions = 4;
-    constexpr double a[4][6] = {{10, 3, 17, 3.5, 1.7, 8},
-                                  {0.05, 10, 17, 0.1, 8, 14},
-                                  {3, 3.5, 1.7, 10, 17, 8},
-                                  {17, 8, 0.05, 10, 0.1, 14}};
-    constexpr double p[4][6] = {{0.1312, 0.1696, 0.5569, 0.0124, 0.8283, 0.5886},
-                                  {0.2329, 0.4135, 0.8307, 0.3736, 0.1004, 0.9991},
-                                  {0.2348, 0.1451, 0.3522, 0.2883, 0.3047, 0.6650},
-                                  {0.4047, 0.8828, 0.8732, 0.5743, 0.1091, 0.0381}};
-    constexpr double c[] = {1, 1.2, 3, 3.2};
-    n_dimensions_ = dimensions;
-    lowerbound_ = vd(dimensions, 0);
-    upperbound_ = vd(dimensions, 1);
-    set_f([=](const vd &x) {
-        double sum = 0;
-        for (size_t i = 0; i < 4; ++i) {
-            double exponent = 0;
-            for (size_t j = 0; j < dimensions; ++j) exponent += a[i][j] * pow(x[j] - p[i][j], 2);
-            sum += c[i] * exp(-exponent);
-        }
-        return -sum;
-    });
+    n_dimensions_ = 4;
+    lowerbound_ = vd(n_dimensions_, 0.0);
+    upperbound_ = vd(n_dimensions_, 1.0);
 }
+
+double
+Hartmann4DFunction::evaluate(std::span<const double> x) const {
+    return evaluate_hartmann<4>(x);
+}
+
 string
 Hartmann4DFunction::name() const {
     return "Hartmann 4-D Function";
@@ -1231,30 +1433,18 @@ Hartmann4DFunction::clone() const {
     return std::make_unique<Hartmann4DFunction>(*this);
 }
 
+// 45. Hartmann 6-D
 Hartmann6DFunction::Hartmann6DFunction() {
-    constexpr size_t dimensions = 6;
-    constexpr double a[4][6] = {{10, 3, 17, 3.5, 1.7, 8},
-                                  {0.05, 10, 17, 0.1, 8, 14},
-                                  {3, 3.5, 1.7, 10, 17, 8},
-                                  {17, 8, 0.05, 10, 0.1, 14}};
-    constexpr double p[4][6] = {{0.1312, 0.1696, 0.5569, 0.0124, 0.8283, 0.5886},
-                                  {0.2329, 0.4135, 0.8307, 0.3736, 0.1004, 0.9991},
-                                  {0.2348, 0.1451, 0.3522, 0.2883, 0.3047, 0.6650},
-                                  {0.4047, 0.8828, 0.8732, 0.5743, 0.1091, 0.0381}};
-    constexpr double c[] = {1, 1.2, 3, 3.2};
-    n_dimensions_ = dimensions;
-    lowerbound_ = vd(dimensions, 0);
-    upperbound_ = vd(dimensions, 1);
-    set_f([=](const vd &x) {
-        double sum = 0;
-        for (size_t i = 0; i < 4; ++i) {
-            double exponent = 0;
-            for (size_t j = 0; j < dimensions; ++j) exponent += a[i][j] * pow(x[j] - p[i][j], 2);
-            sum += c[i] * exp(-exponent);
-        }
-        return -sum;
-    });
+    n_dimensions_ = 6;
+    lowerbound_ = vd(n_dimensions_, 0.0);
+    upperbound_ = vd(n_dimensions_, 1.0);
 }
+
+double
+Hartmann6DFunction::evaluate(std::span<const double> x) const {
+    return evaluate_hartmann<6>(x);
+}
+
 string
 Hartmann6DFunction::name() const {
     return "Hartmann 6-D Function";
@@ -1270,22 +1460,26 @@ Hartmann6DFunction::clone() const {
     return std::make_unique<Hartmann6DFunction>(*this);
 }
 
+// 46. Perm d,beta
 PermDBetaFunction::PermDBetaFunction() {
     n_dimensions_ = 4;
-    lowerbound_ = vd(n_dimensions_, -4);
-    upperbound_ = vd(n_dimensions_, 4);
-    set_f([](const vd &x) {
-            const double beta = 10;
-            double outer = 0;
-            for (size_t i = 1; i <= x.size(); i++) {
-                double inner = 0;
-                for (size_t j = 1; j <= x.size(); j++) {
-                    inner += (j + beta) * (pow(x[j - 1], i) - pow(1.0 / j, i));
-                }
-                outer += inner * inner;
-            }
-            return outer;
-        });
+    lowerbound_ = vd(n_dimensions_, -4.0);
+    upperbound_ = vd(n_dimensions_, 4.0);
+}
+
+double
+PermDBetaFunction::evaluate(std::span<const double> x) const {
+    constexpr double beta = 10.0;
+    double outer = 0.0;
+    for (size_t i = 1; i <= x.size(); ++i) {
+        double inner = 0.0;
+        for (size_t j = 1; j <= x.size(); ++j) {
+            const double jd = static_cast<double>(j);
+            inner += (jd + beta) * (pow_int(x[j - 1], i) - pow_int(1.0 / jd, i));
+        }
+        outer += inner * inner;
+    }
+    return outer;
 }
 
 string
@@ -1303,24 +1497,30 @@ PermDBetaFunction::clone() const {
     return std::make_unique<PermDBetaFunction>(*this);
 }
 
+// 47. Shekel
 ShekelFunction::ShekelFunction() {
     n_dimensions_ = 4;
-    lowerbound_ = vd(n_dimensions_, 0);
-    upperbound_ = vd(n_dimensions_, 10);
-    set_f([](const vd &x) {
-            const double a[10][4] = {{4, 4, 4, 4}, {1, 1, 1, 1},    {8, 8, 8, 8}, {6, 6, 6, 6},
-                                     {3, 7, 3, 7}, {2, 9, 2, 9},    {5, 5, 3, 3}, {8, 1, 8, 1},
-                                     {6, 2, 6, 2}, {7, 3.6, 7, 3.6}};
-            const double c[] = {0.1, 0.2, 0.2, 0.4, 0.4, 0.6, 0.3, 0.7, 0.5, 0.5};
-            double s = 0;
-            for (int i = 0; i < 10; i++) {
-                double q = c[i];
-                for (int j = 0; j < 4; j++)
-                    q += pow(x[j] - a[i][j], 2);
-                s -= 1 / q;
-            }
-            return s;
-        });
+    lowerbound_ = vd(n_dimensions_, 0.0);
+    upperbound_ = vd(n_dimensions_, 10.0);
+}
+
+double
+ShekelFunction::evaluate(std::span<const double> x) const {
+    static constexpr double a[10][4] = {
+        {4.0, 4.0, 4.0, 4.0}, {1.0, 1.0, 1.0, 1.0}, {8.0, 8.0, 8.0, 8.0}, {6.0, 6.0, 6.0, 6.0},
+        {3.0, 7.0, 3.0, 7.0}, {2.0, 9.0, 2.0, 9.0}, {5.0, 5.0, 3.0, 3.0}, {8.0, 1.0, 8.0, 1.0},
+        {6.0, 2.0, 6.0, 2.0}, {7.0, 3.6, 7.0, 3.6},
+    };
+    static constexpr double c[10] = {0.1, 0.2, 0.2, 0.4, 0.4, 0.6, 0.3, 0.7, 0.5, 0.5};
+    double s = 0.0;
+    for (int i = 0; i < 10; ++i) {
+        double q = c[i];
+        for (int j = 0; j < 4; ++j) {
+            q += sq(x[j] - a[i][j]);
+        }
+        s -= 1.0 / q;
+    }
+    return s;
 }
 
 string
@@ -1338,14 +1538,17 @@ ShekelFunction::clone() const {
     return std::make_unique<ShekelFunction>(*this);
 }
 
+// 48. Powell
 PowellFunction::PowellFunction() {
     n_dimensions_ = 4;
-    lowerbound_ = vd(n_dimensions_, -4);
-    upperbound_ = vd(n_dimensions_, 5);
-    set_f([](const vd &x) {
-            return pow(x[0] + 10 * x[1], 2) + 5 * pow(x[2] - x[3], 2) + pow(x[1] - 2 * x[2], 4) +
-                   10 * pow(x[0] - x[3], 4);
-        });
+    lowerbound_ = vd(n_dimensions_, -4.0);
+    upperbound_ = vd(n_dimensions_, 5.0);
+}
+
+double
+PowellFunction::evaluate(std::span<const double> x) const {
+    return sq(x[0] + 10.0 * x[1]) + 5.0 * sq(x[2] - x[3]) + pow4(x[1] - 2.0 * x[2]) +
+           10.0 * pow4(x[0] - x[3]);
 }
 
 string
@@ -1363,16 +1566,20 @@ PowellFunction::clone() const {
     return std::make_unique<PowellFunction>(*this);
 }
 
+// 49. Styblinski-Tang
 StyblinskiTangFunction::StyblinskiTangFunction() {
     n_dimensions_ = 30;
-    lowerbound_ = vd(n_dimensions_, -5);
-    upperbound_ = vd(n_dimensions_, 5);
-    set_f([](const vd &x) {
-            double s = 0;
-            for (double v : x)
-                s += pow(v, 4) - 16 * v * v + 5 * v;
-            return s / 2;
-        });
+    lowerbound_ = vd(n_dimensions_, -5.0);
+    upperbound_ = vd(n_dimensions_, 5.0);
+}
+
+double
+StyblinskiTangFunction::evaluate(std::span<const double> x) const {
+    double s = 0.0;
+    for (double v : x) {
+        s += pow4(v) - 16.0 * v * v + 5.0 * v;
+    }
+    return s * 0.5;
 }
 
 string

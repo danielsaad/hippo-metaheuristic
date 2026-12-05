@@ -12,29 +12,23 @@ class ReplaceWorst : public ReplacePolicyInterface {
     ReplaceWorst() = default;
     virtual void apply(HomogeneousIsland &island, const vector<vector<double>> &migrants,
                        const vector<double> &fitness) override {
-        auto [p, f] = island.optimizer_->get_population_and_fitness();
-        // Sort population and fitness based on fitness values
-        std::vector<size_t> idx(p.size());
+        const auto view = island.optimizer_->get_population_view();
+        const size_t pop_size = view.fitness.size();
+        const size_t k = std::min({migrants.size(), fitness.size(), pop_size});
+        if (k == 0) {
+            return;
+        }
+
+        // Partition the k worst (largest fitness) indices to the front in O(n).
+        std::vector<size_t> idx(pop_size);
         std::iota(idx.begin(), idx.end(), 0);
-
-        std::ranges::sort(idx, {}, [&](size_t i) { return f[i]; });
-
-        std::vector<std::vector<double>> new_population;
-        std::vector<double> new_fitness;
-
-        for (auto i : idx) {
-            new_population.push_back(std::move(p[i]));
-            new_fitness.push_back(f[i]);
+        if (k < pop_size) {
+            std::nth_element(idx.begin(), idx.begin() + static_cast<std::ptrdiff_t>(k), idx.end(),
+                             [&](size_t a, size_t b) { return view.fitness[a] > view.fitness[b]; });
         }
-        p = std::move(new_population);
-        f = std::move(new_fitness);
-        // Replace the worst individuals with the migrants
-        for (size_t i = 0; i < migrants.size(); ++i) {
-            p[p.size() - 1 - i] = migrants[i];
-            f[f.size() - 1 - i] = fitness[i];
-        }
-        // Update the island's population and fitness
-        island.optimizer_->set_population_with_fitness(p, f);
+
+        island.optimizer_->replace_individuals(std::span<const size_t>(idx.data(), k), migrants,
+                                               std::span<const double>(fitness.data(), k));
     }
 };
 

@@ -20,12 +20,11 @@ ReconfigurationReconfigureStagnated::apply(HomogeneousIsland &island,
     const bool is_stagnated =
         island.convergence_curve_[n - n_last_generations_] - island.convergence_curve_[n - 1] < threshold_;
     if (is_stagnated) {
-        auto [population, fitness] = island.optimizer_->get_population_and_fitness();
-        auto [best_solution, best_fitness] = island.optimizer_->get_best_solution();
+        const auto view = island.optimizer_->get_population_view();
+        new_optimizer->set_population_with_fitness(view.positions, view.fitness);
+        new_optimizer->update_best_solution(island.best_solution_, island.best_fitness_);
+        new_optimizer->update_best_solution(island.optimizer_->best_solution(), island.optimizer_->best_fitness());
         island.set_optimizer(std::move(new_optimizer));
-        island.optimizer_->set_population_with_fitness(population, fitness);
-        island.optimizer_->update_best_solution(island.best_solution_, island.best_fitness_);
-        island.optimizer_->update_best_solution(best_solution, best_fitness);
     }
     return is_stagnated;
 }

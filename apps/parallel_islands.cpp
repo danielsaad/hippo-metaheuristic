@@ -1,4 +1,5 @@
 #include "benchmark/benchmark_function_factory.hpp"
+#include "core/logging.hpp"
 #include "core/optimizer_factory.hpp"
 #include "parallel-islands/parallel_island_manager.hpp"
 #include "parallel-islands/parallel_island_runner.hpp"
@@ -166,6 +167,13 @@ main(int argc, char **argv) {
     parser.add_argument("--reconfiguration-choice")
         .help("optimizer choice policy for reconfiguration: best, worst, diversity, or random")
         .default_value(std::string("best"));
+    parser.add_argument("--log-level")
+        .help("logging verbosity: off, error, warn, info, or debug")
+        .default_value(std::string("info"));
+    parser.add_argument("--quiet", "-q")
+        .help("shorthand for --log-level off")
+        .default_value(false)
+        .implicit_value(true);
 
     try {
         parser.parse_args(argc, argv);
@@ -197,6 +205,8 @@ main(int argc, char **argv) {
     const auto reconfiguration_choice = parser.get<std::string>("--reconfiguration-choice");
     const size_t stagnation_generations = parser.get<size_t>("--stg-gen");
     const double stagnation_threshold = parser.get<double>("--stg-threshold");
+    const auto log_level_name = parser.get<std::string>("--log-level");
+    const bool quiet = parser.get<bool>("--quiet");
 
     if (function_type < 1 or function_type > 49 or (n_gwo > 0 and gwo_agents == 0) or
         (n_ho > 0 and ho_agents == 0) or (n_woa > 0 and woa_agents == 0) or n_generations == 0 or
@@ -218,6 +228,12 @@ main(int argc, char **argv) {
         std::cerr << "--stg-gen must be at least 2 and --stg-threshold must be non-negative.\n";
         return 1;
     }
+    const auto parsed_log_level = logging::parse_level(log_level_name);
+    if (!parsed_log_level.has_value()) {
+        std::cerr << "Unsupported --log-level value. Expected one of: off, error, warn, info, debug.\n";
+        return 1;
+    }
+    logging::set_level(quiet ? logging::Level::Off : *parsed_log_level);
 
     const size_t island_count = n_gwo + n_ho + n_woa + n_shade;
     std::vector<HomogeneousIsland> islands;
