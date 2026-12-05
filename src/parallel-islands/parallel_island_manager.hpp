@@ -90,16 +90,22 @@ class ParallelIslandManager {
      * @brief Configure the topology of the islands.
      */
     void
-    configure_topology();
+    configure_topology(const vector<HomogeneousIsland> &islands);
+
+    /**
+     * @brief Notify the topology policy after island reconfiguration; returns true if topology changed.
+     */
+    bool
+    update_topology_after_reconfiguration(const vector<HomogeneousIsland> &islands);
 
     /**
      * @brief Get the neighbors object
      *
      * @param u
-     * @return vector<size_t>
+     * @return const vector<size_t> &
      */
-    vector<size_t>
-    get_neighbors(size_t u);
+    const vector<size_t> &
+    get_neighbors(size_t u) const;
 
   private:
     std::unique_ptr<TopologyPolicyInterface> _topology_policy;

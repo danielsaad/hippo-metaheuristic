@@ -19,7 +19,8 @@ main(int argc, char **argv) {
         "Run a population of optimizer islands with configurable migration and reconfiguration.");
     parser.add_epilog(
         "Policy values:\n"
-        "  --topology: graph (all islands connected) or tree (binary tree)\n"
+        "  --topology: graph (all islands connected), tree (binary tree), or k-partite (islands\n"
+        "    connected iff they run different optimizers)\n"
         "  --selection: bwr (best, worst, and random migrants)\n"
         "  --replacement: worst (replace the receiving island's worst candidates)\n"
         "  --reconfiguration: stagnated or none\n"
@@ -145,7 +146,7 @@ main(int argc, char **argv) {
         .default_value(size_t{60})
         .scan<'i', size_t>();
     parser.add_argument("--topology")
-        .help("island topology: graph or tree")
+        .help("island topology: graph, tree, or k-partite")
         .default_value(std::string("graph"));
     parser.add_argument("--selection")
         .help("migration selection policy: bwr")
@@ -217,8 +218,8 @@ main(int argc, char **argv) {
                "SHADE islands need at least 4 agents; and at least one optimizer is required.\n";
         return 1;
     }
-    if ((topology != "graph" and topology != "tree") or selection != "bwr" or replacement != "worst" or
-        (reconfiguration != "none" and reconfiguration != "stagnated") or
+    if ((topology != "graph" and topology != "tree" and topology != "k-partite") or selection != "bwr" or
+        replacement != "worst" or (reconfiguration != "none" and reconfiguration != "stagnated") or
         (reconfiguration_choice != "best" and reconfiguration_choice != "worst" and
          reconfiguration_choice != "diversity" and reconfiguration_choice != "random")) {
         std::cerr << "Unsupported policy value. See --help for available policies.\n";
@@ -256,8 +257,10 @@ main(int argc, char **argv) {
     std::unique_ptr<TopologyPolicyInterface> topology_policy;
     if (topology == "graph") {
         topology_policy = std::make_unique<TopologyCompleteGraph>(islands);
-    } else {
+    } else if (topology == "tree") {
         topology_policy = std::make_unique<TopologyCompleteTree>(islands);
+    } else {
+        topology_policy = std::make_unique<TopologyCompleteKPartiteGraph>(islands);
     }
     std::unique_ptr<ReconfigurationPolicyInterface> reconfiguration_policy;
     if (reconfiguration == "stagnated") {

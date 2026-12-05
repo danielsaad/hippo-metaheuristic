@@ -3,12 +3,12 @@
 
 TopologyCompleteTree::TopologyCompleteTree(const vector<HomogeneousIsland> &islands)
     : TopologyPolicyInterface(islands) {
-    configure_topology();
+    configure_topology(islands);
 }
 
-void TopologyCompleteTree::configure_topology() {
-    graph_.clear();
-    graph_.resize(n_islands_);
+void TopologyCompleteTree::configure_topology(const vector<HomogeneousIsland> &islands) {
+    n_islands_ = islands.size();
+    graph_.assign(n_islands_, {});
     for (size_t i = 0; i < n_islands_; ++i) {
         size_t l = 2 * i + 1;   // left child
         size_t r = l + 1;       // right child

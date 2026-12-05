@@ -9,13 +9,17 @@ class TopologyPolicyInterface {
   public:
     TopologyPolicyInterface(const vector<HomogeneousIsland> &islands);
     virtual ~TopologyPolicyInterface() = default;
-    virtual void configure_topology() = 0;
+    virtual void configure_topology(const vector<HomogeneousIsland> &islands) = 0;
+    virtual bool
+    on_reconfiguration(const vector<HomogeneousIsland> &islands) {
+        (void)islands;
+        return false;
+    }
 
-    vector<size_t> get_neighbors(size_t u) const;
+    const vector<size_t> &get_neighbors(size_t u) const;
 
   protected:
     size_t n_islands_;
-    const vector<HomogeneousIsland> &islands_;
     std::vector<std::vector<size_t>> graph_;
 };
 

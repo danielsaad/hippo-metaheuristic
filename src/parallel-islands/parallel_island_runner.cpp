@@ -62,16 +62,21 @@ ParallelIslandRunner::run() {
 
         if (reconfiguration_flag) {
             auto new_optimizer = manager_.choose_optimizer_for_reconfiguration(islands_);
+            bool any_reconfigured = false;
 
             for (size_t i = 0; i < n_threads_; i++) {
                 int old_type = islands_[i].optimizer_->get_optimizer_id();
                 auto result = manager_.reconfigure_island(islands_[i], new_optimizer->clone());
                 if (result) {
+                    any_reconfigured = true;
                     logging::info("Island {} reconfigured from optimizer type {} with new optimizer type {}", i,
                                   old_type, new_optimizer->get_optimizer_id());
                 } else {
                     logging::info("Island {} not reconfigured: type {}", i, old_type);
                 }
+            }
+            if (any_reconfigured && manager_.update_topology_after_reconfiguration(islands_)) {
+                logging::debug("Rebuilt island topology after reconfiguration");
             }
         }
         if (migration_flag) {

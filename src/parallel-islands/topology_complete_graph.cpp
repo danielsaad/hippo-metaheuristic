@@ -2,13 +2,12 @@
 
 TopologyCompleteGraph::TopologyCompleteGraph(const vector<HomogeneousIsland> &islands)
     : TopologyPolicyInterface(islands) {
-    configure_topology();
+    configure_topology(islands);
 }
-#include "topology_complete_graph.hpp"
 
-void TopologyCompleteGraph::configure_topology() {
-    graph_.clear();
-    graph_.resize(n_islands_);
+void TopologyCompleteGraph::configure_topology(const vector<HomogeneousIsland> &islands) {
+    n_islands_ = islands.size();
+    graph_.assign(n_islands_, {});
     for (size_t i = 0; i < n_islands_; ++i) {
         for (size_t j = i + 1; j < n_islands_; ++j) {
             graph_[i].push_back(j);

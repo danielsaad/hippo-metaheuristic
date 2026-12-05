@@ -28,11 +28,16 @@ ParallelIslandManager::choose_optimizer_for_reconfiguration(const std::vector<Ho
 }
 
 void
-ParallelIslandManager::configure_topology() {
-    _topology_policy->configure_topology();
+ParallelIslandManager::configure_topology(const vector<HomogeneousIsland> &islands) {
+    _topology_policy->configure_topology(islands);
 }
 
-vector<size_t>
-ParallelIslandManager::get_neighbors(size_t u) {
+bool
+ParallelIslandManager::update_topology_after_reconfiguration(const vector<HomogeneousIsland> &islands) {
+    return _topology_policy->on_reconfiguration(islands);
+}
+
+const vector<size_t> &
+ParallelIslandManager::get_neighbors(size_t u) const {
     return _topology_policy->get_neighbors(u);
 }

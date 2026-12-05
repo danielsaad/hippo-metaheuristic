@@ -23,6 +23,7 @@
 
 // Topology
 #include "topology_complete_graph.hpp"
+#include "topology_complete_k_partite_graph.hpp"
 #include "topology_complete_tree.hpp"
 #include "topology_policy_interface.hpp"
 

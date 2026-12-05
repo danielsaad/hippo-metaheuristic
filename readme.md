@@ -78,7 +78,7 @@ case-sensitive strings.
 | `--gwo-iterations` | `60` | Maximum optimizer iterations for each GWO island. |
 | `--ho-iterations` | `60` | Maximum optimizer iterations for each HO island. |
 | `--woa-iterations` | `60` | Maximum optimizer iterations for each WOA island. |
-| `--topology` | `graph` | Island connections: `graph` connects every island to every other island; `tree` connects islands in a binary-tree arrangement. |
+| `--topology` | `graph` | Island connections: `graph` connects every island to every other island; `tree` connects islands in a binary-tree arrangement; `k-partite` connects two islands if and only if they run different optimizers (and dynamically updates after reconfiguration). |
 | `--selection` | `bwr` | Migrant selection policy. `bwr` selects the best, worst, and one random candidate from the migration pool. |
 | `--replacement` | `worst` | Island replacement policy. `worst` replaces the receiving island's worst candidates with migrants. |
 | `--reconfiguration` | `stagnated` | Reconfiguration policy: `stagnated` changes an island's optimizer when it stagnates; `none` disables optimizer reconfiguration. |

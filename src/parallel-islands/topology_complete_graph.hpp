@@ -5,7 +5,7 @@
 class TopologyCompleteGraph : public TopologyPolicyInterface {
   public:
     TopologyCompleteGraph(const vector<HomogeneousIsland> &islands);
-    void configure_topology() override;
+    void configure_topology(const vector<HomogeneousIsland> &islands) override;
 };
 
 #endif

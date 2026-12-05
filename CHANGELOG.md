@@ -5,6 +5,18 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-05
+
+### Added
+- **Dynamic K-partite island topology (`src/parallel-islands/topology_complete_k_partite_graph.*`, `apps/parallel_islands.cpp`, `readme.md`):** Added `TopologyCompleteKPartiteGraph` (`--topology k-partite`), connecting two islands if and only if they run different optimizers and rebuilding edges dynamically whenever reconfiguration changes an island's optimizer.
+- **Reconfiguration topology hook (`src/parallel-islands/topology_policy_interface.hpp`, `src/parallel-islands/parallel_island_manager.*`, `src/parallel-islands/parallel_island_runner.cpp`):** Added `TopologyPolicyInterface::on_reconfiguration(islands)` (default no-op returning `false` for static topologies like `graph` and `tree`, overridden by dynamic topologies).
+
+### Changed
+- **Zero-copy neighbor lookup (`src/parallel-islands/topology_policy_interface.*`, `src/parallel-islands/parallel_island_manager.*`):** `get_neighbors()` now returns `const vector<size_t> &` instead of copying the adjacency list.
+
+### Fixed
+- **Dangling topology reference (`src/parallel-islands/topology_policy_interface.*`):** Removed the `islands_` reference member (which referenced a moved-from vector after `ParallelIslandRunner` construction) and passed `const vector<HomogeneousIsland> &` explicitly to `configure_topology()` and `on_reconfiguration()`.
+
 ## [1.1.0] - 2026-12-05
 
 ### Added
