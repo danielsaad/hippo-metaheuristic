@@ -12,7 +12,7 @@
  * @brief Configuration for timing-based optimizer iteration calibration.
  */
 struct CalibrationConfig {
-    int function_type = SPHERE;
+    BenchmarkSpec function_spec{};
     std::size_t n_agents = 30;
     std::size_t base_iterations = 60;
     std::size_t n_runs = 5;
@@ -50,7 +50,7 @@ class OptimizerCalibrator {
     /**
      * @brief Calibrate the given list of optimizers (defaults to HO, WOA, GWO, SHADE).
      */
-    std::vector<OptimizerCalibrationEntry>
+    [[nodiscard]] std::vector<OptimizerCalibrationEntry>
     calibrate(const std::vector<int> &optimizer_types = default_optimizer_types()) const;
 
     /**
@@ -80,9 +80,10 @@ class OptimizerCalibrator {
   private:
     CalibrationConfig config_;
 
-    double measure_optimizer_ms(int optimizer_type) const;
+    [[nodiscard]] double measure_optimizer_ms(int optimizer_type, const ProblemBase &prototype_problem) const;
 
-    void validate_config(const std::vector<int> &optimizer_types) const;
+    [[nodiscard]] std::unique_ptr<BenchmarkFunctionBase>
+    validate_config(const std::vector<int> &optimizer_types) const;
 };
 
 #endif // OPTIMIZER_CALIBRATOR_HPP

@@ -17,8 +17,7 @@ ParallelIslandRunner::ParallelIslandRunner(size_t n_threads, std::vector<Homogen
     : n_threads_(n_threads), n_generations_(n_generations), migration_rate_(migration_rate),
       reconfiguration_rate_(reconfiguration_rate), islands_(std::move(islands)) {};
 
-void
-ParallelIslandRunner::run() {
+void ParallelIslandRunner::run() {
     const size_t hw_threads = std::max<size_t>(1, std::thread::hardware_concurrency());
     const size_t worker_count = std::min(n_threads_, hw_threads);
     BS::thread_pool pool(worker_count);
@@ -69,8 +68,8 @@ ParallelIslandRunner::run() {
                 auto result = manager_.reconfigure_island(islands_[i], new_optimizer->clone());
                 if (result) {
                     any_reconfigured = true;
-                    logging::info("Island {} reconfigured from optimizer type {} with new optimizer type {}", i,
-                                  old_type, new_optimizer->get_optimizer_id());
+                    logging::info("Island {} reconfigured from optimizer type {} with new optimizer type {}",
+                                  i, old_type, new_optimizer->get_optimizer_id());
                 } else {
                     logging::info("Island {} not reconfigured: type {}", i, old_type);
                 }
@@ -88,6 +87,11 @@ ParallelIslandRunner::run() {
                 const auto view = islands_[i].optimizer_->get_population_view();
                 const PopulationPoolRef pool_ref{&view.positions, &view.fitness};
                 for (auto v : manager_.get_neighbors(i)) {
+                    if (not manager_.should_migrate(islands_[i], islands_[v])) {
+                        logging::debug(
+                            "Skipping migration from island {} to island {} (disallowed by policy)", i, v);
+                        continue;
+                    }
                     logging::debug("Puting individuals from {} into {} pool", i, v);
                     incoming_pools[v].push_back(pool_ref);
                 }
@@ -96,23 +100,25 @@ ParallelIslandRunner::run() {
             // Select all migrants before mutating any island (simultaneous migration).
             vector<tuple<vector<vector<double>>, vector<double>>> selected_migrants(n_threads_);
             for (size_t i = 0; i < n_threads_; i++) {
+                if (incoming_pools[i].empty()) {
+                    continue;
+                }
                 selected_migrants[i] = manager_.select_individuals(incoming_pools[i]);
             }
             for (size_t i = 0; i < n_threads_; i++) {
                 const auto &[p, f] = selected_migrants[i];
+                if (p.empty()) {
+                    continue;
+                }
                 manager_.replace_individuals(islands_[i], p, f);
             }
         }
     }
 }
 
-void
-ParallelIslandRunner::set_manager(ParallelIslandManager &&manager) {
-    manager_ = std::move(manager);
-}
+void ParallelIslandRunner::set_manager(ParallelIslandManager &&manager) { manager_ = std::move(manager); }
 
-void
-ParallelIslandRunner::save_data() {
+void ParallelIslandRunner::save_data() {
     rapidcsv::Document doc("", rapidcsv::LabelParams(0, -1));
 
     doc.SetColumnName(0, "gen");

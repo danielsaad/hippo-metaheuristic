@@ -20,7 +20,7 @@ double compute_median(std::vector<double> samples) {
 
 } // namespace
 
-OptimizerCalibrator::OptimizerCalibrator(CalibrationConfig config) : config_(config) {}
+OptimizerCalibrator::OptimizerCalibrator(CalibrationConfig config) : config_(std::move(config)) {}
 
 std::vector<int> OptimizerCalibrator::default_optimizer_types() { return {HO, WOA, GWO, SHADE}; }
 
@@ -67,15 +67,17 @@ std::size_t OptimizerCalibrator::compute_corrected_iterations(std::size_t base_i
     return rounded > 1 ? static_cast<std::size_t>(rounded) : std::size_t{1};
 }
 
-void OptimizerCalibrator::validate_config(const std::vector<int> &optimizer_types) const {
+std::unique_ptr<BenchmarkFunctionBase>
+OptimizerCalibrator::validate_config(const std::vector<int> &optimizer_types) const {
     if (config_.n_agents == 0 or config_.base_iterations == 0 or config_.n_runs == 0) {
         throw std::invalid_argument("Agents, base iterations, and runs must all be positive");
     }
     if (optimizer_types.empty()) {
         throw std::invalid_argument("At least one optimizer type is required for calibration");
     }
-    if (BenchmarkFunctionFactory::create(config_.function_type) == nullptr) {
-        throw std::invalid_argument("Invalid benchmark function type for calibration");
+    auto objective_function = BenchmarkFunctionFactory::create(config_.function_spec);
+    if (objective_function == nullptr) {
+        throw std::invalid_argument("Invalid benchmark function specification for calibration");
     }
     for (const int optimizer_type : optimizer_types) {
         if (optimizer_type == SHADE and config_.n_agents < 4) {
@@ -83,13 +85,14 @@ void OptimizerCalibrator::validate_config(const std::vector<int> &optimizer_type
         }
         (void)optimizer_name(optimizer_type);
     }
+    return objective_function;
 }
 
-double OptimizerCalibrator::measure_optimizer_ms(int optimizer_type) const {
+double OptimizerCalibrator::measure_optimizer_ms(int optimizer_type,
+                                                 const ProblemBase &prototype_problem) const {
     const logging::ScopedQuiet quiet_guard(true);
-    auto objective_function = BenchmarkFunctionFactory::create(config_.function_type);
     auto optimizer = OptimizerFactory::create(optimizer_type, config_.n_agents, config_.base_iterations,
-                                              std::move(objective_function));
+                                              prototype_problem.clone());
     if (optimizer == nullptr) {
         throw std::invalid_argument("Failed to create optimizer for calibration");
     }
@@ -111,14 +114,14 @@ double OptimizerCalibrator::measure_optimizer_ms(int optimizer_type) const {
 
 std::vector<OptimizerCalibrationEntry>
 OptimizerCalibrator::calibrate(const std::vector<int> &optimizer_types) const {
-    validate_config(optimizer_types);
+    const auto prototype_problem = validate_config(optimizer_types);
 
     std::vector<OptimizerCalibrationEntry> entries;
     entries.reserve(optimizer_types.size());
     double slowest_ms = 0.0;
 
     for (const int optimizer_type : optimizer_types) {
-        const double elapsed_ms = measure_optimizer_ms(optimizer_type);
+        const double elapsed_ms = measure_optimizer_ms(optimizer_type, *prototype_problem);
         slowest_ms = std::max(slowest_ms, elapsed_ms);
         entries.push_back(OptimizerCalibrationEntry{
             .optimizer_type = optimizer_type,

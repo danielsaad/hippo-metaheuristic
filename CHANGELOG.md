@@ -5,6 +5,26 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-10
+
+### Added
+- **Benchmark specification parser & factory (`src/benchmark/benchmark_spec.*`, `src/benchmark/benchmark_function_factory.*`):** Added `BenchmarkSuite`, `BenchmarkSpec`, `parse_benchmark_spec()`, `format_benchmark_spec()`, and `BenchmarkFunctionFactory::create(const BenchmarkSpec &)` supporting `classic:<1-49>` (plus backward-compatible numeric `1`–`49`), `cec2017:f<1-30>`, `cec2022:f<1-12>`, and `bbob:f<1-24>` (with `coco:` alias), along with per-suite dimension and instance validation.
+- **CEC 2017 & CEC 2022 benchmark suites (`src/benchmark/cec/*`, `third_party/cec2017/`, `third_party/cec2022/`):** Implemented all 30 CEC 2017 functions (F1–F30, with a runtime deprecation warning for F2) and all 12 CEC 2022 functions (F1–F12) covering basic, hybrid, and composition functions, thread-safe cached data loading (`load_cec_transform_data`), and vendored `input_data/` files.
+- **BBOB / COCO noiseless benchmark suite (`src/benchmark/bbob/*`):** Added native C++23 implementations of all 24 BBOB/COCO noiseless functions (f1–f24) with deterministic COCO RNG, rotation, shift, and conditioning transforms for arbitrary dimensions $D \ge 2$ and instances $\ge 1$.
+- **Known optimum metadata across all suites (`src/benchmark/benchmark_functions.*`, `src/benchmark/cec/*`, `src/benchmark/bbob/*`):** Added `optimum_value()` and `optimum_position()` to `BenchmarkFunctionBase` and populated exact known optimum values and positions for all 49 classical functions as well as CEC 2017, CEC 2022, and BBOB.
+- **Island migration eligibility policy (`src/parallel-islands/island_migration_*`, `src/parallel-islands/parallel_island_manager.*`, `src/parallel-islands/parallel_island_runner.cpp`, `apps/parallel_islands.cpp`, `readme.md`):** Added `IslandMigrationPolicyInterface`, `IslandMigrationAllowAll`, and `IslandMigrationDifferentOptimizer`, integrated into `ParallelIslandRunner` and exposed via `--migration-policy <all|different-optimizer>` (default `all`).
+- **GoogleTest unit test suite & `make test` target (`test/test_benchmark_suites.cpp`, `test/test_island_migration_policy.cpp`, `Makefile`, `readme.md`):** Added GoogleTest-based verification (using vendored `third_party/googletest/`) covering benchmark spec parsing, bounds, determinism, `clone()` parity, `evaluate(x*) == f*` across all four benchmark suites, and `IslandMigrationPolicy` behavior, wired into `make test`.
+
+### Changed
+- **Unified benchmark CLI options (`apps/benchmark.cpp`, `apps/calibration.cpp`, `apps/parallel_islands.cpp`, `src/calibration/optimizer_calibrator.*`, `readme.md`):** Migrated `apps/benchmark.cpp` to `argparse`, added `--dimension` / `-d`, `--instance`, and `--cec-data-dir` across all three CLI applications, updated `OptimizerCalibrator` to accept `BenchmarkSpec` and clone a single prototype problem, and reported known optimum and error in `./bin/benchmark`.
+
+### Removed
+- **Legacy scratch test files (`test/test_random.cpp`, `test/test_woa.cpp`):** Removed outdated non-GoogleTest test sources replaced by the GoogleTest suite.
+
+### Fixed
+- **CEC `D=2` composition rotation loading (`src/benchmark/cec/cec_data_loader.cpp`):** Loaded the exact component count required by each composition function (3–6) instead of assuming 10 matrices, preventing EOF errors on `D=2` composition files containing 8 matrices.
+- **CEC 2017 F9 (Levy) optimum position (`src/benchmark/cec/cec2017_function.cpp`):** Solved $M \cdot \Delta x = \mathbf{1}$ directly instead of assuming orthogonality ($M^{-1} = M^T$) for the conditioned `M_9` matrix.
+
 ## [1.2.0] - 2026-12-05
 
 ### Added

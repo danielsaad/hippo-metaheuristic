@@ -1,4 +1,5 @@
 #include "benchmark/benchmark_function_factory.hpp"
+#include "benchmark/benchmark_spec.hpp"
 #include "core/logging.hpp"
 #include "core/optimizer_factory.hpp"
 #include "parallel-islands/parallel_island_manager.hpp"
@@ -6,14 +7,15 @@
 #include "parallel-islands/policies.hpp"
 #include <algorithm>
 #include <argparse/argparse.hpp>
+#include <cstdint>
 #include <iostream>
 #include <memory>
+#include <optional>
 #include <random>
 #include <string>
 #include <vector>
 
-int
-main(int argc, char **argv) {
+int main(int argc, char **argv) {
     argparse::ArgumentParser parser("parallel_islands");
     parser.add_description(
         "Run a population of optimizer islands with configurable migration and reconfiguration.");
@@ -21,6 +23,8 @@ main(int argc, char **argv) {
         "Policy values:\n"
         "  --topology: graph (all islands connected), tree (binary tree), or k-partite (islands\n"
         "    connected iff they run different optimizers)\n"
+        "  --migration-policy: all (allow migration between any neighboring islands) or\n"
+        "    different-optimizer (allow migration only between islands running different optimizers)\n"
         "  --selection: bwr (best, worst, and random migrants)\n"
         "  --replacement: worst (replace the receiving island's worst candidates)\n"
         "  --reconfiguration: stagnated or none\n"
@@ -35,56 +39,36 @@ main(int argc, char **argv) {
         "At least one island is required, and SHADE islands need at least 4 agents.\n"
         "--generations controls island-runner steps; each optimizer iteration option controls its\n"
         "optimizer's internal maximum iterations. All counts and iteration limits must be positive.\n\n"
-        "Benchmark function IDs:\n"
-        "  1 Sphere                 8 Michalewicz\n"
-        "  2 Rosenbrock             9 Hyper-Ellipsoid\n"
-        "  3 Rastrigin             10 Rotated Hyper-Ellipsoid\n"
-        "  4 Goldstein-Price       11 Ackley\n"
-        "  5 Schwefel              12 Griewank\n"
+        "Benchmark function specifications (--function / -f):\n"
+        "  <1-49> or classic:<1-49>   Classical benchmark functions (fixed dimension)\n"
+        "  cec2017:f<1-30>            CEC 2017 (D in {10, 30, 50, 100}; D=2,20 for subsets; F2 deprecated)\n"
+        "  cec2022:f<1-12>            CEC 2022 (D in {10, 20}; D=2 for F1-F5, F9-F12)\n"
+        "  bbob:f<1-24>               BBOB/COCO noiseless (D >= 2, --instance >= 1)\n\n"
+        "Classical function IDs (1-49):\n"
+        "  1 Sphere                 8 Michalewicz           15 Bukin N. 6\n"
+        "  2 Rosenbrock             9 Hyper-Ellipsoid       16 Cross-in-Tray\n"
+        "  3 Rastrigin             10 Rotated Hyper-Ellip.  17 Drop-Wave\n"
+        "  4 Goldstein-Price       11 Ackley                18 Eggholder\n"
+        "  5 Schwefel              12 Griewank              19-49 See readme.md\n"
         "  6 Schwefel 2.22         13 Branin\n"
-        "  7 Eason                 14 Six-Hump Camel\n"
-        " 15 Bukin N. 6\n"
-        " 16 Cross-in-Tray\n"
-        " 17 Drop-Wave\n"
-        " 18 Eggholder\n"
-        " 19 Gramacy & Lee (2012)\n"
-        " 20 Holder Table\n"
-        " 21 Langermann\n"
-        " 22 Levy\n"
-        " 23 Levy N. 13\n"
-        " 24 Schaeffer N. 2\n"
-        " 25 Schaeffer N. 4\n"
-        " 26 Shubert\n"
-        " 27 Bohachevsky\n"
-        " 28 Perm Function 0,d,beta\n"
-        " 29 Sum of Different Powers\n"
-        " 30 Sum Squares\n"
-        " 31 Trid\n"
-        " 32 Booth\n"
-        " 33 Matyas\n"
-        " 34 McCormick\n"
-        " 35 Power Sum\n"
-        " 36 Zakharov\n"
-        " 37 Three-Hump Camel\n"
-        " 38 Dixon-Price\n"
-        " 39 De Jong N. 5\n"
-        " 40 Beale\n"
-        " 41 Colville\n"
-        " 42 Forrester et al. (2008)\n"
-        " 43 Hartmann 3-D\n"
-        " 44 Hartmann 4-D\n"
-        " 45 Hartmann 6-D\n"
-        " 46 Perm Function d,beta\n"
-        " 47 Shekel\n"
-        " 48 Powell\n"
-        " 49 Styblinski-Tang\n\n"
-        "Example: parallel_islands --function 3 --gwo 2 --gwo-agents 40 --ho 1 --ho-agents 30 "
-        "--woa 1 --woa-agents 20 "
-        "--gwo-iterations 100 --ho-iterations 80 --woa-iterations 120");
+        "  7 Eason                 14 Six-Hump Camel\n\n"
+        "Examples:\n"
+        "  parallel_islands --function 3 --gwo 2 --ho 1 --woa 1\n"
+        "  parallel_islands --function cec2017:f5 -d 30 --shade 2 --gwo 2\n"
+        "  parallel_islands --function bbob:f15 -d 10 --instance 2 --shade 2 --ho 2");
     parser.add_argument("--function", "-f")
-        .help("benchmark function number (1-49)")
-        .default_value(1)
-        .scan<'i', int>();
+        .help("benchmark function spec (1-49, classic:<id>, cec2017:f<id>, cec2022:f<id>, bbob:f<id>)")
+        .default_value(std::string("1"));
+    parser.add_argument("--dimension", "-d")
+        .help("problem dimension for CEC 2017, CEC 2022, and BBOB (default: 10)")
+        .scan<'i', uint32_t>();
+    parser.add_argument("--instance")
+        .help("problem instance ID for BBOB (default: 1)")
+        .default_value(BenchmarkSpec::DEFAULT_INSTANCE)
+        .scan<'i', uint32_t>();
+    parser.add_argument("--cec-data-dir")
+        .help("optional override path to CEC input_data directory")
+        .default_value(std::string{});
     parser.add_argument("--gwo-agents")
         .help("number of agents in each GWO island")
         .default_value(size_t{30})
@@ -148,6 +132,9 @@ main(int argc, char **argv) {
     parser.add_argument("--topology")
         .help("island topology: graph, tree, or k-partite")
         .default_value(std::string("graph"));
+    parser.add_argument("--migration-policy")
+        .help("island migration eligibility policy: all or different-optimizer")
+        .default_value(std::string("all"));
     parser.add_argument("--selection")
         .help("migration selection policy: bwr")
         .default_value(std::string("bwr"));
@@ -183,7 +170,12 @@ main(int argc, char **argv) {
         return 1;
     }
 
-    const int function_type = parser.get<int>("--function");
+    const auto function_spec_str = parser.get<std::string>("--function");
+    const std::optional<uint32_t> dimension =
+        parser.is_used("--dimension") ? std::optional<uint32_t>(parser.get<uint32_t>("--dimension"))
+                                      : std::nullopt;
+    const uint32_t instance = parser.get<uint32_t>("--instance");
+    const auto cec_data_dir = parser.get<std::string>("--cec-data-dir");
     const size_t gwo_agents = parser.get<size_t>("--gwo-agents");
     const size_t ho_agents = parser.get<size_t>("--ho-agents");
     const size_t woa_agents = parser.get<size_t>("--woa-agents");
@@ -200,6 +192,7 @@ main(int argc, char **argv) {
     const size_t woa_iterations = parser.get<size_t>("--woa-iterations");
     const size_t shade_iterations = parser.get<size_t>("--shade-iterations");
     const auto topology = parser.get<std::string>("--topology");
+    const auto migration_policy_name = parser.get<std::string>("--migration-policy");
     const auto selection = parser.get<std::string>("--selection");
     const auto replacement = parser.get<std::string>("--replacement");
     const auto reconfiguration = parser.get<std::string>("--reconfiguration");
@@ -209,17 +202,17 @@ main(int argc, char **argv) {
     const auto log_level_name = parser.get<std::string>("--log-level");
     const bool quiet = parser.get<bool>("--quiet");
 
-    if (function_type < 1 or function_type > 49 or (n_gwo > 0 and gwo_agents == 0) or
-        (n_ho > 0 and ho_agents == 0) or (n_woa > 0 and woa_agents == 0) or n_generations == 0 or
-        (n_shade > 0 and shade_agents < 4) or n_gwo + n_ho + n_woa + n_shade == 0 or gwo_iterations == 0 or
-        ho_iterations == 0 or woa_iterations == 0 or shade_iterations == 0) {
-        std::cerr
-            << "Function must be 1-49; agent counts, generations, and optimizer iterations must be positive; "
-               "SHADE islands need at least 4 agents; and at least one optimizer is required.\n";
+    if ((n_gwo > 0 and gwo_agents == 0) or (n_ho > 0 and ho_agents == 0) or (n_woa > 0 and woa_agents == 0) or
+        n_generations == 0 or (n_shade > 0 and shade_agents < 4) or n_gwo + n_ho + n_woa + n_shade == 0 or
+        gwo_iterations == 0 or ho_iterations == 0 or woa_iterations == 0 or shade_iterations == 0) {
+        std::cerr << "Agent counts, generations, and optimizer iterations must be positive; "
+                     "SHADE islands need at least 4 agents; and at least one optimizer is required.\n";
         return 1;
     }
-    if ((topology != "graph" and topology != "tree" and topology != "k-partite") or selection != "bwr" or
-        replacement != "worst" or (reconfiguration != "none" and reconfiguration != "stagnated") or
+    if ((topology != "graph" and topology != "tree" and topology != "k-partite") or
+        (migration_policy_name != "all" and migration_policy_name != "different-optimizer") or
+        selection != "bwr" or replacement != "worst" or
+        (reconfiguration != "none" and reconfiguration != "stagnated") or
         (reconfiguration_choice != "best" and reconfiguration_choice != "worst" and
          reconfiguration_choice != "diversity" and reconfiguration_choice != "random")) {
         std::cerr << "Unsupported policy value. See --help for available policies.\n";
@@ -230,11 +223,20 @@ main(int argc, char **argv) {
         return 1;
     }
     const auto parsed_log_level = logging::parse_level(log_level_name);
-    if (!parsed_log_level.has_value()) {
+    if (not parsed_log_level.has_value()) {
         std::cerr << "Unsupported --log-level value. Expected one of: off, error, warn, info, debug.\n";
         return 1;
     }
     logging::set_level(quiet ? logging::Level::Off : *parsed_log_level);
+
+    std::unique_ptr<BenchmarkFunctionBase> prototype_problem;
+    try {
+        const BenchmarkSpec spec = parse_benchmark_spec(function_spec_str, dimension, instance, cec_data_dir);
+        prototype_problem = BenchmarkFunctionFactory::create(spec);
+    } catch (const std::exception &err) {
+        std::cerr << "Invalid benchmark configuration: " << err.what() << '\n';
+        return 1;
+    }
 
     const size_t island_count = n_gwo + n_ho + n_woa + n_shade;
     std::vector<HomogeneousIsland> islands;
@@ -242,7 +244,7 @@ main(int argc, char **argv) {
     auto add_islands = [&](int optimizer_type, size_t count, size_t n_agents, size_t max_iterations) {
         for (size_t i = 0; i < count; ++i) {
             islands.emplace_back(OptimizerFactory::create(optimizer_type, n_agents, max_iterations,
-                                                          BenchmarkFunctionFactory::create(function_type)));
+                                                          prototype_problem->clone()));
         }
     };
     add_islands(GWO, n_gwo, gwo_agents, gwo_iterations);
@@ -279,9 +281,16 @@ main(int argc, char **argv) {
     } else {
         reconfiguration_choice_policy = std::make_unique<ReconfigurationChoiceBest>();
     }
-    auto manager = ParallelIslandManager(std::move(topology_policy), std::make_unique<SelectionBWR>(),
-                                         std::make_unique<ReplaceWorst>(), std::move(reconfiguration_policy),
-                                         std::move(reconfiguration_choice_policy));
+    std::unique_ptr<IslandMigrationPolicyInterface> island_migration_policy;
+    if (migration_policy_name == "different-optimizer") {
+        island_migration_policy = std::make_unique<IslandMigrationDifferentOptimizer>();
+    } else {
+        island_migration_policy = std::make_unique<IslandMigrationAllowAll>();
+    }
+    auto manager =
+        ParallelIslandManager(std::move(topology_policy), std::make_unique<SelectionBWR>(),
+                              std::make_unique<ReplaceWorst>(), std::move(reconfiguration_policy),
+                              std::move(reconfiguration_choice_policy), std::move(island_migration_policy));
     ParallelIslandRunner runner(island_count, std::move(islands), n_generations, migration_rate,
                                 reconfiguration_rate);
     runner.set_manager(std::move(manager));

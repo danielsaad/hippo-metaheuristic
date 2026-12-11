@@ -1,9 +1,15 @@
 #include "benchmark/benchmark_function_factory.hpp"
+#include "benchmark/bbob/bbob_function.hpp"
 #include "benchmark/benchmark_functions.hpp"
-#include <memory>
+#include "benchmark/cec/cec2017_function.hpp"
+#include "benchmark/cec/cec2022_function.hpp"
+#include "core/logging.hpp"
 
-std::unique_ptr<BenchmarkFunctionBase>
-BenchmarkFunctionFactory::create(int type) {
+#include <format>
+#include <memory>
+#include <stdexcept>
+
+std::unique_ptr<BenchmarkFunctionBase> BenchmarkFunctionFactory::create(int type) {
     switch (type) {
     case SPHERE:
         return std::make_unique<SphereFunction>();
@@ -106,4 +112,38 @@ BenchmarkFunctionFactory::create(int type) {
     default:
         return nullptr;
     }
+}
+
+std::unique_ptr<BenchmarkFunctionBase> BenchmarkFunctionFactory::create(const BenchmarkSpec &spec) {
+    switch (spec.suite) {
+    case BenchmarkSuite::Classic: {
+        auto fn = create(spec.function_id);
+        if (fn == nullptr) {
+            throw std::invalid_argument(std::format("Invalid classic function ID: {}", spec.function_id));
+        }
+        if (spec.dimension.has_value() and *spec.dimension != fn->n_dimensions()) {
+            throw std::invalid_argument(std::format(
+                "Classic function '{}' has fixed dimension {}, cannot override with --dimension {}",
+                fn->name(), fn->n_dimensions(), *spec.dimension));
+        }
+        return fn;
+    }
+    case BenchmarkSuite::Cec2017: {
+        const uint32_t dim = spec.dimension.value_or(BenchmarkSpec::DEFAULT_SUITE_DIMENSION);
+        if (spec.function_id == 2) {
+            logging::warn("CEC 2017 F2 (Shifted and Rotated Sum of Different Power) was officially excluded "
+                          "by the competition organizers due to numerical instability in higher dimensions.");
+        }
+        return std::make_unique<Cec2017Function>(spec.function_id, dim, spec.data_dir);
+    }
+    case BenchmarkSuite::Cec2022: {
+        const uint32_t dim = spec.dimension.value_or(BenchmarkSpec::DEFAULT_SUITE_DIMENSION);
+        return std::make_unique<Cec2022Function>(spec.function_id, dim, spec.data_dir);
+    }
+    case BenchmarkSuite::Bbob: {
+        const uint32_t dim = spec.dimension.value_or(BenchmarkSpec::DEFAULT_SUITE_DIMENSION);
+        return std::make_unique<BbobFunction>(spec.function_id, dim, spec.instance);
+    }
+    }
+    return nullptr;
 }

@@ -5,6 +5,7 @@
 #include "ho/function.hpp" // TODO Change this
 #include <cstdint>
 #include <functional>
+#include <optional>
 #include <span>
 #include <string>
 #include <tuple>
@@ -16,30 +17,31 @@ using std::string;
 class BenchmarkFunctionBase : public ProblemBase {
   public:
     using ::ProblemBase::ProblemBase; // Inherit constructors
-    virtual string
-    name() const = 0;
-    virtual string
-    description() const = 0;
+    virtual string name() const = 0;
+    virtual string description() const = 0;
 
-    std::tuple<uint32_t, vd, vd, std::function<double(const vd &)>>
-    get_info() const {
+    virtual std::optional<double> optimum_value() const { return optimum_value_; }
+
+    virtual std::optional<vd> optimum_position() const { return optimum_position_; }
+
+    std::tuple<uint32_t, vd, vd, std::function<double(const vd &)>> get_info() const {
         return std::make_tuple(n_dimensions_, lowerbound_, upperbound_,
                                [this](const vd &x) { return evaluate(std::span<const double>(x)); });
     }
+
+  protected:
+    std::optional<double> optimum_value_ = std::nullopt;
+    std::optional<vd> optimum_position_ = std::nullopt;
 };
 
-#define DECLARE_BENCHMARK_FUNCTION(ClassName) \
-    class ClassName : public BenchmarkFunctionBase { \
-      public: \
-        ClassName(); \
-        double \
-        evaluate(std::span<const double> x) const override; \
-        string \
-        name() const override; \
-        string \
-        description() const override; \
-        std::unique_ptr<ProblemBase> \
-        clone() const override; \
+#define DECLARE_BENCHMARK_FUNCTION(ClassName)                                                                \
+    class ClassName : public BenchmarkFunctionBase {                                                         \
+      public:                                                                                                \
+        ClassName();                                                                                         \
+        double evaluate(std::span<const double> x) const override;                                           \
+        string name() const override;                                                                        \
+        string description() const override;                                                                 \
+        std::unique_ptr<ProblemBase> clone() const override;                                                 \
     }
 
 DECLARE_BENCHMARK_FUNCTION(SphereFunction);

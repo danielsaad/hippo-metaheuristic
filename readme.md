@@ -28,6 +28,21 @@ and outputs the load-balanced iteration count for each optimizer scaled relative
 along with ready-to-use `--*-iterations` flags for `./bin/parallel_islands`. Use `./bin/calibration --help`
 to inspect all options.
 
+## Testing
+
+To build and run the GoogleTest unit test suite (`test/test_benchmark_suites.cpp`, linked against the
+vendored GoogleTest under `third_party/googletest/`), run:
+
+```bash
+make test
+```
+
+This compiles test executables into `build/test/` (cleaned by `make clean`) and verifies benchmark
+specification parsing/validation, bounds, cloning, determinism, and known optima (`f(x*) == f*`)
+across all 49 classical functions, CEC 2017 (`F1`–`F30`), CEC 2022 (`F1`–`F12`), and BBOB/COCO
+(`f1`–`f24`). Individual test binaries also accept standard GoogleTest flags (for example,
+`./build/test/test_benchmark_suites --gtest_filter=Bbob*`).
+
 ## Execution
 
 ### Parallel islands
@@ -62,7 +77,10 @@ case-sensitive strings.
 
 | Option | Default | Description |
 |---|---:|---|
-| `--function`, `-f` | `1` | Benchmark function number, from 1 to 14. See the function list below. |
+| `--function`, `-f` | `1` | Benchmark function spec: `1`–`49` or `classic:<1-49>`, `cec2017:f<1-30>`, `cec2022:f<1-12>`, or `bbob:f<1-24>`. See the benchmark suites section below. |
+| `--dimension`, `-d` | `10` (suites) | Problem dimension for CEC 2017, CEC 2022, and BBOB (default `10`). Classic functions have fixed dimensions. |
+| `--instance` | `1` | Deterministic problem instance ID (`>= 1`) for BBOB/COCO functions. |
+| `--cec-data-dir` | `""` | Optional override path to CEC `input_data/` (defaults to vendored `third_party/cec2017/input_data` and `third_party/cec2022/input_data`). |
 | `--generations`, `-g` | `100` | Number of parallel-island generations to run. |
 | `--migration-rate` | `10` | Migration interval in generations. For example, `10` migrates at generations 10, 20, and so on. |
 | `--reconfiguration-rate` | `10` | Reconfiguration interval in generations. Reconfiguration is attempted at each interval when the selected policy allows it. |
@@ -79,6 +97,7 @@ case-sensitive strings.
 | `--ho-iterations` | `60` | Maximum optimizer iterations for each HO island. |
 | `--woa-iterations` | `60` | Maximum optimizer iterations for each WOA island. |
 | `--topology` | `graph` | Island connections: `graph` connects every island to every other island; `tree` connects islands in a binary-tree arrangement; `k-partite` connects two islands if and only if they run different optimizers (and dynamically updates after reconfiguration). |
+| `--migration-policy` | `all` | Island migration eligibility policy: `all` allows migration between any pair of neighboring islands; `different-optimizer` allows migration only between neighboring islands running different optimizer types. |
 | `--selection` | `bwr` | Migrant selection policy. `bwr` selects the best, worst, and one random candidate from the migration pool. |
 | `--replacement` | `worst` | Island replacement policy. `worst` replaces the receiving island's worst candidates with migrants. |
 | `--reconfiguration` | `stagnated` | Reconfiguration policy: `stagnated` changes an island's optimizer when it stagnates; `none` disables optimizer reconfiguration. |
@@ -97,9 +116,24 @@ type.
 
 ### Benchmark functions
 
-The `--function` number selects the objective function to minimize. Each function has a fixed
-dimension and search bounds in the implementation; the `--gwo-agents`, `--ho-agents`, and
-`--woa-agents` options set population size, not the function dimension.
+The `--function` / `-f` option (and positional `<function_spec>` in `./bin/benchmark`) selects the
+objective function to minimize. Four benchmark suites are supported:
+
+| Suite | Spec format | Functions | Search bounds | Dimensions | Notes |
+|---|---|---|---|---|---|
+| Classical | `<1-49>` or `classic:<1-49>` | 49 | Function-specific | Fixed per function | Backward-compatible numeric IDs `1`–`49` |
+| CEC 2017 | `cec2017:f<1-30>` (or `cec2017:<1-30>`) | 30 | `[-100, 100]^D` | `10, 30, 50, 100` (`2` for F1–F10, F21–F28; `20` for F1–F10, F20–F28) | Uses vendored `third_party/cec2017/input_data/`. F2 is included with a runtime deprecation warning (officially excluded due to instability). $f_i^* = 100 \cdot i$. |
+| CEC 2022 | `cec2022:f<1-12>` (or `cec2022:<1-12>`) | 12 | `[-100, 100]^D` | `10, 20` (`2` for non-hybrid F1–F5, F9–F12) | Uses vendored `third_party/cec2022/input_data/`. $f^* \in \{300, 400, 600, 800, 900, 1800, 2000, 2200, 2300, 2400, 2600, 2700\}$. |
+| BBOB / COCO | `bbob:f<1-24>` (or `bbob:<1-24>`) | 24 | `[-5, 5]^D` | Any $D \ge 2$ (standard: `2, 3, 5, 10, 20, 40`) | Native C++ port matching official COCO deterministic instances (`--instance >= 1`). |
+
+Use `--dimension` / `-d` (default `10` for CEC 2017, CEC 2022, and BBOB) and `--instance` (default
+`1`, BBOB only) to configure suite instances across `parallel_islands`, `benchmark`, and `calibration`.
+
+#### Classical functions (`1`–`49`)
+
+Each classical function has a fixed dimension and search bounds in the implementation; the
+`--gwo-agents`, `--ho-agents`, `--woa-agents`, and `--shade-agents` options set population size,
+not the function dimension.
 
 | Number | Function | Dimensions and search bounds | Description |
 |---:|---|---|---|
@@ -158,11 +192,17 @@ dimension and search bounds in the implementation; the `--gwo-agents`, `--ho-age
 The standalone benchmark application is also available:
 
 ```bash
-./bin/benchmark <optimizer_type> <function_type> <n_agents> <max_iterations>
+./bin/benchmark <optimizer_type> <function_spec> <n_agents> <max_iterations> [-d <dim>] [--instance <id>] [--cec-data-dir <path>]
 ```
 
-Optimizer types are `1` for HO, `2` for WOA, `3` for GWO, and `4` for SHADE. Function types use the same
-numbered list above.
+Optimizer types are `1` for HO, `2` for WOA, `3` for GWO, and `4` for SHADE. Examples:
+
+```bash
+./bin/benchmark 4 3 30 100
+./bin/benchmark 4 cec2017:f5 30 200 -d 30
+./bin/benchmark 4 cec2022:f1 30 200 -d 20
+./bin/benchmark 4 bbob:f15 30 200 -d 10 --instance 3
+```
 
 ## Experiments
 

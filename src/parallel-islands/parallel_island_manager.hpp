@@ -2,6 +2,8 @@
 #define PARALLEL_ISLAND_MANAGER_HPP
 #include "core/optimizer.hpp"
 #include "parallel-islands/homogeneous_island.hpp"
+#include "parallel-islands/island_migration_allow_all.hpp"
+#include "parallel-islands/island_migration_policy_interface.hpp"
 #include "parallel-islands/reconfiguration_choice_policy.hpp"
 #include "parallel-islands/reconfiguration_policy_interface.hpp"
 #include "parallel-islands/replace_policy_interface.hpp"
@@ -28,12 +30,16 @@ class ParallelIslandManager {
      * reconfiguring the islands.
      * @param reconfiguration_choice_policy  The reconfiguration choice policy to be used
      * for choosing the optimizer for reconfiguration.
+     * @param island_migration_policy  The policy controlling whether individuals may migrate
+     * between a given source and destination island.
      */
     ParallelIslandManager(std::unique_ptr<TopologyPolicyInterface> topology_policy,
                           std::unique_ptr<SelectionPolicyInterface> selection_policy,
                           std::unique_ptr<ReplacePolicyInterface> replace_policy,
                           std::unique_ptr<ReconfigurationPolicyInterface> reconfiguration_policy,
-                          std::unique_ptr<ReconfigurationChoicePolicy> reconfiguration_choice_policy);
+                          std::unique_ptr<ReconfigurationChoicePolicy> reconfiguration_choice_policy,
+                          std::unique_ptr<IslandMigrationPolicyInterface> island_migration_policy =
+                              std::make_unique<IslandMigrationAllowAll>());
 
     /**
      * @brief Select individuals from the population in order to be migrated.
@@ -43,13 +49,12 @@ class ParallelIslandManager {
      * @return tuple<vector<vector<double>>, vector<double>> The selected individuals and
      * their fitness values.
      */
-    tuple<vector<vector<double>>, vector<double>>
-    select_individuals(vector<vector<double>> &population, vector<double> &fitness) {
+    tuple<vector<vector<double>>, vector<double>> select_individuals(vector<vector<double>> &population,
+                                                                     vector<double> &fitness) {
         return _selection_policy->apply(population, fitness);
     }
 
-    tuple<vector<vector<double>>, vector<double>>
-    select_individuals(const vector<PopulationPoolRef> &pools) {
+    tuple<vector<vector<double>>, vector<double>> select_individuals(const vector<PopulationPoolRef> &pools) {
         return _selection_policy->apply_pools(pools);
     }
 
@@ -60,9 +65,8 @@ class ParallelIslandManager {
      * @param migrants The selected individuals to be migrated.
      * @param fitness The fitness values of the selected individuals.
      */
-    void
-    replace_individuals(HomogeneousIsland &island, const vector<vector<double>> &migrants,
-                        const vector<double> &fitness);
+    void replace_individuals(HomogeneousIsland &island, const vector<vector<double>> &migrants,
+                             const vector<double> &fitness);
 
     /**
      * @brief Reconfigure the island with a new optimizer.
@@ -73,8 +77,7 @@ class ParallelIslandManager {
      * reconfiguration choice policy.
      * @return bool True if the island was reconfigured, false otherwise.
      */
-    bool
-    reconfigure_island(HomogeneousIsland &island, std::unique_ptr<OptimizerBase> new_optimizer);
+    bool reconfigure_island(HomogeneousIsland &island, std::unique_ptr<OptimizerBase> new_optimizer);
 
     /**
      * @brief Chose best optimizer for reconfiguration based on some criteria (e.g., best
@@ -89,14 +92,12 @@ class ParallelIslandManager {
     /**
      * @brief Configure the topology of the islands.
      */
-    void
-    configure_topology(const vector<HomogeneousIsland> &islands);
+    void configure_topology(const vector<HomogeneousIsland> &islands);
 
     /**
      * @brief Notify the topology policy after island reconfiguration; returns true if topology changed.
      */
-    bool
-    update_topology_after_reconfiguration(const vector<HomogeneousIsland> &islands);
+    bool update_topology_after_reconfiguration(const vector<HomogeneousIsland> &islands);
 
     /**
      * @brief Get the neighbors object
@@ -104,8 +105,13 @@ class ParallelIslandManager {
      * @param u
      * @return const vector<size_t> &
      */
-    const vector<size_t> &
-    get_neighbors(size_t u) const;
+    const vector<size_t> &get_neighbors(size_t u) const;
+
+    /**
+     * @brief Check whether migration from source to destination is permitted by the migration policy.
+     */
+    [[nodiscard]] bool should_migrate(const HomogeneousIsland &source,
+                                      const HomogeneousIsland &destination) const;
 
   private:
     std::unique_ptr<TopologyPolicyInterface> _topology_policy;
@@ -113,6 +119,7 @@ class ParallelIslandManager {
     std::unique_ptr<ReplacePolicyInterface> _replace_policy;
     std::unique_ptr<ReconfigurationPolicyInterface> _reconfiguration_policy;
     std::unique_ptr<ReconfigurationChoicePolicy> _reconfiguration_choice_policy;
+    std::unique_ptr<IslandMigrationPolicyInterface> _island_migration_policy;
 };
 
 #endif

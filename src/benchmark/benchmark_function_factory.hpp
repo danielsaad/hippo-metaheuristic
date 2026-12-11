@@ -1,6 +1,7 @@
 #ifndef BENCHMARK_FUNCTION_FACTORY_H
 #define BENCHMARK_FUNCTION_FACTORY_H
-#include "benchmark_functions.hpp"
+#include "benchmark/benchmark_functions.hpp"
+#include "benchmark/benchmark_spec.hpp"
 #include <memory>
 
 enum {
@@ -57,8 +58,9 @@ enum {
 
 class BenchmarkFunctionFactory {
   public:
-    static std::unique_ptr<BenchmarkFunctionBase>
-    create(int type);
+    static std::unique_ptr<BenchmarkFunctionBase> create(int type);
+
+    static std::unique_ptr<BenchmarkFunctionBase> create(const BenchmarkSpec &spec);
 };
 
 #endif
