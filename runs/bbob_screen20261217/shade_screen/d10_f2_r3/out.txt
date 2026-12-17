@@ -1,0 +1,6 @@
+Evaluating function BBOB f2: Separable Ellipsoidal (D=10, instance=3) using optimizer SHADE
+Best solution found:
+Position: 0.2392 3.6456 1.2496 -2.1096 -3.0824 -0.6216 -2.9552 1.4656 -2.5464 3.4296 
+Value: -87.89
+Optimum: -87.89
+Error: 0

@@ -1,0 +1,6 @@
+Evaluating function BBOB f4: Bueche-Rastrigin (D=20, instance=1) using optimizer SHADE
+Best solution found:
+Position: 2.3408 2.3 2.2136 0.728 2.2992 2.1752 2.5472 2.5984 1.8032 0.0576 2.17891 -3.784 0.1384 -2.9608 1.3848 -3.924 0.3392 2.948 2.8296 1.82 
+Value: -461.095
+Optimum: -462.09
+Error: 0.994959

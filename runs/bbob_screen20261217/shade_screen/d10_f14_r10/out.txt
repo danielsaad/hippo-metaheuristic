@@ -1,0 +1,6 @@
+Evaluating function BBOB f14: Different Powers (D=10, instance=5) using optimizer SHADE
+Best solution found:
+Position: 1.95042 2.92152 3.20641 -3.27677 -3.08811 2.28242 2.6417 -3.28415 -3.60079 -0.777618 
+Value: -56.61
+Optimum: -56.61
+Error: 2.61053e-11

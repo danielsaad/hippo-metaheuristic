@@ -1,0 +1,6 @@
+Evaluating function BBOB f10: Ellipsoidal (Rotated) (D=10, instance=4) using optimizer SHADE
+Best solution found:
+Position: -3.5592 -0.7544 -1.6192 3.4912 3.3448 -1.9352 0.348 3.6432 -3.4984 3.868 
+Value: -170.2
+Optimum: -170.2
+Error: 0

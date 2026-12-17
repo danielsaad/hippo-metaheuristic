@@ -1,0 +1,6 @@
+Evaluating function BBOB f5: Linear Slope (D=10, instance=4) using optimizer SHADE
+Best solution found:
+Position: -5 -5 5 5 -5 -5 -5 -5 5 -5 
+Value: 941.67
+Optimum: 941.67
+Error: 0

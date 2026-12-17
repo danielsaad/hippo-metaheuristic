@@ -1,0 +1,6 @@
+Evaluating function BBOB f17: Schaffer's F7 (D=20, instance=5) using optimizer SHADE
+Best solution found:
+Position: -1.43664 0.247018 1.25848 -2.14697 -3.14517 1.53939 -1.35218 -2.18494 -3.82018 1.6395 -3.55863 3.65932 -0.96186 -3.71754 1.50186 1.7959 -3.93716 -2.93099 -2.65275 2.68359 
+Value: -147.871
+Optimum: -147.9
+Error: 0.0287705

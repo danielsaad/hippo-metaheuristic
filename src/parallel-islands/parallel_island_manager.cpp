@@ -47,3 +47,10 @@ bool ParallelIslandManager::should_migrate(const HomogeneousIsland &source,
     return _island_migration_policy == nullptr or
            _island_migration_policy->should_migrate(source, destination);
 }
+
+void ParallelIslandManager::prepare_migration(const vector<HomogeneousIsland> &islands, size_t generation,
+                                              size_t total_generations) {
+    if (_island_migration_policy != nullptr) {
+        _island_migration_policy->prepare_migration(islands, generation, total_generations);
+    }
+}

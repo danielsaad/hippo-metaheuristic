@@ -1,0 +1,442 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{authblk}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepgfplotslibrary{groupplots}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[round,sort&compress]{natbib}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[section]{placeins}
+\usepackage[hidelinks]{hyperref}
+
+% Optimizer colours (colour-blind-safe categorical palette, as in the 19 November report). In the
+% topology drawings every island also carries the optimizer's initial letter.
+\definecolor{cHO}{HTML}{2A78D6}
+\definecolor{cGWO}{HTML}{EB6834}
+\definecolor{cWOA}{HTML}{1BAF7A}
+\definecolor{cSHADE}{HTML}{6250D6}
+\definecolor{cM2}{HTML}{C2185B}
+\definecolor{cM3}{HTML}{00838F}
+
+\tikzset{island/.style={circle, draw=white, line width=0.4pt, inner sep=0pt, minimum size=4.2mm,
+    font=\tiny}}
+
+\newcommand{\confirm}[1]{\textcolor{red}{[#1]}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\optbox}[1]{\tikz[baseline=-0.6ex]\fill[#1] (0,-0.12) rectangle (0.28,0.12);}
+\newcommand{\legendline}{\optbox{cHO}~HO\quad \optbox{cGWO}~GWO\quad \optbox{cWOA}~WOA\quad
+  \optbox{cSHADE}~SHADE}
+
+\title{Topology and migration in reconfigurable heterogeneous parallel island models:\\
+  experiments on hard BBOB functions with HO, GWO, WOA and SHADE}
+
+\author[1,2]{Mauricio Ayala-Rinc\'on}
+\author[3]{Daniel Saad Nogueira Nunes}
+\author[1]{Thaynara Arielly de Lima}
+\author[4]{Carlos Eduardo da Silva Santos}
+\affil[1]{Federal University of Goi\'as, Goi\^ania, Brazil}
+\affil[2]{University of Bras\'ilia, Brazil}
+\affil[3]{Federal Institute, Taguatinga, Brazil}
+\affil[4]{Federal University of Tocantins, Brazil}
+\date{17 December 2026}
+
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.8}
+
+\begin{document}
+\maketitle
+
+\input{sections/abstract}
+
+\tableofcontents
+
+\section{Introduction}\label{sec:intro}
+
+Parallel island models (PIMs) run several sub-populations in parallel and let them exchange
+individuals periodically \citep{alba2002parallelism}. In a heterogeneous PIM (HePIM) the islands run
+different optimization algorithms, and in a \emph{reconfigurable} HePIM an island that stagnates
+switches to another algorithm while keeping its population. This hybrid reconfigurable architecture
+was presented in our previous work, most importantly in our article in \emph{Swarm and Evolutionary
+Computation} \citep{dasilveira2024reconfiguring}, where it was applied successfully to discrete
+optimization; it builds on our conference papers on heterogeneous and reconfigurable PIMs
+\citep{dasilveira2021heterogeneous,dasilveira2022reconfigurable,dasilveira2022reconfigurablearxiv}
+and on our study of the behaviour of PIMs in \emph{Applied Soft Computing}
+\citep{dasilveira2023behavior}. The present series of experiments aims to show the adequacy of
+reconfigurable HePIMs for continuous optimization with up-to-date optimizers: the Hippopotamus
+Optimization algorithm (HO) \citep{amiri2024hippopotamus}, the Grey Wolf Optimizer (GWO)
+\citep{mirjalili2014grey}, the Whale Optimization Algorithm (WOA) \citep{mirjalili2016whale} and
+the Success-History based Adaptive Differential Evolution (SHADE) \citep{tanabe2013success}.
+
+In the previous round of experiments (19 November 2026) the 10-dimensional Michalewicz function
+turned out to be too easy once SHADE was among the optimizers: SHADE islands reached the optimum in
+the first generation of every run, so neither the topology nor the reconfiguration rule could make a
+difference. This report therefore moves to functions of the BBOB/COCO noiseless suite
+\citep{hansen2009bbob,hansen2021coco} that none of the four optimizers solves on its own, and asks
+two questions:
+\begin{enumerate}[itemsep=1pt]
+  \item Does the \emph{topology} (complete graph, binary tree or ring) change the quality of the
+    final solution or the evolution of the optimizers in the islands?
+  \item Does the \emph{migration policy} matter? Besides the existing migration, we evaluate the
+    probabilistic migration policy proposed by C.~E.~da~Silva~Santos
+    \citep{santos2026probabilistic}, which decides edge by edge whether to migrate, according to
+    the fitness gain, the stagnation of the receiving island and the spatial distance between
+    islands.
+\end{enumerate}
+All experiments use all four optimizers. The observations are validated with the Wilcoxon and
+Friedman tests \citep{wilcoxon1945individual,friedman1937use,derrac2011practical}.
+
+Section~\ref{sec:framework} describes the framework, the three topologies and the three migration
+options. Section~\ref{sec:benchmarks} explains how the benchmark functions were selected and gives
+their optima, Section~\ref{sec:calibration} the load balancing of the islands, and
+Section~\ref{sec:design} the experimental design and the statistical methodology.
+Section~\ref{sec:results} reports the results, Section~\ref{sec:stats} the statistical tests, and
+Section~\ref{sec:discussion} our conclusions and suggestions.
+
+\section{The parallel island framework}\label{sec:framework}
+
+The framework is implemented in C++23 (directory \cli{src/parallel-islands/}, executable
+\cli{bin/parallel\_islands}). Each island runs one optimizer on its own population of 30 agents.
+In every generation all islands run their optimizer for a fixed number of iterations in parallel (one
+task per island in a thread pool) and then synchronize. Every $R=10$ generations stagnated islands
+are reconfigured, and every $M=10$ generations the islands migrate individuals along the edges of
+the topology. An island is \emph{stagnated} when its best fitness improved by less than
+$10^{-7}$ over the last 5 generations; it then switches to the optimizer of the island with the best
+fitness (choice rule \cli{best}) and keeps its population. Table~\ref{tab:policies} lists the
+policies compared in this report.
+
+In more detail, reconfiguration takes place after all islands have finished the generation and
+before migration. First, the choice rule selects \emph{one} optimizer for the whole archipelago:
+with \cli{best}, a fresh copy of the optimizer of the island with the best fitness found so far,
+with that island's iterations per generation (so the load balance of
+Section~\ref{sec:calibration} is preserved). Second, each island is tested for stagnation by
+comparing its best fitness five recorded generations ago with its current one. Every stagnated island
+receives the chosen optimizer, which inherits the island's current population, their fitness values
+and the island's best solution, so the search continues from where it was. A stagnated island that
+already runs the chosen optimizer also receives a fresh copy, which resets the optimizer's internal
+adaptive state (for example SHADE's success-history memory and archive). The choice rule is global
+and does not depend on the topology; the topology only determines which islands exchange
+migrants.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Topologies and migration options compared. M1 is the migration used in all previous
+    experiments; M2 and M3 use the probabilistic policy of \citet{santos2026probabilistic}.}
+  \label{tab:policies}
+  \small
+  \begin{tabularx}{\textwidth}{@{}l l X@{}}
+    \toprule
+    & Option & Behaviour \\
+    \midrule
+    \multicolumn{3}{@{}l}{\emph{Topology} (\cli{--topology})}\\
+    graph & \cli{graph} & Complete graph: every island is a neighbour of every other (276 edges for
+      24 islands). \\
+    tree & \cli{tree} & Binary tree in heap order: island $i$ is linked to $2i+1$ and $2i+2$ (23 edges).\\
+    ring & \cli{ring} (new) & Bidirectional ring: island $i$ is linked to $i\pm1 \bmod n$ (24 edges). \\
+    \midrule
+    \multicolumn{3}{@{}l}{\emph{Migration} (\cli{--migration-policy}, \cli{--selection},
+      \cli{--replacement})}\\
+    M1 & \cli{all}, \cli{bwr}, \cli{worst} & Every neighbour contributes its population to a pool;
+      the best, the worst and one random individual of the pool replace the receiver's three
+      worst individuals unconditionally. \\
+    M2 & \cli{probabilistic}, \cli{bwr}, \cli{worst} & As M1, but each directed edge $i\to j$ is
+      used only with probability $P(i\to j)$, eq.~\eqref{eq:prob}. \\
+    M3 & \cli{probabilistic}, \cli{best}, \cli{worst-if-better} & Each active edge $i\to j$ sends
+      the current best individual of $i$; migrants (best first) replace the receiver's worst
+      individuals (worst first) only if they are better. This is the configuration of
+      \citet{santos2026probabilistic}. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{Probabilistic migration}\label{sec:probmig}
+
+The probabilistic policy was proposed by C.~E.~da~Silva~Santos in a technical report with a Python
+prototype \citep{santos2026probabilistic}; it was integrated in the C++ framework for this report
+(\cli{island\_migration\_probabilistic.cpp}). Let $L_{\max}=\lVert ub-lb\rVert$ be the diagonal of
+the search box, $c_k$ the centroid of island $k$'s population, $D_k$ the mean distance of its agents
+to $c_k$ divided by $L_{\max}$, and $f^\ast_k$, $x^\ast_k$ the best fitness and best individual of
+island $k$. At each migration step, each directed edge $i\to j$ of the topology is used independently
+with probability
+\begin{equation}\label{eq:prob}
+  P(i\to j)=P_{\max}\bigl(w_1(\tau)\,\Delta F_{i\to j}+w_2\,\mathrm{Stag}_j+w_3(\tau)\,
+  \mathrm{Dist}_{i,j}\bigr),
+\end{equation}
+where
+\begin{align*}
+  \Delta F_{i\to j}&=\max\Bigl(0,\frac{f^\ast_j-f^\ast_i}{|f^\ast_j|+|f^\ast_i|+10^{-12}}\Bigr), &
+  \mathrm{Stag}_j&=1-\min\Bigl(1,\frac{D_j}{D_0}\Bigr), &
+  \mathrm{Dist}_{i,j}&=\frac{\lVert x^\ast_i-c_j\rVert}{L_{\max}},
+\end{align*}
+$w_1=0.20+0.50\tau$, $w_2=0.30$, $w_3=0.50-0.50\tau$ and $P_{\max}=0.6$. Early in the run
+($\tau\approx0$) the distance term dominates and favours exchanges between distant basins; late in
+the run ($\tau\approx1$) the fitness term dominates, so the best islands feed the others. The
+policy is asymmetric: an island never gains the fitness term by sending to a better island.
+
+Two adaptations were needed. First, the progress $\tau$ is the fraction of generations elapsed
+rather than of function evaluations, because the optimizers do not count evaluations (and HO
+evaluates the objective about three times per agent and iteration). Second, the initial diversity
+$D_0$ is the expected normalized diversity of a uniformly initialized population, $1/\sqrt{12}$,
+because the islands initialize inside their first generation and are never observed before it.
+A unit test reproduces the worked example of the technical report: $P(\text{SHADE}\to\text{GWO})=
+0.3528$ and $P(\text{GWO}\to\text{SHADE})=0.1245$. In the runs of this report, roughly 15--22\% of
+the directed edges of the complete graph were used at each migration step.
+
+\subsection{Initial distribution of the optimizers}\label{sec:initial}
+
+Each run starts with six islands of each optimizer. The 24 islands are shuffled at random before the
+topology is built, so the position of each optimizer in the tree and on the ring changes from run
+to run (in the complete graph positions do not matter). Figure~\ref{fig:initial} shows the initial
+layout of one run for each topology, and Table~\ref{tab:initial} summarizes the initial layouts over
+all runs. Since a random pair of distinct islands runs different optimizers with probability
+$1-5/23=18/23\approx0.783$, about 78\% of the edges initially join different optimizers in every
+topology; the tree and the ring differ from the graph in having few edges, so each island initially
+sees at most three (tree) or exactly two (ring) other islands.
+
+\begin{figure}[!htbp]
+  \centering
+  \begin{subfigure}[b]{0.31\textwidth}\centering\input{figures/initial_graph}\caption{graph}\end{subfigure}\hfill
+  \begin{subfigure}[b]{0.31\textwidth}\centering\input{figures/initial_ring}\caption{ring}\end{subfigure}\hfill
+  \begin{subfigure}[b]{0.34\textwidth}\centering\resizebox{\linewidth}{!}{\input{figures/initial_tree}}\caption{tree}\end{subfigure}
+
+  \smallskip
+  \legendline
+  \caption{Initial distribution of the optimizers for one run of each topology (run 1 of M1 on f15).
+    Small numbers are island indices. In the tree and the ring, dashed edges join two islands that
+    run the same optimizer. The assignment of optimizers to positions is random in every run.}
+  \label{fig:initial}
+\end{figure}
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Initial distribution of the optimizers over all 540 runs of each topology: number of
+    edges, mean degree, fraction of edges joining two different optimizers (mean and range), and
+    mean number of islands whose neighbours all run the island's own optimizer.}
+  \label{tab:initial}
+  \small
+  \begin{tabular}{@{}lrrrcr@{}}
+    \toprule
+    Topology & Edges & Degree & Heterogeneous edges & Range & Isolated islands \\
+    \midrule
+    \input{tables/initial_mix}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Selection of the benchmark functions}\label{sec:benchmarks}
+
+The repository includes a native C++ port of the 24 noiseless BBOB/COCO functions
+\citep{hansen2009bbob,hansen2021coco}, defined on $[-5,5]^D$ with deterministic instances. To find
+functions on which the island model has room to improve, each optimizer was first run \emph{alone}
+on the multimodal functions f15--f24 at $D=10$: 10 runs over instances 1--5, 30 agents, and the same
+budget of about $5.3\times10^5$ evaluations for every optimizer (17\,800 iterations for GWO, WOA and
+SHADE, 5\,933 for HO, which evaluates about three times per agent and iteration). A run counts as
+solved when its error $f-f^\ast$ falls below $10^{-8}$, the usual COCO target.
+Table~\ref{tab:screening} shows the result. We selected the six functions on which \emph{no}
+optimizer solved any run: f15, f16, f18, f19, f23 and f24. On f17 SHADE solved one run with a tiny
+median error, on f20 SHADE solved six, and on f21--f22 HO solved several. On the unimodal functions
+f1--f14, SHADE alone solved most runs at $D=10$ (not shown). No single optimizer is best on all six
+selected functions: SHADE has the lowest median error on f15, f18 and f24, GWO on f16, and HO on f19
+and f23, which makes these functions a good test for a heterogeneous model.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Optimizers alone on BBOB f15--f24, $D=10$, equal evaluation budget: solved runs out of 10
+    and median error $f-f^\ast$. Selected functions in bold.}
+  \label{tab:screening}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}llrlrlrlrl@{}}
+    \toprule
+    & & \multicolumn{2}{c}{HO} & \multicolumn{2}{c}{GWO} & \multicolumn{2}{c}{WOA} &
+      \multicolumn{2}{c}{SHADE} \\
+    \cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+    & Function & solved & median & solved & median & solved & median & solved & median \\
+    \midrule
+    \input{tables/screening}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+All island experiments use instance~1 of each function, so that each function has a single
+optimum value $f^\ast$, listed in Table~\ref{tab:functions}. BBOB optima are shifted and rounded to
+two decimals by construction; the location $x^\ast$ is instance specific and lies inside
+$[-4,4]^{10}$. Errors are reported as $f-f^\ast$.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Selected functions (BBOB, $D=10$, instance 1) and their optimum values.}
+  \label{tab:functions}
+  \small
+  \begin{tabular}{@{}llr@{}}
+    \toprule
+    BBOB & Function & Optimum $f^\ast$ \\
+    \midrule
+    \input{tables/functions}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Load balancing of the islands}\label{sec:calibration}
+
+Because the islands synchronize after every generation, the slowest island sets the pace. The
+number of iterations each optimizer performs per generation was therefore calibrated so that all
+islands need about the same time, with HO fixed at 60 iterations. We followed the procedure of
+D.~S.~N.~Nunes (\cli{bin/calibration}), which times each optimizer alone after a warm-up and scales
+the iterations of the faster optimizers: two repetitions per function with a long timing window
+(600 base iterations, median of 11 runs), divided by 10. Since that tool times each optimizer alone,
+the counts were then checked under the real load: 24 islands (6 per optimizer) running in parallel,
+without reconfiguration, 3 repetitions per function, with the run time of every island in every
+generation recorded by the runner. Where an optimizer's islands were faster or slower than HO's, its
+count was corrected once in proportion. The correction mattered for f19, the cheapest function,
+where the standalone counts left WOA, GWO and SHADE islands idle 10--19\% of the time.
+Table~\ref{tab:calibration} gives the final counts; with them, the median island time of every
+optimizer is within about 10\% of HO's on every function.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Iterations per generation after calibration and refinement under parallel load (HO fixed
+    at 60), and the median time of an island generation of each optimizer relative to HO's under
+    the full 24-island load.}
+  \label{tab:calibration}
+  \small
+  \begin{tabular}{@{}lrrrrccc@{}}
+    \toprule
+    & \multicolumn{4}{c}{Iterations per generation} & \multicolumn{3}{c}{Time relative to HO} \\
+    \cmidrule(lr){2-5}\cmidrule(l){6-8}
+    Function & HO & WOA & GWO & SHADE & WOA & GWO & SHADE \\
+    \midrule
+    f15 & 60 & 192 & 166 & 185 & 0.99 & 0.95 & 0.99 \\
+    f16 & 60 & 185 & 172 & 176 & 1.10 & 1.01 & 1.01 \\
+    f18 & 60 & 196 & 174 & 222 & 1.04 & 0.99 & 1.09 \\
+    f19 & 60 & 264 & 183 & 176 & 0.99 & 0.95 & 1.00 \\
+    f23 & 60 & 187 & 181 & 180 & 0.98 & 1.01 & 1.02 \\
+    f24 & 60 & 212 & 172 & 178 & 1.07 & 0.97 & 1.03 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The machine has 15 cores (5 performance and 10 efficiency cores), so the 24 islands run in about two
+waves and a generation lasts about 2--2.5 times the median island time regardless of the counts.
+This affects only the wall-clock time, not the comparison between configurations.
+
+\section{Experimental design and statistical methodology}\label{sec:design}
+
+For each of the six functions we ran the nine combinations of topology (graph, tree, ring) and
+migration option (M1, M2, M3), 30 independent runs each: 1\,620 runs in total. All runs use 24
+islands (six per optimizer, randomly placed), 30 agents per island, the iteration counts of
+Table~\ref{tab:calibration}, 100 generations after the initial one, migration and reconfiguration
+every 10 generations, stagnation window 5 and threshold $10^{-7}$, and the \cli{best} choice rule.
+The result of a run is the error $f-f^\ast$ of the best solution found by any island.
+
+The statistical analysis follows \citet{derrac2011practical} and \citet{demsar2006statistical}:
+\begin{itemize}[itemsep=1pt]
+  \item \textbf{Wilcoxon rank-sum test} \citep{wilcoxon1945individual} (two-sided, normal
+    approximation with tie correction) to compare two configurations on one function, using the 30
+    independent final errors of each. For each function we test the three pairs of migration options
+    within each topology (9 tests) and the three pairs of topologies within each migration option
+    (9 tests); $p$-values are adjusted with Holm's procedure \citep{holm1979simple} within each
+    family of 9 tests.
+  \item \textbf{Friedman test} \citep{friedman1937use} with the Iman--Davenport correction
+    \citep{iman1980approximations} to compare configurations across functions, using the median final
+    error of each configuration on each function. We test (a) the nine configurations with the six
+    functions as blocks, (b) the three topologies with the 18 combinations of function and migration
+    option as blocks, and (c) the three migration options with the 18 combinations of function and
+    topology as blocks.
+  \item \textbf{Wilcoxon signed-rank test} (exact, two-sided) as post-hoc test for (b) and (c),
+    comparing each pair of treatments over the 18 blocks, with Holm adjustment.
+\end{itemize}
+All tests were implemented in Python with the standard library and checked against reference
+values. The significance level is $\alpha=0.05$.
+
+\input{sections/results}
+
+\section{Reproducibility}\label{sec:repro}
+
+The code is on the branch \cli{probabilistic-migration} of the repository. The runs are stored under
+\cli{runs/}, one folder per run with \cli{results.csv} (optimizer and best fitness of every island in
+every generation) and the console log:
+\begin{sloppypar}
+\begin{itemize}[itemsep=1pt]
+  \item \cli{runs/bbob\_screen20261217/}: the standalone screening of Table~\ref{tab:screening};
+  \item \cli{runs/bbob\_calibration20261217/}: the calibration output and its summary
+    (\cli{calibration\_summary.md}); the parallel load check is in the subfolder
+    \cli{parallel\_check/};
+  \item \cli{runs/bbob\_islands20261217/}: the 1\,620 island runs (\cli{run\_experiments.sh},
+    \cli{counts.txt}).
+\end{itemize}
+\end{sloppypar}
+The script \cli{report-bbob/scripts/make\_report\_data.py} computes every table, figure and test of
+this report from these folders (\cli{stats.py} holds the statistical tests). For example, the run of
+configuration ring/M3 on f15 was
+\begin{verbatim}
+./bin/parallel_islands -f bbob:f15 -d 10 --instance 1 \
+  --ho 6 --gwo 6 --woa 6 --shade 6 --ho-iterations 60 \
+  --woa-iterations 192 --gwo-iterations 166 --shade-iterations 185 \
+  --topology ring --migration-policy probabilistic \
+  --selection best --replacement worst-if-better \
+  --reconfiguration stagnated --stg-gen 5 --stg-threshold 1e-7 \
+  --reconfiguration-choice best -q
+\end{verbatim}
+The experiments ran on an Apple machine with 15 cores under macOS, with the code compiled by the
+repository's \cli{Makefile}.
+
+\section*{Disclosure of the use of AI agents}
+\addcontentsline{toc}{section}{Disclosure of the use of AI agents}
+
+\paragraph{Human work.} The hybrid reconfigurable HePIM architecture was introduced in previous work
+by the authors and their collaborators \citep{dasilveira2021heterogeneous,
+dasilveira2022reconfigurable,dasilveira2023behavior,dasilveira2024reconfiguring}. The software was
+designed and implemented by the authors before the experiments described here: D.~S.~N.~Nunes
+implemented the optimizers HO, GWO and WOA, the parallel island framework (thread-pool execution,
+topologies including the dynamic $k$-partite one, migration eligibility policies, BWR selection,
+worst replacement, stagnation-based reconfiguration), the BBOB/COCO, CEC~2017 and CEC~2022
+benchmark suites, the calibration tool and the unit-test infrastructure (50 of the 51 commits on the
+main branch up to 10 December 2026). SHADE, the configurable stagnation test and the alternative
+choice rules were added in the previous round of experiments with the assistance of an AI agent, as
+disclosed in the report of 19 November 2026. C.~E.~da~Silva~Santos
+designed the probabilistic migration policy, wrote the technical report that defines it and a
+Python prototype \citep{santos2026probabilistic}. The research questions, the decision to move to
+harder benchmark functions, to use the four optimizers in all experiments, to refine the
+calibration under parallel load, to compare topologies and migration options, and to validate the
+observations with the Wilcoxon and Friedman tests were taken by the authors. \confirm{Authors: please
+complete this paragraph with the individual contributions of each author.}
+
+\paragraph{Agent-assisted work.} On 17 December 2026, an AI coding agent (Claude Code with
+Anthropic's Claude Opus 5.5 model), directed by M.~Ayala-Rinc\'on, carried out the following tasks:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item implemented in C++ the probabilistic migration policy from the technical report and the
+    Python prototype, the \cli{best} selection, the \cli{worst-if-better} replacement and the ring
+    topology, with unit tests (including the worked example of the technical report) and
+    documentation; added a debug-level log of each island's run time per generation;
+  \item ran the standalone screening, the calibration with D.~S.~N.~Nunes's tool and its
+    refinement under parallel load, and the 1\,620 island runs;
+  \item implemented the statistical tests, generated the tables and TikZ figures from the run data,
+    and drafted this report, including the interpretation of the results.
+\end{itemize}
+The agent's code changes had not been reviewed by the authors when this draft was written
+\confirm{update after review}. Bibliographic entries not about the authors' own work were written from
+the agent's knowledge and must be checked against the original publications. The authors are
+responsible for the content of this report.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

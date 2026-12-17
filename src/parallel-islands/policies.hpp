@@ -5,6 +5,7 @@
 #include "island_migration_allow_all.hpp"
 #include "island_migration_different_optimizer.hpp"
 #include "island_migration_policy_interface.hpp"
+#include "island_migration_probabilistic.hpp"
 
 // Choice of reconfiguration
 #include "reconfiguration_choice_best.hpp"
@@ -21,8 +22,10 @@
 // Replacement of individuals in the island
 #include "replace_policy_interface.hpp"
 #include "replace_worst.hpp"
+#include "replace_worst_if_better.hpp"
 
 // Selection of individuals to migrate
+#include "selection_best.hpp"
 #include "selection_bwr.hpp"
 #include "selection_policy_interface.hpp"
 
@@ -31,5 +34,6 @@
 #include "topology_complete_k_partite_graph.hpp"
 #include "topology_complete_tree.hpp"
 #include "topology_policy_interface.hpp"
+#include "topology_ring.hpp"
 
 #endif

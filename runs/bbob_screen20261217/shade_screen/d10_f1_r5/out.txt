@@ -1,0 +1,6 @@
+Evaluating function BBOB f1: Sphere (D=10, instance=5) using optimizer SHADE
+Best solution found:
+Position: 3.6144 0.6352 -1.4216 -2.1528 3.2968 -0.1016 -2.4752 -1.8152 1.3128 -2.6728 
+Value: -25.25
+Optimum: -25.25
+Error: 0

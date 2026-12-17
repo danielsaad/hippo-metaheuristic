@@ -1,0 +1,6 @@
+Evaluating function BBOB f17: Schaffer's F7 (D=20, instance=1) using optimizer WOA
+Best solution found:
+Position: 0.440954 2.84648 0.247325 2.72827 3.35347 -0.531501 2.18694 2.60038 0.104389 0.555486 0.606224 0.927277 2.33032 0.398549 3.36149 2.7369 2.6795 3.77845 3.4828 0.278068 
+Value: -7.83653
+Optimum: -16.94
+Error: 9.10347

@@ -1,0 +1,6 @@
+Evaluating function BBOB f13: Sharp Ridge (D=10, instance=3) using optimizer SHADE
+Best solution found:
+Position: -3.6176 -3.96 3.276 -0.976 -3.4416 -2.8168 -1.6496 -0.328 1.7072 -3.6352 
+Value: -279.95
+Optimum: -279.95
+Error: 0

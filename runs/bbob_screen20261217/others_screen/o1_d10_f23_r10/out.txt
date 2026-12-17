@@ -1,0 +1,6 @@
+Evaluating function BBOB f23: Katsuura (D=10, instance=5) using optimizer HO
+Best solution found:
+Position: -0.904119 3.52352 0.944089 1.39129 2.43233 0.719777 2.33467 0.825225 1.0118 1.30605 
+Value: -44.161
+Optimum: -44.43
+Error: 0.268951

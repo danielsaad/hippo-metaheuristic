@@ -1,0 +1,6 @@
+Evaluating function BBOB f24: Lunacek bi-Rastrigin (D=20, instance=3) using optimizer WOA
+Best solution found:
+Position: 0.104125 0.204505 0.975148 0.0827553 0.0722265 0.070527 0.201166 0.214346 0.0492223 -0.504195 0.262068 0.199331 0.195573 0.217386 1.04504 0.204103 0.198945 0.222373 0.199683 0.262579 
+Value: 183.584
+Optimum: 13.64
+Error: 169.944

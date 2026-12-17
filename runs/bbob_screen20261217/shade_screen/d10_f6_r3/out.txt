@@ -1,0 +1,6 @@
+Evaluating function BBOB f6: Attractive Sector (D=10, instance=3) using optimizer SHADE
+Best solution found:
+Position: -0.1864 -3.3304 2.824 3.5688 -0.84 -0.0616 -0.7696 -3.8992 -1.1832 1.1904 
+Value: -1000
+Optimum: -1000
+Error: 0

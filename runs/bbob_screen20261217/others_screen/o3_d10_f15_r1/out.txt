@@ -1,0 +1,6 @@
+Evaluating function BBOB f15: Rastrigin (Rotated) (D=10, instance=1) using optimizer GWO
+Best solution found:
+Position: -2.69131 2.66783 3.21463 2.90724 1.66668 -3.25572 -1.4085 -0.280386 -2.16239 -0.358063 
+Value: 1005.97
+Optimum: 1000
+Error: 5.97369

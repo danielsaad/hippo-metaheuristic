@@ -1,0 +1,207 @@
+=== Final error (median, Q1, Q3) ===
+f15 graph base  median 1.990e+00 q1 9.950e-01 q3 2.985e+00
+f15 graph pbwr  median 9.950e-01 q1 9.950e-01 q3 1.990e+00
+f15 graph pbest median 9.950e-01 q1 0.000e+00 q3 1.990e+00
+f15 tree  base  median 1.990e+00 q1 1.990e+00 q3 2.985e+00
+f15 tree  pbwr  median 2.985e+00 q1 1.990e+00 q3 2.985e+00
+f15 tree  pbest median 2.985e+00 q1 1.990e+00 q3 3.980e+00
+f15 ring  base  median 1.990e+00 q1 1.990e+00 q3 2.985e+00
+f15 ring  pbwr  median 2.985e+00 q1 2.985e+00 q3 3.980e+00
+f15 ring  pbest median 2.985e+00 q1 1.990e+00 q3 3.980e+00
+f16 graph base  median 4.314e-02 q1 1.711e-03 q3 9.176e-02
+f16 graph pbwr  median 6.650e-02 q1 3.395e-02 q3 1.680e-01
+f16 graph pbest median 5.341e-02 q1 3.085e-02 q3 1.517e-01
+f16 tree  base  median 5.654e-02 q1 2.284e-02 q3 1.397e-01
+f16 tree  pbwr  median 1.200e-01 q1 5.347e-02 q3 1.955e-01
+f16 tree  pbest median 1.011e-01 q1 4.607e-02 q3 1.844e-01
+f16 ring  base  median 5.685e-02 q1 2.824e-02 q3 1.027e-01
+f16 ring  pbwr  median 1.630e-01 q1 6.246e-02 q3 2.339e-01
+f16 ring  pbest median 1.681e-01 q1 4.873e-02 q3 2.310e-01
+f18 graph base  median 3.602e-07 q1 0.000e+00 q3 3.053e-06
+f18 graph pbwr  median 4.623e-06 q1 5.835e-08 q3 3.733e-05
+f18 graph pbest median 1.018e-05 q1 1.421e-06 q3 3.226e-05
+f18 tree  base  median 2.450e-05 q1 1.647e-06 q3 2.429e-04
+f18 tree  pbwr  median 1.898e-05 q1 3.202e-06 q3 1.383e-04
+f18 tree  pbest median 3.248e-05 q1 8.705e-06 q3 1.074e-04
+f18 ring  base  median 1.352e-05 q1 7.194e-07 q3 1.311e-04
+f18 ring  pbwr  median 7.413e-05 q1 1.929e-05 q3 2.932e-04
+f18 ring  pbest median 4.482e-05 q1 8.883e-06 q3 1.196e-04
+f19 graph base  median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f19 graph pbwr  median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f19 graph pbest median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f19 tree  base  median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f19 tree  pbwr  median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f19 tree  pbest median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f19 ring  base  median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f19 ring  pbwr  median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f19 ring  pbest median 1.571e-02 q1 1.571e-02 q3 1.571e-02
+f23 graph base  median 4.687e-02 q1 1.145e-02 q3 7.739e-02
+f23 graph pbwr  median 1.961e-02 q1 4.864e-03 q3 5.179e-02
+f23 graph pbest median 9.842e-03 q1 7.105e-15 q3 3.790e-02
+f23 tree  base  median 1.707e-02 q1 1.776e-14 q3 3.137e-02
+f23 tree  pbwr  median 1.557e-02 q1 4.647e-03 q3 1.988e-02
+f23 tree  pbest median 1.512e-02 q1 6.768e-03 q3 3.084e-02
+f23 ring  base  median 1.352e-02 q1 1.421e-14 q3 1.872e-02
+f23 ring  pbwr  median 1.517e-02 q1 8.656e-03 q3 3.027e-02
+f23 ring  pbest median 1.721e-02 q1 1.513e-02 q3 3.867e-02
+f24 graph base  median 5.356e+00 q1 2.460e+00 q3 1.092e+01
+f24 graph pbwr  median 7.409e+00 q1 2.501e+00 q3 1.102e+01
+f24 graph pbest median 6.761e+00 q1 4.041e+00 q3 1.073e+01
+f24 tree  base  median 4.378e+00 q1 2.716e+00 q3 1.073e+01
+f24 tree  pbwr  median 8.420e+00 q1 4.119e+00 q3 1.067e+01
+f24 tree  pbest median 7.031e+00 q1 5.059e+00 q3 1.155e+01
+f24 ring  base  median 5.182e+00 q1 2.910e+00 q3 1.110e+01
+f24 ring  pbwr  median 9.222e+00 q1 5.158e+00 q3 1.198e+01
+f24 ring  pbest median 7.630e+00 q1 5.251e+00 q3 1.202e+01
+solved f15: 4 2 9 1 0 0 0 0 0
+solved f16: 5 1 2 1 0 0 0 1 1
+solved f18: 11 6 6 1 1 0 2 0 1
+solved f19: 0 0 0 0 0 0 0 0 0
+solved f23: 7 7 14 8 6 7 11 5 1
+solved f24: 0 0 0 0 0 0 0 0 0
+
+=== Wilcoxon rank-sum: migration options within each topology ===
+MIG f15 graph M1 vs M2: p=0.02448 holm=0.1373 z=2.25
+MIG f15 graph M1 vs M3: p=0.003989 holm=0.02792 z=2.88
+MIG f15 graph M2 vs M3: p=0.1189 holm=0.3566 z=1.56
+MIG f15 tree M1 vs M2: p=0.02288 holm=0.1373 z=-2.28
+MIG f15 tree M1 vs M3: p=0.02955 holm=0.1373 z=-2.18
+MIG f15 tree M2 vs M3: p=0.7736 holm=1 z=-0.29
+MIG f15 ring M1 vs M2: p=3.35e-05 holm=0.0002736 z=-4.15
+MIG f15 ring M1 vs M3: p=3.04e-05 holm=0.0002736 z=-4.17
+MIG f15 ring M2 vs M3: p=0.9567 holm=1 z=0.05
+MIG f16 graph M1 vs M2: p=0.05001 holm=0.35 z=-1.96
+MIG f16 graph M1 vs M3: p=0.09749 holm=0.425 z=-1.66
+MIG f16 graph M2 vs M3: p=0.8187 holm=1 z=0.23
+MIG f16 tree M1 vs M2: p=0.05649 holm=0.35 z=-1.91
+MIG f16 tree M1 vs M3: p=0.085 holm=0.425 z=-1.72
+MIG f16 tree M2 vs M3: p=0.8418 holm=1 z=0.20
+MIG f16 ring M1 vs M2: p=0.008315 holm=0.07483 z=-2.64
+MIG f16 ring M1 vs M3: p=0.02608 holm=0.2086 z=-2.23
+MIG f16 ring M2 vs M3: p=0.7901 holm=1 z=0.27
+MIG f18 graph M1 vs M2: p=0.02437 holm=0.195 z=-2.25
+MIG f18 graph M1 vs M3: p=0.01594 holm=0.1434 z=-2.41
+MIG f18 graph M2 vs M3: p=0.807 holm=1 z=-0.24
+MIG f18 tree M1 vs M2: p=0.865 holm=1 z=0.17
+MIG f18 tree M1 vs M3: p=0.5395 holm=1 z=-0.61
+MIG f18 tree M2 vs M3: p=0.4119 holm=1 z=-0.82
+MIG f18 ring M1 vs M2: p=0.02921 holm=0.2044 z=-2.18
+MIG f18 ring M1 vs M3: p=0.1691 holm=1 z=-1.37
+MIG f18 ring M2 vs M3: p=0.1761 holm=1 z=1.35
+MIG f19 graph M1 vs M2: p=0.08152 holm=0.4891 z=1.74
+MIG f19 graph M1 vs M3: p=0.08152 holm=0.4891 z=1.74
+MIG f19 graph M2 vs M3: p=1 holm=1 z=0.00
+MIG f19 tree M1 vs M2: p=0.08152 holm=0.4891 z=-1.74
+MIG f19 tree M1 vs M3: p=0.002788 holm=0.02509 z=-2.99
+MIG f19 tree M2 vs M3: p=0.08547 holm=0.4891 z=-1.72
+MIG f19 ring M1 vs M2: p=0.1608 holm=0.4891 z=-1.40
+MIG f19 ring M1 vs M3: p=0.002788 holm=0.02509 z=-2.99
+MIG f19 ring M2 vs M3: p=0.03716 holm=0.2601 z=-2.08
+MIG f23 graph M1 vs M2: p=0.2062 holm=0.8247 z=1.26
+MIG f23 graph M1 vs M3: p=0.007924 holm=0.06339 z=2.66
+MIG f23 graph M2 vs M3: p=0.06772 holm=0.4741 z=1.83
+MIG f23 tree M1 vs M2: p=0.836 holm=1 z=-0.21
+MIG f23 tree M1 vs M3: p=0.9 holm=1 z=0.13
+MIG f23 tree M2 vs M3: p=0.8883 holm=1 z=0.14
+MIG f23 ring M1 vs M2: p=0.112 holm=0.6328 z=-1.59
+MIG f23 ring M1 vs M3: p=0.004324 holm=0.03892 z=-2.85
+MIG f23 ring M2 vs M3: p=0.1055 holm=0.6328 z=-1.62
+MIG f24 graph M1 vs M2: p=0.652 holm=1 z=-0.45
+MIG f24 graph M1 vs M3: p=0.6627 holm=1 z=-0.44
+MIG f24 graph M2 vs M3: p=1 holm=1 z=0.00
+MIG f24 tree M1 vs M2: p=0.1023 holm=0.614 z=-1.63
+MIG f24 tree M1 vs M3: p=0.03778 holm=0.2939 z=-2.08
+MIG f24 tree M2 vs M3: p=0.8534 holm=1 z=-0.18
+MIG f24 ring M1 vs M2: p=0.03265 holm=0.2939 z=-2.14
+MIG f24 ring M1 vs M3: p=0.03644 holm=0.2939 z=-2.09
+MIG f24 ring M2 vs M3: p=0.8073 holm=1 z=0.24
+
+=== Wilcoxon rank-sum: topologies within each migration option ===
+TOPO f15 M1 graph vs tree: p=0.5215 holm=1 z=-0.64
+TOPO f15 M1 graph vs ring: p=0.9312 holm=1 z=-0.09
+TOPO f15 M1 tree vs ring: p=0.4955 holm=1 z=0.68
+TOPO f15 M2 graph vs tree: p=4.731e-06 holm=2.839e-05 z=-4.58
+TOPO f15 M2 graph vs ring: p=1.365e-08 holm=1.229e-07 z=-5.68
+TOPO f15 M2 tree vs ring: p=0.2797 holm=1 z=-1.08
+TOPO f15 M3 graph vs tree: p=6.038e-07 holm=4.227e-06 z=-4.99
+TOPO f15 M3 graph vs ring: p=1.923e-08 holm=1.539e-07 z=-5.62
+TOPO f15 M3 tree vs ring: p=0.4071 holm=1 z=-0.83
+TOPO f16 M1 graph vs tree: p=0.1689 holm=1 z=-1.38
+TOPO f16 M1 graph vs ring: p=0.1392 holm=1 z=-1.48
+TOPO f16 M1 tree vs ring: p=0.8941 holm=1 z=-0.13
+TOPO f16 M2 graph vs tree: p=0.2198 holm=1 z=-1.23
+TOPO f16 M2 graph vs ring: p=0.04282 holm=0.3853 z=-2.03
+TOPO f16 M2 tree vs ring: p=0.5201 holm=1 z=-0.64
+TOPO f16 M3 graph vs tree: p=0.2519 holm=1 z=-1.15
+TOPO f16 M3 graph vs ring: p=0.1259 holm=1 z=-1.53
+TOPO f16 M3 tree vs ring: p=0.3632 holm=1 z=-0.91
+TOPO f18 M1 graph vs tree: p=3.965e-05 holm=0.0003568 z=-4.11
+TOPO f18 M1 graph vs ring: p=0.001057 holm=0.0074 z=-3.27
+TOPO f18 M1 tree vs ring: p=0.3042 holm=0.6084 z=1.03
+TOPO f18 M2 graph vs tree: p=0.03776 holm=0.151 z=-2.08
+TOPO f18 M2 graph vs ring: p=0.0002675 holm=0.00214 z=-3.64
+TOPO f18 M2 tree vs ring: p=0.07483 holm=0.2245 z=-1.78
+TOPO f18 M3 graph vs tree: p=0.005557 holm=0.03334 z=-2.77
+TOPO f18 M3 graph vs ring: p=0.006211 holm=0.03334 z=-2.74
+TOPO f18 M3 tree vs ring: p=0.7958 holm=0.7958 z=-0.26
+TOPO f19 M1 graph vs tree: p=0.08152 holm=0.5707 z=1.74
+TOPO f19 M1 graph vs ring: p=0.08152 holm=0.5707 z=1.74
+TOPO f19 M1 tree vs ring: p=1 holm=1 z=0.00
+TOPO f19 M2 graph vs tree: p=0.08152 holm=0.5707 z=-1.74
+TOPO f19 M2 graph vs ring: p=0.1608 holm=0.6432 z=-1.40
+TOPO f19 M2 tree vs ring: p=0.6547 holm=1 z=0.45
+TOPO f19 M3 graph vs tree: p=0.002788 holm=0.02509 z=-2.99
+TOPO f19 M3 graph vs ring: p=0.002788 holm=0.02509 z=-2.99
+TOPO f19 M3 tree vs ring: p=0.9168 holm=1 z=0.10
+TOPO f23 M1 graph vs tree: p=0.01563 holm=0.1251 z=2.42
+TOPO f23 M1 graph vs ring: p=0.001903 holm=0.01713 z=3.10
+TOPO f23 M1 tree vs ring: p=0.3218 holm=1 z=0.99
+TOPO f23 M2 graph vs tree: p=0.2488 holm=1 z=1.15
+TOPO f23 M2 graph vs ring: p=0.3711 holm=1 z=0.89
+TOPO f23 M2 tree vs ring: p=0.6843 holm=1 z=-0.41
+TOPO f23 M3 graph vs tree: p=0.3869 holm=1 z=-0.87
+TOPO f23 M3 graph vs ring: p=0.05004 holm=0.3003 z=-1.96
+TOPO f23 M3 tree vs ring: p=0.03032 holm=0.2122 z=-2.17
+TOPO f24 M1 graph vs tree: p=0.8073 holm=1 z=0.24
+TOPO f24 M1 graph vs ring: p=0.7958 holm=1 z=-0.26
+TOPO f24 M1 tree vs ring: p=0.5592 holm=1 z=-0.58
+TOPO f24 M2 graph vs tree: p=0.61 holm=1 z=-0.51
+TOPO f24 M2 graph vs ring: p=0.07483 holm=0.6734 z=-1.78
+TOPO f24 M2 tree vs ring: p=0.1624 holm=1 z=-1.40
+TOPO f24 M3 graph vs tree: p=0.3403 holm=1 z=-0.95
+TOPO f24 M3 graph vs ring: p=0.08236 holm=0.6734 z=-1.74
+TOPO f24 M3 tree vs ring: p=0.4376 holm=1 z=-0.78
+
+significant wins (winner, loser): migration {('M3', 'M1'): 1, ('M1', 'M2'): 1, ('M1', 'M3'): 4}
+significant wins (winner, loser): topology {('graph', 'tree'): 5, ('graph', 'ring'): 6, ('ring', 'graph'): 1}
+
+=== Friedman tests on median final error ===
+All nine configurations: k=9 n=6 chi2=20.526 p=0.008517 F=3.736 pF=0.002398 ranks=[3.83, 4.58, 2.75, 4.17, 6.25, 5.58, 3.5, 7.08, 7.25]
+Topology: k=3 n=18 chi2=8.444 p=0.01467 F=5.210 pF=0.01063 ranks=[1.56, 2.06, 2.39]
+Migration option: k=3 n=18 chi2=7.053 p=0.02941 F=4.142 pF=0.02456 ranks=[1.56, 2.31, 2.14]
+
+=== Post-hoc Wilcoxon signed-rank (18 blocks), Holm ===
+Topology graph vs tree: wins 11/18 W+=22.0 W-=83.0 n=14 p=0.05701 holm=0.1274
+Topology graph vs ring: wins 11/18 W+=21.0 W-=84.0 n=14 p=0.04871 holm=0.1274
+Topology tree vs ring: wins 9/18 W+=13.0 W-=65.0 n=12 p=0.04248 holm=0.1274
+Migration M1 vs M2: wins 11/18 W+=24.0 W-=96.0 n=15 p=0.04102 holm=0.09009
+Migration M1 vs M3: wins 12/18 W+=22.0 W-=98.0 n=15 p=0.03003 holm=0.09009
+Migration M2 vs M3: wins 4/18 W+=64.0 W-=14.0 n=12 p=0.05225 holm=0.09009
+
+=== Initial distribution ===
+graph: edges 276 mean hetero fraction 0.783 range 0.783-0.783 isolated-homogeneous islands 0.00
+tree: edges 23 mean hetero fraction 0.780 range 0.522-1.000 isolated-homogeneous islands 2.79
+ring: edges 24 mean hetero fraction 0.784 range 0.500-1.000 isolated-homogeneous islands 0.91
+
+=== Diversity of optimizers at the end ===
+graph base: single-optimizer endings 173/180, mean distinct 1.06
+graph pbwr: single-optimizer endings 155/180, mean distinct 1.18
+graph pbest: single-optimizer endings 167/180, mean distinct 1.09
+tree base: single-optimizer endings 135/180, mean distinct 1.37
+tree pbwr: single-optimizer endings 50/180, mean distinct 2.33
+tree pbest: single-optimizer endings 49/180, mean distinct 2.29
+ring base: single-optimizer endings 126/180, mean distinct 1.46
+ring pbwr: single-optimizer endings 54/180, mean distinct 2.27
+ring pbest: single-optimizer endings 56/180, mean distinct 2.22
+
+=== Optimizer changes per run (median) ===

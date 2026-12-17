@@ -1,0 +1,6 @@
+Evaluating function BBOB f12: Bent Cigar (D=20, instance=2) using optimizer SHADE
+Best solution found:
+Position: 3.7408 3.7608 -0.116 -0.9416 -2.492 -1.012 -1.3128 2.5648 1.0216 3.0744 3.46 1.768 -0.596 -1.6632 -2.6328 -1.1584 3.936 -1.7544 -2.8256 2.7952 
+Value: -254.82
+Optimum: -254.82
+Error: 2.84217e-14

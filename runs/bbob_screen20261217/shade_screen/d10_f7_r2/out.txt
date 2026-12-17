@@ -1,0 +1,6 @@
+Evaluating function BBOB f7: Step Ellipsoidal (D=10, instance=2) using optimizer SHADE
+Best solution found:
+Position: 2.02644 2.2918 3.30418 1.88005 -2.07981 -1.13818 2.21597 0.873061 1.0759 -1.44955 
+Value: 35.5527
+Optimum: 35.35
+Error: 0.202707
