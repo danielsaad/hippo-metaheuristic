@@ -1,0 +1,6 @@
+Evaluating function BBOB f20: Schwefel (D=20, instance=4) using optimizer GWO
+Best solution found:
+Position: 0.622353 0.627333 0.405917 0.297312 0.125081 0.0318597 -0.0812787 0.1376 -0.377061 2.52268 0.0803179 2.61099 0.228733 1.55727 2.24175 0.613649 -2.47793 -2.01115 2.12853 -2.09879 
+Value: -143.861
+Optimum: -144.96
+Error: 1.0987

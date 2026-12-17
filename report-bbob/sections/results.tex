@@ -1,0 +1,348 @@
+\section{Results}\label{sec:results}
+
+\subsection{Quality of the final solutions}
+
+Table~\ref{tab:final} gives, for each function and configuration, the median and the interquartile
+range of the final error over the 30 runs, and Table~\ref{tab:solved} the number of runs that reached
+the COCO target $10^{-8}$. Figures~\ref{fig:conv-a} and~\ref{fig:conv-b} show the median error of the
+best island over the generations.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Final error $f-f^\ast$ of the best island after 100 generations: median and interquartile
+    range (Q1--Q3) over 30 runs. The configuration with the lowest median on each function is shaded.}
+  \label{tab:final}
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}llllllll l@{}}
+    \toprule
+    & & & \multicolumn{2}{c}{M1 (all, bwr, worst)} & \multicolumn{2}{c}{M2 (prob., bwr, worst)} &
+      \multicolumn{2}{c}{M3 (prob., best, if better)} \\
+    \cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+    Func. & $f^\ast$ & Topology & median & Q1--Q3 & median & Q1--Q3 & median & Q1--Q3 \\
+    \midrule
+    \input{tables/final_error}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Runs (out of 30) whose final error is below $10^{-8}$.}
+  \label{tab:solved}
+  \small
+  \begin{tabular}{@{}lccccccccc@{}}
+    \toprule
+    & \multicolumn{3}{c}{graph} & \multicolumn{3}{c}{tree} & \multicolumn{3}{c}{ring} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+    Function & M1 & M2 & M3 & M1 & M2 & M3 & M1 & M2 & M3 \\
+    \midrule
+    \input{tables/solved}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{The island model solves runs that no optimizer solved alone.} In the standalone screening
+no optimizer reached $10^{-8}$ on any of the six functions. The island model does on three of them:
+f15 (16 of 270 runs), f18 (28) and f23 (66). The comparison is only indicative, because the 24
+islands together spend about 24 times the evaluation budget of one standalone run.
+
+\paragraph{The complete graph gives the best results.} The complete graph is better than the tree and
+the ring on f18 with every migration option (often by an order of magnitude), on f15 with the
+probabilistic options and on f19 with M3, and it accounts for most of
+the solved runs on f15 (15 of 16), f16 (8 of 11) and f18 (23 of 28). On f23 with M1 the ring is
+better than the graph. On f16 and f24 the differences between topologies are small.
+
+\paragraph{The probabilistic migration helps on the complete graph and hurts on sparse topologies.}
+On the complete graph, M3 is the best configuration of f15 (median 0.99, 9 solved runs) and of f23
+(median $9.8\times10^{-3}$, 14 solved runs). On the tree and the ring, M2 and M3 are generally worse
+than M1 (f15, f16, f24 and, on the ring, f18). The reason is the amount of information that reaches
+each island. With M1 every island receives three migrants from its neighbours at every migration
+step. With the probabilistic policy each edge is used with probability $P(i\to j)\le P_{\max}=0.6$,
+in practice around 0.15--0.22; in the complete graph an island still has 23 incoming edges and
+receives several migrants, but in the ring, with two incoming edges, it receives nothing in most
+migration steps and the islands evolve almost in isolation.
+
+\paragraph{f19 and f24 do not discriminate.} On f19 (Griewank--Rosenbrock) 249 of the 270 runs counted
+end at exactly the same error, $1.5708\times10^{-2}\approx\pi/200$, in every configuration: a deep
+local attractor next to the global optimum that none of the four optimizers escapes (the unit tests
+of the benchmark suite confirm that the optimum value $f^\ast$ is attained at $x^\ast$). On f24
+(Lunacek bi-Rastrigin) all configurations stay at errors between 4 and 9 with wide, overlapping
+ranges.
+
+\begin{figure}[!htbp]
+  \centering
+  \textbf{f15}\par\input{figures/convergence_f15}\par\medskip
+  \textbf{f16}\par\input{figures/convergence_f16}\par\medskip
+  \textbf{f18}\par\input{figures/convergence_f18}
+  \caption{Median error of the best island over the generations (30 runs), for f15, f16 and f18.
+    Errors below $10^{-8}$ are plotted at $10^{-8}$.}
+  \label{fig:conv-a}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \textbf{f19}\par\input{figures/convergence_f19}\par\medskip
+  \textbf{f23}\par\input{figures/convergence_f23}\par\medskip
+  \textbf{f24}\par\input{figures/convergence_f24}
+  \caption{Median error of the best island over the generations (30 runs), for f19, f23 and f24.}
+  \label{fig:conv-b}
+\end{figure}
+
+\subsection{Evolution of the optimizers in the islands}\label{sec:evolution}
+
+Figures~\ref{fig:islands-f15}--\ref{fig:islands-f24} show, for each function, the optimizer run by
+each of the 24 islands in every generation, for one representative run of each configuration (the
+run with the median final error). Figures~\ref{fig:shares-f15}--\ref{fig:shares-f24} show the share
+of islands running each optimizer over the generations, averaged over the 30 runs, and
+Table~\ref{tab:diversity} counts the runs that end with all islands on a single optimizer.
+
+\paragraph{The first reconfiguration decides the dominant optimizer.} At generation 10 most islands
+are stagnated and all of them receive the optimizer of the island with the best fitness. That island
+runs SHADE in at least 89\% of the runs on f15, f18, f23 and f24, GWO in 74\% of the runs on f16 and
+HO in 63\% of the runs on f19. This agrees with the standalone ranking of
+Table~\ref{tab:screening} except on f23, where HO had the lowest standalone median error but SHADE
+islands lead in the archipelago. After generation 10, SHADE therefore runs on most islands on four of the
+six functions.
+
+\paragraph{The dominant optimizer can change later, through migration.} Although SHADE leads at
+generation 10 in almost every run on f15, about 40\% of the runs on that function end with most
+islands running WOA or HO. The mechanism is the interaction between migration and the choice rule:
+migration copies the best solution into other islands, and the \cli{best} choice rule credits the
+optimizer of the island that \emph{holds} the best solution, which after migration is not necessarily
+the optimizer that found it. A WOA or HO island that improves a received SHADE solution at the right
+moment spreads its own optimizer at the next reconfiguration.
+
+\paragraph{Sparse topologies combined with probabilistic migration preserve heterogeneity.} With the
+complete graph almost every run ends with all islands on the same optimizer (155--173 of 180 runs).
+With the tree or the ring and M1 this drops to 126--135 runs, and with M2 or M3 to about 50 runs,
+with 2.2--2.3 distinct optimizers at the end on average. On f16, where GWO leads early, the tree and
+the ring with probabilistic migration keep a mix of GWO, WOA, SHADE and HO until the end
+(Figure~\ref{fig:shares-f16}). The heterogeneity preserved in this way did \emph{not} translate into
+better solutions in these experiments: the configurations that keep the most optimizers (tree and
+ring with M2 or M3) have the worst mean ranks (Section~\ref{sec:stats}).
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Diversity of optimizers at the end of the runs, over the six functions (180 runs per
+    configuration): runs in which all islands run the same optimizer, and mean number of distinct
+    optimizers in the final generation.}
+  \label{tab:diversity}
+  \small
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    & \multicolumn{2}{c}{M1} & \multicolumn{2}{c}{M2} & \multicolumn{2}{c}{M3} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+    Topology & single & distinct & single & distinct & single & distinct \\
+    \midrule
+    \input{tables/final_diversity}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Share of islands (\%) running HO, GWO, WOA and SHADE at the end of the runs (average over 30
+    runs). At the start every optimizer has 25\%.}
+  \label{tab:shares}
+  \scriptsize
+  \setlength{\tabcolsep}{2.6pt}
+  \begin{tabular}{@{}ll rrrr rrrr rrrr@{}}
+    \toprule
+    & & \multicolumn{4}{c}{M1} & \multicolumn{4}{c}{M2} & \multicolumn{4}{c}{M3} \\
+    \cmidrule(lr){3-6}\cmidrule(lr){7-10}\cmidrule(l){11-14}
+    Func. & Topology & HO & GWO & WOA & SHADE & HO & GWO & WOA & SHADE & HO & GWO & WOA & SHADE \\
+    \midrule
+    \input{tables/final_shares}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\newcommand{\islandsfigure}[1]{%
+  \begin{figure}[!htbp]
+    \centering
+    \resizebox{\textwidth}{!}{\input{figures/islands_f#1}}
+    \par\smallskip\legendline
+    \caption{Optimizer run by each island (rows, island 0 at the top) in every generation (columns)
+      on f#1, for the run with the median final error of each configuration. Rows: topology; columns:
+      migration option. White lines mark the reconfiguration and migration steps every 10
+      generations.}
+    \label{fig:islands-f#1}
+  \end{figure}}
+
+\newcommand{\sharesfigure}[1]{%
+  \begin{figure}[!htbp]
+    \centering
+    \input{figures/shares_f#1}
+    \par\smallskip\legendline
+    \caption{Share of islands running each optimizer over the generations on f#1, averaged over 30
+      runs. Rows: topology; columns: migration option.}
+    \label{fig:shares-f#1}
+  \end{figure}}
+
+\islandsfigure{15}
+\sharesfigure{15}
+\islandsfigure{16}
+\sharesfigure{16}
+\islandsfigure{18}
+\sharesfigure{18}
+\islandsfigure{19}
+\sharesfigure{19}
+\islandsfigure{23}
+\sharesfigure{23}
+\islandsfigure{24}
+\sharesfigure{24}
+
+\FloatBarrier
+
+\section{Statistical validation}\label{sec:stats}
+
+\subsection{Friedman tests across functions}
+
+Table~\ref{tab:friedman} gives the Friedman tests. All three are significant at $\alpha=0.05$:
+\begin{itemize}[itemsep=1pt]
+  \item Among the nine configurations ($p=0.0085$; Iman--Davenport $p=0.0024$) the best mean ranks
+    are those of graph/M3 (2.75), ring/M1 (3.50) and graph/M1 (3.83); the worst are those of tree/M2
+    (6.25), ring/M2 (7.08) and ring/M3 (7.25).
+  \item Among the topologies ($p=0.015$; $p=0.011$) the mean ranks are graph 1.56, tree 2.06 and ring
+    2.39.
+  \item Among the migration options ($p=0.029$; $p=0.025$) the mean ranks are M1 1.56, M3 2.14 and
+    M2 2.31.
+\end{itemize}
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Friedman tests on the median final error. $k$ is the number of treatments; $\chi^2_F$ the
+    tie-corrected Friedman statistic with its $p$-value; $F_F$ the Iman--Davenport statistic with its
+    $p$-value. Lower mean rank is better.}
+  \label{tab:friedman}
+  \small
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Comparison & Blocks & $k$ & $\chi^2_F$ & $p$ & $F_F$ & $p$ \\
+    \midrule
+    \input{tables/friedman}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The post-hoc Wilcoxon signed-rank tests over the 18 blocks (Table~\ref{tab:signedrank}) point in the
+same direction: the graph is better than the tree and the ring, the tree is better than the ring,
+and M1 is better than M2 and M3, with unadjusted $p$-values between 0.03 and 0.06. After Holm's
+correction for the three comparisons of each factor none of them is significant on its own
+($0.09\le p\le0.13$). In other words, the Friedman tests establish that topology and migration
+option matter, but 18 blocks are not enough to establish every pairwise difference; the pairwise
+evidence comes from the per-function tests below.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Post-hoc exact Wilcoxon signed-rank tests over the 18 blocks of the Friedman tests. ``Wins''
+    counts the blocks in which the first treatment has the lower median error (ties excluded);
+    $W^+$ and $W^-$ are the rank sums of the positive and negative differences (first minus second).
+    The last column names the better treatment when the Holm-adjusted $p$-value is below 0.05.}
+  \label{tab:signedrank}
+  \small
+  \begin{tabular}{@{}llcrrrrl@{}}
+    \toprule
+    Factor & Comparison & Wins & $W^+$ & $W^-$ & $p$ & Holm $p$ & Better \\
+    \midrule
+    \input{tables/signedrank}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Wilcoxon rank-sum tests per function}
+
+Tables~\ref{tab:ranksum-topo} and~\ref{tab:ranksum-mig} compare the 30 final errors of pairs of
+configurations on each function. After Holm's correction:
+\begin{itemize}[itemsep=1pt]
+  \item \textbf{Topology.} The graph is significantly better than the tree in 5 comparisons and than
+    the ring in 6 (both: f15 with M2 and M3, f18 with M1 and M3, f19 with M3; ring only: f18 with
+    M2); the ring is
+    significantly better than the graph in one (f23 with M1). The tree and the ring are never
+    significantly different.
+  \item \textbf{Migration.} M1 is significantly better than M3 in 4 comparisons (f15 on the ring,
+    f19 on the tree and the ring, f23 on the ring) and than M2 in one (f15 on the ring); M3 is
+    significantly better than M1 in one (f15 on the graph). M2 and M3 are never significantly
+    different.
+\end{itemize}
+These tests confirm the observations of Section~\ref{sec:results}: dense connectivity helps on these
+functions, and the probabilistic policy is competitive only on the complete graph.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Wilcoxon rank-sum tests between topologies, for each function and migration option ($n=30$
+    per sample). Holm adjustment over the 9 tests of each function. The last column names the
+    topology with the lower errors when the adjusted $p$-value is below 0.05.}
+  \label{tab:ranksum-topo}
+  \scriptsize
+  \begin{tabular}{@{}lllrrl@{}}
+    \toprule
+    Function & Migration & Comparison & $p$ & Holm $p$ & Better \\
+    \midrule
+    \input{tables/ranksum_topology}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Wilcoxon rank-sum tests between migration options, for each function and topology ($n=30$
+    per sample). Holm adjustment over the 9 tests of each function. The last column names the option
+    with the lower errors when the adjusted $p$-value is below 0.05.}
+  \label{tab:ranksum-mig}
+  \scriptsize
+  \begin{tabular}{@{}lllrrl@{}}
+    \toprule
+    Function & Topology & Comparison & $p$ & Holm $p$ & Better \\
+    \midrule
+    \input{tables/ranksum_migration}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\FloatBarrier
+
+\section{Discussion and suggestions}\label{sec:discussion}
+
+\paragraph{Main conclusions.}
+\begin{enumerate}[itemsep=2pt]
+  \item On the six BBOB functions that none of the four optimizers solves alone, the reconfigurable
+    HePIM with HO, GWO, WOA and SHADE reaches the COCO target in some runs on three of them (f15,
+    f18, f23), which supports the adequacy of reconfigurable HePIMs for continuous optimization.
+  \item The topology matters (Friedman $p=0.015$): the complete graph gives the best final errors, and
+    is significantly better than the tree and the ring in 11 of the 54 per-function comparisons (on
+    f15, f18 and f19), while the ring is better than the graph in one (f23).
+  \item The migration option matters (Friedman $p=0.029$): the existing migration M1 has the best mean
+    rank overall. The probabilistic policy of \citet{santos2026probabilistic} with its own selection
+    and replacement (M3) is the best configuration on the complete graph for f15 and f23, but it is
+    worse than M1 on sparse topologies, where it leaves islands without migrants for long periods.
+  \item Sparse topologies and probabilistic migration preserve the heterogeneity of the archipelago
+    (about 2.3 distinct optimizers at the end against about 1.1 on the graph), but in these
+    experiments the preserved heterogeneity did not improve the final solutions.
+  \item The dominant optimizer is decided at the first reconfiguration by the \cli{best} choice rule
+    (SHADE on four functions, GWO on f16, HO on f19), mostly in agreement with the best standalone
+    optimizer of each function; migration can later transfer the leadership to the optimizer of an island that
+    received and improved the best solution.
+\end{enumerate}
+
+\paragraph{Suggestions for the next experiments.}
+\begin{itemize}[itemsep=2pt]
+  \item \textbf{Calibrate $P_{\max}$ to the topology.} The probabilistic policy was designed for a
+    complete graph of four islands. In sparse topologies a larger $P_{\max}$, or a probability
+    normalized by the in-degree of the receiver, would keep the information flow comparable to M1;
+    \cli{--p-max} already allows trying values up to 1.
+  \item \textbf{Combine probabilistic migration with other choice rules.} The heterogeneity preserved
+    by the tree and the ring is lost to the \cli{best} rule at every reconfiguration; the
+    \cli{diversity} and \cli{random} rules, or a rule that gives each stagnated island the optimizer
+    of its best \emph{neighbour}, may exploit it better.
+  \item \textbf{Count function evaluations.} The weights of the probabilistic policy depend on the
+    progress $\tau$; measuring it in evaluations, as in the technical report, would require counting
+    evaluations in the optimizers, which would also allow COCO-style budget comparisons.
+  \item \textbf{Replace f19 and add a second dimension.} f19 traps every configuration in the same
+    local attractor; f17, f20 and f22 at $D=20$, which no optimizer solves alone either, are natural
+    replacements, and $D=20$ versions of the selected functions would test scalability.
+  \item \textbf{Check the effect of the random placement.} The initial position of the optimizers in
+    the tree and the ring is random (Table~\ref{tab:initial}); with more runs, or with fixed
+    placements, one could test whether clustering identical optimizers matters.
+\end{itemize}

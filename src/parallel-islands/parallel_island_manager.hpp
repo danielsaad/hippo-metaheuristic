@@ -113,6 +113,12 @@ class ParallelIslandManager {
     [[nodiscard]] bool should_migrate(const HomogeneousIsland &source,
                                       const HomogeneousIsland &destination) const;
 
+    /**
+     * @brief Let the migration policy observe the archipelago before a migration step.
+     */
+    void prepare_migration(const vector<HomogeneousIsland> &islands, size_t generation,
+                           size_t total_generations);
+
   private:
     std::unique_ptr<TopologyPolicyInterface> _topology_policy;
     std::unique_ptr<SelectionPolicyInterface> _selection_policy;

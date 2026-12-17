@@ -1,0 +1,6 @@
+Evaluating function BBOB f11: Discus (D=20, instance=4) using optimizer SHADE
+Best solution found:
+Position: -0.2968 3.5784 3.9792 -1.3728 -1.3056 3.2768 -1.5872 2.7736 2.0352 2.6752 -1.8824 -1.5544 -3.8648 0.524 -1.8176 0.2048 1.556 -3.9032 -1.62 0.7424 
+Value: 937.84
+Optimum: 937.84
+Error: 5.68434e-13

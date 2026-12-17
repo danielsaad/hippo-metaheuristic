@@ -1,0 +1,6 @@
+Evaluating function BBOB f9: Rosenbrock (Rotated) (D=10, instance=2) using optimizer SHADE
+Best solution found:
+Position: 0.926483 0.521513 0.183706 0.323185 -0.937135 0.289892 0.0579912 -0.369028 -0.266381 0.242269 
+Value: 47.51
+Optimum: 47.51
+Error: 0

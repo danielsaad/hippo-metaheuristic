@@ -1,0 +1,6 @@
+Evaluating function BBOB f23: Katsuura (D=20, instance=5) using optimizer SHADE
+Best solution found:
+Position: 2.52994 1.65553 1.03445 -0.458077 0.69072 1.42608 3.73577 2.09557 4.08294 -2.98769 -0.200231 0.00116256 -2.79624 -1.05446 1.12412 -0.517054 3.7347 -1.17946 2.34378 0.983485 
+Value: -44.0999
+Optimum: -44.43
+Error: 0.330067

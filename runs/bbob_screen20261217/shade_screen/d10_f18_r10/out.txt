@@ -1,0 +1,6 @@
+Evaluating function BBOB f18: Schaffer's F7 (Moderately Ill-Conditioned) (D=10, instance=5) using optimizer SHADE
+Best solution found:
+Position: -1.59501 0.382559 1.31111 -1.85675 -2.67779 1.40501 -1.59008 -2.14531 -3.3713 1.4064 
+Value: -147.869
+Optimum: -147.9
+Error: 0.031448

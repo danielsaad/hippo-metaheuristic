@@ -1,0 +1,6 @@
+Evaluating function BBOB f19: Composite Griewank-Rosenbrock (F8F2) (D=10, instance=5) using optimizer HO
+Best solution found:
+Position: 0.00805958 0.00801655 -0.0168844 0.0194586 -0.000164459 -0.00628064 -0.0201696 -0.00338039 0.000520977 0.00837385 
+Value: -613.063
+Optimum: -613.08
+Error: 0.0171737

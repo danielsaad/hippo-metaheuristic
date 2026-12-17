@@ -1,0 +1,6 @@
+Evaluating function BBOB f23: Katsuura (D=20, instance=2) using optimizer GWO
+Best solution found:
+Position: -0.174031 -0.256994 2.38619 -3.14996 2.84945 -3.05852 2.39991 2.21613 -2.59686 0.114918 -2.35253 2.40276 -0.0603291 0.433401 -0.127712 3.61074 -2.41874 -4.32162 0.465224 2.69572 
+Value: 1.79528
+Optimum: 0.01
+Error: 1.78528

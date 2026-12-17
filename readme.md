@@ -96,10 +96,11 @@ case-sensitive strings.
 | `--gwo-iterations` | `60` | Maximum optimizer iterations for each GWO island. |
 | `--ho-iterations` | `60` | Maximum optimizer iterations for each HO island. |
 | `--woa-iterations` | `60` | Maximum optimizer iterations for each WOA island. |
-| `--topology` | `graph` | Island connections: `graph` connects every island to every other island; `tree` connects islands in a binary-tree arrangement; `k-partite` connects two islands if and only if they run different optimizers (and dynamically updates after reconfiguration). |
-| `--migration-policy` | `all` | Island migration eligibility policy: `all` allows migration between any pair of neighboring islands; `different-optimizer` allows migration only between neighboring islands running different optimizer types. |
-| `--selection` | `bwr` | Migrant selection policy. `bwr` selects the best, worst, and one random candidate from the migration pool. |
-| `--replacement` | `worst` | Island replacement policy. `worst` replaces the receiving island's worst candidates with migrants. |
+| `--topology` | `graph` | Island connections: `graph` connects every island to every other island; `tree` connects islands in a binary-tree arrangement; `ring` connects each island to its two neighbors on a ring (islands are placed in shuffled order); `k-partite` connects two islands if and only if they run different optimizers (and dynamically updates after reconfiguration). |
+| `--migration-policy` | `all` | Island migration eligibility policy: `all` allows migration between any pair of neighboring islands; `different-optimizer` allows migration only between neighboring islands running different optimizer types; `probabilistic` uses each directed edge with a probability computed from fitness gain, receiver stagnation and spatial distance (see [Probabilistic migration](#probabilistic-migration)). |
+| `--p-max` | `0.6` | Upper bound $P_{\max} \in (0, 1]$ of the `probabilistic` migration policy. Ignored by the other policies. |
+| `--selection` | `bwr` | Migrant selection policy. `bwr` selects the best, worst, and one random candidate from the pool of all permitted senders; `best` sends the best individual of every permitted sender (one migrant per active edge). |
+| `--replacement` | `worst` | Island replacement policy. `worst` replaces the receiving island's worst candidates with migrants; `worst-if-better` pairs migrants (best first) with the worst residents (worst first) and replaces a resident only when the migrant is strictly better. |
 | `--reconfiguration` | `stagnated` | Reconfiguration policy: `stagnated` changes an island's optimizer when it stagnates; `none` disables optimizer reconfiguration. |
 | `--stg-gen` | `5` | Stagnation window for the `stagnated` policy: number of most recent generations inspected. Must be at least 2. |
 | `--stg-threshold` | `1e-6` | Stagnation threshold for the `stagnated` policy: an island is stagnated when its best fitness improved by less than this value over the last `--stg-gen` generations. Must be non-negative. |
@@ -113,6 +114,37 @@ optimizer iteration values must also be positive. Agent counts set the populatio
 `--generations` controls how many times the island runner advances the islands; each
 `--*-iterations` option sets the maximum-iteration value used to create islands of that optimizer
 type.
+
+#### Probabilistic migration
+
+`--migration-policy probabilistic` implements the policy proposed by Carlos Eduardo da Silva Santos
+in the technical report *Probabilistic Migration Policy Based on Centroid Diversity and Fitness
+Differential for Heterogeneous Island Models* (with a Python prototype). At every migration step, each directed edge $i \to j$ of the topology is used
+independently with probability
+
+$$P(i \to j) = P_{\max}\,\bigl(w_1(\tau)\,\Delta F_{i\to j} + w_2\,\mathrm{Stag}_j + w_3(\tau)\,\mathrm{Dist}_{i,j}\bigr),$$
+
+where $L_{\max} = \lVert ub - lb \rVert$, and
+
+- $\Delta F_{i\to j} = \max\bigl(0, (f^*_j - f^*_i)/(|f^*_j| + |f^*_i| + 10^{-12})\bigr)$ is the relative
+  gain of the sender's best over the receiver's best;
+- $\mathrm{Stag}_j = 1 - \min(1, D_j / D_0)$, with $D_j$ the mean distance of island $j$'s agents to
+  their centroid divided by $L_{\max}$;
+- $\mathrm{Dist}_{i,j} = \lVert x^*_i - c_j \rVert / L_{\max}$ is the distance from the sender's best to the
+  receiver's centroid;
+- $w_1 = 0.20 + 0.50\tau$, $w_2 = 0.30$, $w_3 = 0.50 - 0.50\tau$.
+
+Two adaptations to this code base: the progress $\tau$ is `generation / --generations` rather than a
+ratio of function evaluations, and $D_0 = 1/\sqrt{12}$, the expected normalized diversity of a
+uniformly initialized population, because islands initialize inside their first generation. The
+report pairs this policy with sending each sender's best individual and elitist replacement, which
+corresponds to `--selection best --replacement worst-if-better`; the policy also works with the
+other selection and replacement options. Example:
+
+```sh
+./bin/parallel_islands -f 8 --ho 6 --gwo 6 --woa 6 --shade 6 --migration-policy probabilistic \
+  --p-max 0.6 --selection best --replacement worst-if-better
+```
 
 ### Benchmark functions
 

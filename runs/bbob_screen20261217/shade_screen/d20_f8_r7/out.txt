@@ -1,0 +1,6 @@
+Evaluating function BBOB f8: Rosenbrock (Original) (D=20, instance=2) using optimizer SHADE
+Best solution found:
+Position: -2.8482 1.1766 1.524 -1.5516 -2.0436 0.1578 -1.9602 -1.2054 1.1946 2.9352 -0.8256 -1.1094 -0.4716 -2.799 1.056 -0.7182 0.663 -2.6442 -1.9578 -1.6788 
+Value: -1000
+Optimum: -1000
+Error: 0

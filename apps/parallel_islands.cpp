@@ -21,12 +21,16 @@ int main(int argc, char **argv) {
         "Run a population of optimizer islands with configurable migration and reconfiguration.");
     parser.add_epilog(
         "Policy values:\n"
-        "  --topology: graph (all islands connected), tree (binary tree), or k-partite (islands\n"
-        "    connected iff they run different optimizers)\n"
+        "  --topology: graph (all islands connected), tree (binary tree), ring (each island linked to\n"
+        "    its two ring neighbors), or k-partite (islands connected iff they run different optimizers)\n"
         "  --migration-policy: all (allow migration between any neighboring islands) or\n"
-        "    different-optimizer (allow migration only between islands running different optimizers)\n"
-        "  --selection: bwr (best, worst, and random migrants)\n"
-        "  --replacement: worst (replace the receiving island's worst candidates)\n"
+        "    different-optimizer (allow migration only between islands running different optimizers), or\n"
+        "    probabilistic (each directed edge i->j is used with probability P_max * (w1 dF + w2 Stag_j +\n"
+        "    w3 Dist_ij), from fitness gain, receiver stagnation and distance; see --p-max)\n"
+        "  --selection: bwr (best, worst, and random migrants from the pooled senders) or best (the best\n"
+        "    individual of every sender)\n"
+        "  --replacement: worst (replace the receiving island's worst candidates) or worst-if-better\n"
+        "    (replace a worst candidate only when the migrant is better)\n"
         "  --reconfiguration: stagnated or none\n"
         "  --stg-gen, --stg-threshold: stagnated policy window (>= 2 generations) and minimum\n"
         "    best-fitness improvement over that window (>= 0)\n"
@@ -130,16 +134,20 @@ int main(int argc, char **argv) {
         .default_value(size_t{60})
         .scan<'i', size_t>();
     parser.add_argument("--topology")
-        .help("island topology: graph, tree, or k-partite")
+        .help("island topology: graph, tree, ring, or k-partite")
         .default_value(std::string("graph"));
     parser.add_argument("--migration-policy")
-        .help("island migration eligibility policy: all or different-optimizer")
+        .help("island migration eligibility policy: all, different-optimizer, or probabilistic")
         .default_value(std::string("all"));
+    parser.add_argument("--p-max")
+        .help("upper bound P_max of the probabilistic migration policy, in (0, 1]")
+        .default_value(IslandMigrationProbabilistic::DEFAULT_P_MAX)
+        .scan<'g', double>();
     parser.add_argument("--selection")
-        .help("migration selection policy: bwr")
+        .help("migration selection policy: bwr or best")
         .default_value(std::string("bwr"));
     parser.add_argument("--replacement")
-        .help("migration replacement policy: worst")
+        .help("migration replacement policy: worst or worst-if-better")
         .default_value(std::string("worst"));
     parser.add_argument("--reconfiguration")
         .help("reconfiguration policy: none or stagnated")
@@ -193,6 +201,7 @@ int main(int argc, char **argv) {
     const size_t shade_iterations = parser.get<size_t>("--shade-iterations");
     const auto topology = parser.get<std::string>("--topology");
     const auto migration_policy_name = parser.get<std::string>("--migration-policy");
+    const double p_max = parser.get<double>("--p-max");
     const auto selection = parser.get<std::string>("--selection");
     const auto replacement = parser.get<std::string>("--replacement");
     const auto reconfiguration = parser.get<std::string>("--reconfiguration");
@@ -209,9 +218,11 @@ int main(int argc, char **argv) {
                      "SHADE islands need at least 4 agents; and at least one optimizer is required.\n";
         return 1;
     }
-    if ((topology != "graph" and topology != "tree" and topology != "k-partite") or
-        (migration_policy_name != "all" and migration_policy_name != "different-optimizer") or
-        selection != "bwr" or replacement != "worst" or
+    if ((topology != "graph" and topology != "tree" and topology != "ring" and topology != "k-partite") or
+        (migration_policy_name != "all" and migration_policy_name != "different-optimizer" and
+         migration_policy_name != "probabilistic") or
+        (selection != "bwr" and selection != "best") or
+        (replacement != "worst" and replacement != "worst-if-better") or
         (reconfiguration != "none" and reconfiguration != "stagnated") or
         (reconfiguration_choice != "best" and reconfiguration_choice != "worst" and
          reconfiguration_choice != "diversity" and reconfiguration_choice != "random")) {
@@ -220,6 +231,10 @@ int main(int argc, char **argv) {
     }
     if (stagnation_generations < 2 or not(stagnation_threshold >= 0.0)) {
         std::cerr << "--stg-gen must be at least 2 and --stg-threshold must be non-negative.\n";
+        return 1;
+    }
+    if (not(p_max > 0.0 and p_max <= 1.0)) {
+        std::cerr << "--p-max must be in (0, 1].\n";
         return 1;
     }
     const auto parsed_log_level = logging::parse_level(log_level_name);
@@ -261,6 +276,8 @@ int main(int argc, char **argv) {
         topology_policy = std::make_unique<TopologyCompleteGraph>(islands);
     } else if (topology == "tree") {
         topology_policy = std::make_unique<TopologyCompleteTree>(islands);
+    } else if (topology == "ring") {
+        topology_policy = std::make_unique<TopologyRing>(islands);
     } else {
         topology_policy = std::make_unique<TopologyCompleteKPartiteGraph>(islands);
     }
@@ -284,12 +301,27 @@ int main(int argc, char **argv) {
     std::unique_ptr<IslandMigrationPolicyInterface> island_migration_policy;
     if (migration_policy_name == "different-optimizer") {
         island_migration_policy = std::make_unique<IslandMigrationDifferentOptimizer>();
+    } else if (migration_policy_name == "probabilistic") {
+        island_migration_policy = std::make_unique<IslandMigrationProbabilistic>(
+            prototype_problem->lowerbound(), prototype_problem->upperbound(), p_max);
     } else {
         island_migration_policy = std::make_unique<IslandMigrationAllowAll>();
     }
+    std::unique_ptr<SelectionPolicyInterface> selection_policy;
+    if (selection == "best") {
+        selection_policy = std::make_unique<SelectionBest>();
+    } else {
+        selection_policy = std::make_unique<SelectionBWR>();
+    }
+    std::unique_ptr<ReplacePolicyInterface> replace_policy;
+    if (replacement == "worst-if-better") {
+        replace_policy = std::make_unique<ReplaceWorstIfBetter>();
+    } else {
+        replace_policy = std::make_unique<ReplaceWorst>();
+    }
     auto manager =
-        ParallelIslandManager(std::move(topology_policy), std::make_unique<SelectionBWR>(),
-                              std::make_unique<ReplaceWorst>(), std::move(reconfiguration_policy),
+        ParallelIslandManager(std::move(topology_policy), std::move(selection_policy),
+                              std::move(replace_policy), std::move(reconfiguration_policy),
                               std::move(reconfiguration_choice_policy), std::move(island_migration_policy));
     ParallelIslandRunner runner(island_count, std::move(islands), n_generations, migration_rate,
                                 reconfiguration_rate);

@@ -1,0 +1,24 @@
+\begin{abstract}
+  The hybrid reconfigurable architecture of heterogeneous parallel island models (HePIMs) was
+  presented in our previous work, most importantly in our article in \emph{Swarm and Evolutionary
+  Computation}, where it was applied successfully to discrete optimization. This report continues the
+  study of its adequacy for continuous optimization with up-to-date optimizers: the islands run the
+  Hippopotamus Optimization algorithm (HO), the Grey Wolf Optimizer (GWO), the Whale Optimization
+  Algorithm (WOA) and the Success-History based Adaptive Differential Evolution (SHADE). Because SHADE
+  made the previous benchmark (Michalewicz) trivial, we selected six functions of the BBOB/COCO
+  suite at dimension 10 that none of the four optimizers solves on its own (f15, f16, f18, f19, f23,
+  f24). The iterations per generation of each optimizer were calibrated with the tool of
+  D.~S.~N.~Nunes and refined under the real parallel load, so that all islands take about the same
+  time per generation. We compare three topologies (complete graph, binary tree and a new ring
+  topology) and three migration options: the existing migration and two variants of the
+  probabilistic migration policy proposed by C.~E.~da~Silva~Santos, which uses each edge with a
+  probability that depends on the fitness gain, the stagnation of the receiving island and the
+  distance between islands. In 1\,620 runs with 24 islands, the island model reaches the COCO target
+  on three of the six functions. The complete graph gives the best final errors, and the existing
+  migration the best mean rank, with both effects significant in Friedman tests ($p=0.015$ and
+  $p=0.029$). Pairwise Wilcoxon tests show that the probabilistic policy is the best option on the
+  complete graph for two functions but worse on the sparse topologies. Sparse topologies combined
+  with probabilistic migration preserve the heterogeneity of the archipelago, but this did not
+  improve the final solutions. The evolution of the optimizers in each island is shown for every
+  configuration, and we close with suggestions for the next experiments.
+\end{abstract}

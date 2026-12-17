@@ -1,0 +1,33 @@
+=== bbob:f19 D=10 -i 1200 rep 1
+
+Calibration: bbob:f19 (D=10, instance=1), 30 agents, 1200 base iterations (median of 11 runs)
+Optimizer      Time (ms)         Speed (x)    Corrected Iterations
+HO                30.867             1.000                    1200
+WOA                3.681             8.385                   10062
+GWO                7.001             4.409                    5290
+SHADE              7.845             3.935                    4722
+
+Suggested parallel_islands flags:
+  --ho-iterations 1200 --woa-iterations 10062 --gwo-iterations 5290 --shade-iterations 4722
+=== bbob:f19 D=10 -i 1200 rep 2
+
+Calibration: bbob:f19 (D=10, instance=1), 30 agents, 1200 base iterations (median of 11 runs)
+Optimizer      Time (ms)         Speed (x)    Corrected Iterations
+HO                19.725             1.000                    1200
+WOA                5.564             3.545                    4254
+GWO                7.179             2.748                    3297
+SHADE              7.799             2.529                    3035
+
+Suggested parallel_islands flags:
+  --ho-iterations 1200 --woa-iterations 4254 --gwo-iterations 3297 --shade-iterations 3035
+=== bbob:f19 D=10 -i 1200 rep 3
+
+Calibration: bbob:f19 (D=10, instance=1), 30 agents, 1200 base iterations (median of 11 runs)
+Optimizer      Time (ms)         Speed (x)    Corrected Iterations
+HO                20.041             1.000                    1200
+WOA                5.525             3.627                    4352
+GWO                7.303             2.744                    3293
+SHADE              7.849             2.553                    3064
+
+Suggested parallel_islands flags:
+  --ho-iterations 1200 --woa-iterations 4352 --gwo-iterations 3293 --shade-iterations 3064

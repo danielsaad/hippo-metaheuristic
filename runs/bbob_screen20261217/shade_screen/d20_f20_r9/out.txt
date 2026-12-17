@@ -1,0 +1,6 @@
+Evaluating function BBOB f20: Schwefel (D=20, instance=4) using optimizer SHADE
+Best solution found:
+Position: 1.51262 0.395568 0.474648 0.266464 -2.69767 1.95664 -2.1419 2.09558 -2.10716 2.10426 2.10499 2.10481 0.356556 2.54192 1.99558 2.13216 -2.09801 -0.815224 1.21185 -2.32809 
+Value: -144.545
+Optimum: -144.96
+Error: 0.414534

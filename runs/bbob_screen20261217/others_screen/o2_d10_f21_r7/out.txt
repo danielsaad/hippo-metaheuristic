@@ -1,0 +1,6 @@
+Evaluating function BBOB f21: Gallagher's Gaussian 101-me Peaks (D=10, instance=2) using optimizer WOA
+Best solution found:
+Position: 1.1084 -3.6243 -2.83782 -3.62481 0.736095 0.969945 0.393019 -3.62578 -1.11292 -3.59207 
+Value: 5.81204
+Optimum: -1.6
+Error: 7.41204

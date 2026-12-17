@@ -1,0 +1,6 @@
+Evaluating function BBOB f16: Weierstrass (D=10, instance=4) using optimizer WOA
+Best solution found:
+Position: -0.251329 -1.60642 -1.41451 -1.54628 4.88969 -0.0905621 -1.11928 -0.756671 -1.18064 0.990514 
+Value: -513.834
+Optimum: -517.91
+Error: 4.07623

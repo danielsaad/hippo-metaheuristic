@@ -1,0 +1,6 @@
+Evaluating function BBOB f16: Weierstrass (D=10, instance=5) using optimizer SHADE
+Best solution found:
+Position: -2.86074 -2.49972 -1.22964 1.62129 0.962143 -2.69103 2.80306 2.46252 2.15019 -0.899481 
+Value: -55.1722
+Optimum: -57.21
+Error: 2.0378

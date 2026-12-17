@@ -1,0 +1,6 @@
+Evaluating function BBOB f22: Gallagher's Gaussian 21-hi Peaks (D=10, instance=2) using optimizer SHADE
+Best solution found:
+Position: -2.25161 3.3698 -4.69848 -1.98125 -0.145572 0.890101 1.32989 0.378727 -2.78309 -2.67491 
+Value: 1001.95
+Optimum: 1000
+Error: 1.955

@@ -3,6 +3,7 @@
 #include "core/logging.hpp"
 #include "rapidcsv.h"
 #include <algorithm>
+#include <chrono>
 #include <future>
 #include <iostream>
 #include <iterator>
@@ -33,8 +34,15 @@ void ParallelIslandRunner::run() {
         logging::info("Generation {} of {} with migration rate {} and reconfiguration rate {}", gen,
                       n_generations_, migration_rate_, reconfiguration_rate_);
 
+        vector<double> run_ms(n_threads_, 0.0);
         for (size_t i = 0; i < n_threads_; i++) {
-            future[i] = pool.submit_task([this, i, gen] { islands_[i].run(gen == 0); });
+            future[i] = pool.submit_task([this, i, gen, &run_ms] {
+                const auto start = std::chrono::steady_clock::now();
+                islands_[i].run(gen == 0);
+                run_ms[i] =
+                    std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - start)
+                        .count();
+            });
         }
 
         for (size_t i = 0; i < n_threads_; i++) {
@@ -54,6 +62,8 @@ void ParallelIslandRunner::run() {
             islands_[i].convergence_curve_.push_back(islands_[i].best_fitness_);
             islands_[i].optimizer_history_.push_back(optimizer_id);
             logging::info("Thread {} fitness {} optimizer {}", i, islands_[i].best_fitness_, optimizer_id);
+            logging::debug("Island {} generation {} optimizer {} run time {:.3f} ms", i, gen, optimizer_id,
+                           run_ms[i]);
         }
 
         bool migration_flag = gen > 0 and gen % migration_rate_ == 0;
@@ -81,6 +91,7 @@ void ParallelIslandRunner::run() {
         if (migration_flag) {
             // Collect zero-copy read-only views from each island.
             vector<vector<PopulationPoolRef>> incoming_pools(n_threads_);
+            manager_.prepare_migration(islands_, gen, n_generations_);
 
             for (size_t i = 0; i < n_threads_; i++) {
                 logging::debug("Extracting individuals from island {}", i);
